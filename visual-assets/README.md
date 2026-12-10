@@ -1,0 +1,2 @@
+# Asset production brief
+Create original or licensed ivory/gold editorial illustrations: temple landscapes, open books, cosmology, sacred geometry, ritual objects, mythology, cover backgrounds. Use SVG icons and WebP illustrations, with alt text, licence and provenance manifest. Approved UI mockups are separate; do not treat them as sliced production assets. No image binaries included in this resource commit.
