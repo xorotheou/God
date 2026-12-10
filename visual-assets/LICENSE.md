@@ -1,1 +1,0 @@
-Original SVG assets authored for GOD. No third-party imagery or fonts embedded. Repository owner may use, modify and distribute these assets. These are scalable starter assets, not the six approved PNG mockups.

@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-<title id="title">Sun</title>
-<path d="M32 4V14M32 50V60M4 32H14M50 32H60M12 12L19 19M45 45L52 52M12 52L19 45M45 19L52 12M46 32A14 14 0 1 1 18 32A14 14 0 1 1 46 32" fill="none" stroke="#28241e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
