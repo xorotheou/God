@@ -113,13 +113,13 @@
     },
     {
       "id": "scripture-early-christian-writings",
-      "version": "1bbd75ed24a677bc9a07e89ed4455da97719b19e9fcb0d59d93e6473bfc88b81",
-      "sha256": "d99b7d409f425ac3ba0b1a4eec14afa1372acffe22116a3c949c046e93f91e60",
-      "bytes": 578088,
-      "expandedBytes": 579691,
-      "decodedDatasetBytes": 1536183,
-      "payloadFiles": 4,
-      "file": "scripture-early-christian-writings-1bbd75ed24a677bc.zip"
+      "version": "2fdc5dd94d499144f9b142c3b7a791aa4fda181e28201838fe7fe2af748a330d",
+      "sha256": "4bd0ec8a19c046e18d55f827609d18816173e388ec3f525411d7fd938d5056ef",
+      "bytes": 628657,
+      "expandedBytes": 631883,
+      "decodedDatasetBytes": 1683409,
+      "payloadFiles": 6,
+      "file": "scripture-early-christian-writings-2fdc5dd94d499144.zip"
     },
     {
       "id": "scripture-guru-granth-sahib",
@@ -433,23 +433,23 @@
     },
     {
       "id": "belief-source-library",
-      "version": "e9c0ea586f845ffa7c7be8b390d9334d8fae3c46d68b79aaeed9b3cdabd61534",
-      "sha256": "f6d6e4fb2f898280a5f1a870e55d0d4f416b5f6dd1131acd369f5f2c2780059c",
-      "bytes": 18352,
-      "expandedBytes": 114308,
-      "decodedDatasetBytes": 113929,
+      "version": "37a4ba99ecea2077c20b4dc4490e78938c34b3f5cf6d4e8a7eda1baccdee00b1",
+      "sha256": "841ccc38ebe5bf32d5925c302c02d79b1e3678f4ce7247ea49682426fe8bdc68",
+      "bytes": 18865,
+      "expandedBytes": 117277,
+      "decodedDatasetBytes": 116898,
       "payloadFiles": 2,
-      "file": "belief-source-library-e9c0ea586f845ffa.zip"
+      "file": "belief-source-library-37a4ba99ecea2077.zip"
     },
     {
       "id": "belief-graph",
-      "version": "833cbf3c407d22c32d3f6f65992fbaf7b0f00e6ee239a4270983fae6becc72d8",
-      "sha256": "f713af8dc5b4c157222a78737babd4d7407e7eba427bdb6c6a3d9d6da262e90e",
-      "bytes": 93716,
-      "expandedBytes": 1845424,
-      "decodedDatasetBytes": 1844918,
+      "version": "4ad3cb6a2287f18ce230c0538e034595a8d85baee7b179798dae6a6504e47368",
+      "sha256": "518c7aae5bb3cd5846c7f5668129804057e34ddadae4e52a59a78ae62f81b574",
+      "bytes": 93984,
+      "expandedBytes": 1847610,
+      "decodedDatasetBytes": 1847104,
       "payloadFiles": 3,
-      "file": "belief-graph-833cbf3c407d22c3.zip"
+      "file": "belief-graph-4ad3cb6a2287f18c.zip"
     },
     {
       "id": "art-phase2",
@@ -462,7 +462,7 @@
       "file": "art-phase2-cdb5a329bea0510e.zip"
     }
   ],
-  "compressedBytes": 26213658,
-  "expandedBytes": 33335396,
-  "decodedDatasetBytes": 169361949
+  "compressedBytes": 26265008,
+  "expandedBytes": 33392743,
+  "decodedDatasetBytes": 169514330
 }
