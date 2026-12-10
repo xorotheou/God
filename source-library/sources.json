@@ -4774,5 +4774,103 @@
     "retrieved": "2026-12-10",
     "classification": "Bundled textual witness",
     "editionId": "chaldean-oracles-mead-vol2"
+  },
+  "source:avesta-sbe-1": {
+    "title": "The Zend-Avesta, Part 1",
+    "author": "James Darmesteter",
+    "edition": "Clarendon Press, 1880, Sacred Books of the East",
+    "url": "https://archive.org/details/zendavesta01darm",
+    "rights": "Historical edition is public domain in the United States; Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "avesta-sbe-1"
+  },
+  "source:avesta-sbe-2": {
+    "title": "The Zend-Avesta, Part 2",
+    "author": "James Darmesteter",
+    "edition": "Clarendon Press, 1883, Sacred Books of the East",
+    "url": "https://archive.org/details/zendavesta02darm",
+    "rights": "Historical edition is public domain in the United States; Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "avesta-sbe-2"
+  },
+  "source:avesta-sbe-3": {
+    "title": "The Zend-Avesta, Part 3",
+    "author": "Lawrence Heyworth Mills",
+    "edition": "Clarendon Press, 1887, Sacred Books of the East",
+    "url": "https://archive.org/details/zendavesta03darm",
+    "rights": "Historical edition is public domain in the United States; Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "avesta-sbe-3"
+  },
+  "source:avesta-darmesteter-fragments-fr": {
+    "title": "Le Zend-Avesta: Appendice à la traduction",
+    "author": "James Darmesteter",
+    "edition": "Ernest Leroux, Paris, 1893, Annales du Musée Guimet, tome XXIV",
+    "url": "https://archive.org/details/lezendavestatrad03darm",
+    "rights": "Historical 1893 edition in the public domain in the United States; Internet Archive digitization credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "avesta-darmesteter-fragments-fr"
+  },
+  "source:apostolic-fathers-lightfoot-1891": {
+    "title": "The Apostolic Fathers",
+    "author": "Joseph Barber Lightfoot; completed and edited by J. R. Harmer",
+    "edition": "Macmillan, 1891",
+    "url": "https://archive.org/details/apostolicfathers00lighuoft",
+    "rights": "Historical edition is public domain in the United States; Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "apostolic-fathers-lightfoot-1891"
+  },
+  "source:enuma-elish-king-1902": {
+    "title": "The Seven Tablets of Creation, Volume I",
+    "author": "Leonard William King",
+    "edition": "Luzac, 1902",
+    "url": "https://archive.org/details/the-seven-tablets-of-creation.-vol.-1",
+    "rights": "Historical edition is public domain in the United States; Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "enuma-elish-king-1902"
+  },
+  "source:pyramid-texts-horus-1916": {
+    "title": "Horus in the Pyramid Texts",
+    "author": "Thomas George Allen",
+    "edition": "University of Chicago, 1916",
+    "url": "https://archive.org/details/IA41522102_0001",
+    "rights": "Historical edition is public domain in the United States; Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "pyramid-texts-horus-1916"
+  },
+  "collin-de-plancy-1863": {
+    "title": "Dictionnaire infernal",
+    "author": "Jacques-Albin-Simon Collin de Plancy",
+    "edition": "Sixth edition, Paris, 1863",
+    "url": "https://archive.org/details/dictionnaireinfe00coll_1",
+    "retrieved": "2026-12-10",
+    "rights": "Historical French edition, public domain in the United States; Internet Archive OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "US public domain; verify local law",
+    "classification": "Historical French reference dictionary and reception witness",
+    "localFile": "source-library/texts/collin-de-plancy-1863.txt.gz",
+    "sha256": "11a9de319b2e0c2c1fd945af68a3dc815307c83fd546477fc1510e274a0a1230",
+    "upstreamOcrSha256": "bb5e09f400248a43977c1652b06cf376960a06911949208fe6a06500dd818963"
   }
 }

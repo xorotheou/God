@@ -52,7 +52,13 @@ def execute(packs):
                  "SGGS exact first line and Ang")
             hit=library.context(db,"bairn",source="belief:superstition")[0]
             must(hit["evidence"]=="documented-folklore" and hit["culture"],"RAG misses source context")
+            must(library.context(db,"Sirozah",source="avesta-sbe-2"),"Sirozah reference not retrievable")
+            must(library.context(db,"Abigor",source="belief:supernatural-entities"),"French headword not indexed")
+            ad = db.execute("SELECT id FROM records WHERE id = ?",
+                            ("mythological-concept:ellis/the-speaker-series",)).fetchone()
+            must(ad is None,"Publisher advertisement returned as mythology")
             graph=knowledge.validate()
+            must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)
             must(db.execute("PRAGMA foreign_key_check").fetchall()==[],"SQLite graph foreign keys")
             must(knowledge.neighbors(db,"myth:enoch-watchers","shares-motif-with","conceptual-similarity"),

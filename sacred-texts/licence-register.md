@@ -32,3 +32,9 @@ Project Gutenberg no. 124 is bundled with the credits and licence in the unmodif
 The Griffith English and accented Sanskrit Rigveda witnesses each contain all 1,028 hymn IDs in their ten-book sequence. The new Sanskrit records for the Rigveda, Śaunaka Atharvaveda, Īśā and Kaṭha retain Wikisource revision attribution under CC BY-SA 4.0. Their source and passage SHA-256 values are maintained in the catalogue and resource manifest.
 
 The historical Whitney–Lanman, Hume, Taylor and Mead editions are bundled as raw OCR of editions in the public domain in the United States. The catalogue identifies the scans, historical editions, scope and translator or editor. The Wellcome Collection applies the Public Domain Mark to its Taylor scan. Consult the corresponding scans for quotation and variant readings. [Edition catalogue](editions.json)
+
+## Supplemental translations and historical reference works
+
+The Avesta additions use Internet Archive scans of the nineteenth-century printed English and French editions. These historical translations are public domain in the United States. The Visparad in Mills is distinct from the withdrawn modern Avesta.org transcription. The source and scope of each volume are recorded separately.
+
+Historical OCR from Lightfoot and Harmer, King, and Allen is bundled with exact edition metadata. Collin de Plancy’s 1863 French reference is recorded and checksummed in the knowledge source register. Encyclopedic excerpts describe the author’s historical reception of these figures. [Edition catalogue](editions.json) · [Knowledge source register](../source-library/sources.json)

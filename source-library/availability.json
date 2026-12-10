@@ -24,10 +24,10 @@
     "reason": "A complete, independently cleared English translation was not established."
   },
   {
-    "resource": "Selected Church Fathers",
+    "resource": "Additional Church Fathers beyond the Lightfoot–Harmer anthology",
     "status": "reference",
     "url": "https://www.newadvent.org/fathers/",
-    "reason": "Historical translations are available to review edition by edition. The Didache is bundled separately."
+    "reason": "The 1891 anthology is bundled. Additional patristic works still require edition-level review."
   },
   {
     "resource": "Selected Hadith collections",
@@ -57,13 +57,13 @@
     "resource": "Egyptian Pyramid Texts and Coffin Texts",
     "status": "reference",
     "url": "https://www.britannica.com/topic/Pyramid-Texts",
-    "reason": "Further original-language and translation editions require clearance and glyph-level collation. The Book of the Dead archive is independent."
+    "reason": "Allen’s 1916 Horus study provides selected Pyramid Text excerpts. Complete Pyramid and Coffin Text editions and glyph collation remain open."
   },
   {
-    "resource": "Enuma Elish and Atrahasis",
+    "resource": "Atrahasis",
     "status": "reference",
-    "url": "https://www.worldhistory.org/Enuma_Elish/",
-    "reason": "Modern translations and tablet reassemblies require review. The Old Babylonian Gilgamesh witness is separate."
+    "url": "https://www.worldhistory.org/article/227/the-atrahasis-epic-the-great-flood--the-meaning-of/",
+    "reason": "The Enūma Eliš historical translation is bundled separately. Atrahasis requires edition and redistribution review."
   },
   {
     "resource": "Popol Vuh",

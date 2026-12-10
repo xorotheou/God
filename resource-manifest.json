@@ -58,8 +58,8 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 17383,
-      "sha256": "ff623a13f26ea97c0d5e1a11447e2a522ca4d881c8da51fc4ea024bb16825a12"
+      "bytes": 17393,
+      "sha256": "d63b6279f627871a7069e085365f830870c408da07f5e41497414c2884f95260"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
@@ -68,13 +68,13 @@
     },
     {
       "path": "documentation/PHASE_II.md",
-      "bytes": 4322,
-      "sha256": "5fcce64f4b874fa75e9e9e211c352e617ee07fbe6229f6bd02fde5791d6adad7"
+      "bytes": 5053,
+      "sha256": "21ad001d9c53f550942c16b69b0a5ccaed857d895cb8378be9224cf6b014043e"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 7782,
-      "sha256": "5fb29299f303705328d66a063976937a2363c786651f797ca97819a894fd2132"
+      "sha256": "44cff8ad22123057b015e56e8e92640bd06c534ad4cdac7cb22c57d9b40744ae"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -223,8 +223,8 @@
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1524571,
-      "sha256": "29e0c84604acbff14c11c17a2610fe059afba9a80ed072812cb334424b7d68f6"
+      "bytes": 1585199,
+      "sha256": "b35772c84f2ff0fc7ee280c3e0d9bc6db9dafa6c4485a0b9a0f1241ce1b12228"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -238,8 +238,8 @@
     },
     {
       "path": "mythology/entries.jsonl",
-      "bytes": 1155814,
-      "sha256": "f88d8ef53bf5cfd8abda2b690ca6d37e970be4166062e2c002d264a66a877f2a"
+      "bytes": 1131033,
+      "sha256": "b96bb5455b20842ea316da23d2cb7ba9e65081bcb334e7a9cfd79ca40c9609a3"
     },
     {
       "path": "prompts/00_MASTER_PROMPT.md",
@@ -438,8 +438,8 @@
     },
     {
       "path": "resource-library/verify_phase2.py",
-      "bytes": 6182,
-      "sha256": "2ce68ba161cd1789f2e325dd8beeeff5080dd2b92c739f1842389bb46c172b99"
+      "bytes": 6746,
+      "sha256": "02f7bea487d32c02470a71165aaadf84c26c9cc82b53fb36e823646cccd75780"
     },
     {
       "path": "resource-library/verify_pipeline.py",
@@ -502,6 +502,16 @@
       "sha256": "7e18a1d64837f3f1699d43654cb250ec7dafb1c0e5b573328854e96ffaedb68d"
     },
     {
+      "path": "sacred-texts/corpus/apostolic-fathers-lightfoot-1891.jsonl.gz",
+      "bytes": 545496,
+      "sha256": "6453a24a2acdb0c9ebf8eabba71feda8d0574015f7f009a20e813bfd5382db12"
+    },
+    {
+      "path": "sacred-texts/corpus/apostolic-fathers-lightfoot-1891.txt.gz",
+      "bytes": 532236,
+      "sha256": "6eed6596309ee8cb04986a02858e8f14b3fecac96ebd78bdc508ad6f1967a2ab"
+    },
+    {
       "path": "sacred-texts/corpus/atharvaveda-shaunaka-accented-sa.json.gz",
       "bytes": 347503,
       "sha256": "984c1690dba5e1618494c101b701460a98f45a0b743fb1aa5eb8e8ffa8326361"
@@ -542,6 +552,16 @@
       "sha256": "ef8127df66bf46a0acc135e3deb37f221621f706d56c121a886753ae3d2b58e4"
     },
     {
+      "path": "sacred-texts/corpus/avesta-darmesteter-fragments-fr.jsonl.gz",
+      "bytes": 341294,
+      "sha256": "0c205fc64c39c7ad8c9afaaf7317c719c5c885c328c3a54df8a881bcb6c2489e"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-darmesteter-fragments-fr.txt.gz",
+      "bytes": 332843,
+      "sha256": "7a7329e2a2d92119d1aa404fed6ddb367316aa23308c2ab0f5430d12352fe798"
+    },
+    {
       "path": "sacred-texts/corpus/avesta-fragments-ae.json.gz",
       "bytes": 5596,
       "sha256": "1df63d50cc7b4741aed431312265fbc8cea0473b2604a30006d4b5161af0e770"
@@ -550,6 +570,36 @@
       "path": "sacred-texts/corpus/avesta-fragments-ae.jsonl.gz",
       "bytes": 5766,
       "sha256": "fc3b3261f719bc3bd90160828d05cc37386e7f4de63e1a3b150a514c6aa4ea2b"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-sbe-1.jsonl.gz",
+      "bytes": 250825,
+      "sha256": "f9d62047510a1efc64642efc85f195394f6944262998f5c09b59dac582309f82"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-sbe-1.txt.gz",
+      "bytes": 243759,
+      "sha256": "123b7bb75469fc0b288a8f05102f444fcf6c39deee136afa4c675f4f77e99424"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-sbe-2.jsonl.gz",
+      "bytes": 240237,
+      "sha256": "96e08605315a22bae3372f4e1c20141fc245ffc21e1dd29e952af75e762e2a77"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-sbe-2.txt.gz",
+      "bytes": 231789,
+      "sha256": "150240a02b44aac4bbf64e2c99ae840b574e5b25d1c33f7e1ce148d3fddf4edf"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-sbe-3.jsonl.gz",
+      "bytes": 363649,
+      "sha256": "1b23771366c6c20b20e60946ddd6327b862e7855012cebea3d34a4f4e089bcf2"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-sbe-3.txt.gz",
+      "bytes": 354601,
+      "sha256": "5fdbd105175fba58abf7525d55538017cf58df08a989690c2e2a4342fc4db202"
     },
     {
       "path": "sacred-texts/corpus/avesta-vendidad-ae.json.gz",
@@ -772,6 +822,16 @@
       "sha256": "a86c22fd1533c53c2bc2f29ff485c3fb2f6adec66486371b7cf8ee2b4fb62be4"
     },
     {
+      "path": "sacred-texts/corpus/enuma-elish-king-1902.jsonl.gz",
+      "bytes": 237563,
+      "sha256": "bb312c1d054e0a0b1fa9e8e56717fae7ec3dded79c0432609a8f0476094f5285"
+    },
+    {
+      "path": "sacred-texts/corpus/enuma-elish-king-1902.txt.gz",
+      "bytes": 229305,
+      "sha256": "b0e6ee1c0b15d1229a183d723f2c3df460facca65d2626d8354e4cfac58e440d"
+    },
+    {
       "path": "sacred-texts/corpus/gilgamesh-old-babylonian.json.gz",
       "bytes": 90786,
       "sha256": "f9771ecd2112f507cbb1fcc84d4546404f9a66821295d9e18f9d1cdaaedc094d"
@@ -980,6 +1040,16 @@
       "path": "sacred-texts/corpus/prose-edda-finnur-non.jsonl.gz",
       "bytes": 150917,
       "sha256": "a797fa31851dbd2640d1b7d4c60b7c6b8f0d0025166e2e76e4f5b4c0e73b767c"
+    },
+    {
+      "path": "sacred-texts/corpus/pyramid-texts-horus-1916.jsonl.gz",
+      "bytes": 70663,
+      "sha256": "354c76bca3e17147e4b5e8ff20ba8949efaf60040a6c85ffc4d4e3a38e1cc62f"
+    },
+    {
+      "path": "sacred-texts/corpus/pyramid-texts-horus-1916.txt.gz",
+      "bytes": 68598,
+      "sha256": "abbb2374276275d6543c46a4ae58cd948650414db32923e391c30d6bbb337fc6"
     },
     {
       "path": "sacred-texts/corpus/quran-rodwell.jsonl.gz",
@@ -1223,8 +1293,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 169570,
-      "sha256": "3c89856a7a594afebd98ba1969e3542cd997a6d73cd3dc5cfc6f2595e52ba299"
+      "bytes": 177948,
+      "sha256": "78a115dd05b4036dab76329787b49ee8f81f82b47ea41ff025d4434e3308956a"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -1233,8 +1303,8 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 5714,
-      "sha256": "bbcb29933c354b98ef21f51defdeeea6ecf7a783dcef1fde2cc2debb7fc348c9"
+      "bytes": 6491,
+      "sha256": "2daa521eab8ceaea47182c72bdbfa35b15c60767e78bfea5180b5b9d0fb96e79"
     },
     {
       "path": "sacred-texts/sources.json",
@@ -1248,18 +1318,18 @@
     },
     {
       "path": "source-library/availability.json",
-      "bytes": 3481,
-      "sha256": "2db77679a2d5be32f6d3bdba721f1e4032a56df9f224465d1b162c2a1448c706"
+      "bytes": 3558,
+      "sha256": "7111c2ea3911d971171662de9460db22bb7782edaccd865fda6ef9d013f0cacf"
     },
     {
       "path": "source-library/entries.jsonl",
-      "bytes": 46286,
-      "sha256": "f56cb66a51180a31819997d1ab2cc5f5147a3c0dc410d6a1d8f6fb39d12f1749"
+      "bytes": 51756,
+      "sha256": "974163e33bade440a5aecc4c84af3fc3dc06bd4844e4a8f40001782d80f066ee"
     },
     {
       "path": "source-library/sources.json",
-      "bytes": 239705,
-      "sha256": "e8e3142bf07ba1cd13e06878bfd06ee926109f741f0df2b3212e2c411d8d5c4b"
+      "bytes": 244726,
+      "sha256": "737269ef644a2049d743e515f3e5e195e64324433ac53b94c7dd22b16c864958"
     },
     {
       "path": "source-library/texts/berens.txt.gz",
@@ -1270,6 +1340,11 @@
       "path": "source-library/texts/bergen.txt.gz",
       "bytes": 113163,
       "sha256": "76f01f952ac8ebb3e23e697ca47c130b31cf2a1ee1b22c37780a909e11ef00fa"
+    },
+    {
+      "path": "source-library/texts/collin-de-plancy-1863.txt.gz",
+      "bytes": 1448542,
+      "sha256": "11a9de319b2e0c2c1fd945af68a3dc815307c83fd546477fc1510e274a0a1230"
     },
     {
       "path": "source-library/texts/curtin-tales.txt.gz",
@@ -1333,8 +1408,8 @@
     },
     {
       "path": "supernatural-entities/entries.jsonl",
-      "bytes": 334686,
-      "sha256": "b6623431fd059b1915d2ae7b8cbf87c89e8eb98d5e939e9ce5b757a136fbf819"
+      "bytes": 535758,
+      "sha256": "9a71dc5889b459cfee3d61a5f408a58e7451b5cd2e9af49098e9e408cc8e6b31"
     },
     {
       "path": "superstition/entries.jsonl",
