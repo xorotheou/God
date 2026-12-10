@@ -132,6 +132,16 @@
       "file": "scripture-guru-granth-sahib-dc0aac2d788a90b0.zip"
     },
     {
+      "id": "scripture-hermetic-and-orphic-literature",
+      "version": "1e413f8b7d68706beb87845713dc3b4ac7c19b7f4ce975aa520aa03d9ced8116",
+      "sha256": "4f0eedcd7e18298e334bba580cfbbf64dc8779bd981ad484dfae2a0f1b95e3b5",
+      "bytes": 456730,
+      "expandedBytes": 458952,
+      "decodedDatasetBytes": 1375430,
+      "payloadFiles": 5,
+      "file": "scripture-hermetic-and-orphic-literature-1e413f8b7d68706b.zip"
+    },
+    {
       "id": "scripture-japanese-religious-chronicles",
       "version": "e4ce15c66f42f454dcf1c03174204fb34db03e35dd073d58b6a90791037e933c",
       "sha256": "07f410518f1e2d37aae1946b5ad049f98811a555cf1d79b687bc6369596c7cda",
@@ -183,13 +193,13 @@
     },
     {
       "id": "scripture-selected-vedas",
-      "version": "0e5b3cd587cea317d47e3451419b9f49467376c65491868066a4a380c3c7f955",
-      "sha256": "027d31c347ef80ed854df2b677862a4316e8b45add6295ff31c462d135fc1423",
-      "bytes": 1671139,
-      "expandedBytes": 1726672,
-      "decodedDatasetBytes": 9563107,
-      "payloadFiles": 9,
-      "file": "scripture-selected-vedas-0e5b3cd587cea317.zip"
+      "version": "98377d5b6b75d5ea679152db1dc08fa629bd95e796b181165c695854232e4643",
+      "sha256": "ec5fe149a1d6ba43de8582a4ddbf7e5201b3764300f6685f5fdffb27b779c6f6",
+      "bytes": 4399944,
+      "expandedBytes": 4462989,
+      "decodedDatasetBytes": 20036844,
+      "payloadFiles": 13,
+      "file": "scripture-selected-vedas-98377d5b6b75d5ea.zip"
     },
     {
       "id": "scripture-tao-te-ching",
@@ -213,13 +223,13 @@
     },
     {
       "id": "scripture-upanishads",
-      "version": "2e2d5902611daf83786eac9d7e3b55bd8c9b0bde983d1a385be6b36e3f3b0362",
-      "sha256": "360bb07cba216957b9c7c6fc0a404b453a2a2dd9a552ef7429b320978ca8ec5d",
-      "bytes": 645903,
-      "expandedBytes": 648693,
-      "decodedDatasetBytes": 2283516,
-      "payloadFiles": 6,
-      "file": "scripture-upanishads-2e2d5902611daf83.zip"
+      "version": "6464a4d713b9eef0e90c31c067700200cd08eac1df3bf5af440505a496257ad5",
+      "sha256": "ed77d42b491f0f6c2bcea604c1ccbfeff15029c9eeaa4156d663c60ff9402cb7",
+      "bytes": 1062611,
+      "expandedBytes": 1067654,
+      "decodedDatasetBytes": 3750420,
+      "payloadFiles": 9,
+      "file": "scripture-upanishads-6464a4d713b9eef0.zip"
     },
     {
       "id": "scripture-zhuangzi",
@@ -393,23 +403,23 @@
     },
     {
       "id": "belief-source-library",
-      "version": "4865e45fdff81be6cec3c6492b5dadf9cebd8b8a5e4ea83e4d28f8c8cbd9bc36",
-      "sha256": "e8aafbbee9821af0a51809a2bc3f153063e162d263714cacdd45bb32f0528a13",
-      "bytes": 12668,
-      "expandedBytes": 72407,
-      "decodedDatasetBytes": 72028,
+      "version": "d76ee50f95bd3128ef631a1e3882b1d63efc64c52b2a318f2bfbf639801a4bdc",
+      "sha256": "068324d37ef8cb4ccd6cb43689bc98e6a71227465501e9e43e281cbcbee6b7fd",
+      "bytes": 14324,
+      "expandedBytes": 86602,
+      "decodedDatasetBytes": 86223,
       "payloadFiles": 2,
-      "file": "belief-source-library-4865e45fdff81be6.zip"
+      "file": "belief-source-library-d76ee50f95bd3128.zip"
     },
     {
       "id": "belief-graph",
-      "version": "0c1dc103586e2ae85b3853efbef4265b687d4e94f4b4440c2fbd3d8d0ea5812e",
-      "sha256": "8f80aa0c6e2904d2dc5e0b4f52bc28a3af1f8179fd54340d10ae8bde1125e981",
-      "bytes": 87361,
-      "expandedBytes": 1753900,
-      "decodedDatasetBytes": 1753394,
+      "version": "b0c6a1d4c5f5bf980c6012b5d40748d390d88af6ab7c83ca2a175467fc186986",
+      "sha256": "c1b08e63a62a3637bd60de14c1b55242934567b9273d741a7a03d3c5f2524a94",
+      "bytes": 88316,
+      "expandedBytes": 1765522,
+      "decodedDatasetBytes": 1765016,
       "payloadFiles": 3,
-      "file": "belief-graph-0c1dc103586e2ae8.zip"
+      "file": "belief-graph-b0c6a1d4c5f5bf98.zip"
     },
     {
       "id": "art-phase2",
@@ -422,7 +432,7 @@
       "file": "art-phase2-cdb5a329bea0510e.zip"
     }
   ],
-  "compressedBytes": 16714954,
-  "expandedBytes": 23530852,
-  "decodedDatasetBytes": 138175652
+  "compressedBytes": 20319808,
+  "expandedBytes": 27170899,
+  "decodedDatasetBytes": 151517540
 }

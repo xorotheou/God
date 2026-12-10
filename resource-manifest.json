@@ -58,8 +58,8 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 16946,
-      "sha256": "a4b7c8a5cae1b87989bc9c602268d65e044d133f20f6af644b618a0d82cfcff0"
+      "bytes": 17383,
+      "sha256": "ff623a13f26ea97c0d5e1a11447e2a522ca4d881c8da51fc4ea024bb16825a12"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
@@ -68,13 +68,13 @@
     },
     {
       "path": "documentation/PHASE_II.md",
-      "bytes": 4060,
-      "sha256": "89d5f198df2610193bd88820e4efc7045f261396eb9d208124ef122693d868ae"
+      "bytes": 4322,
+      "sha256": "5fcce64f4b874fa75e9e9e211c352e617ee07fbe6229f6bd02fde5791d6adad7"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 7782,
-      "sha256": "294ad5576b277cf0f6785e185b7fa296fcb3156a100c1a729968e0d73a472710"
+      "sha256": "5fb29299f303705328d66a063976937a2363c786651f797ca97819a894fd2132"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -223,8 +223,8 @@
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1519715,
-      "sha256": "93f14d2d3d0b0702a10069c35dba542df384bdce5038de28ff3f0beac58295d2"
+      "bytes": 1524571,
+      "sha256": "29e0c84604acbff14c11c17a2610fe059afba9a80ed072812cb334424b7d68f6"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -433,13 +433,13 @@
     },
     {
       "path": "resource-library/validate.py",
-      "bytes": 19229,
-      "sha256": "6c301bf28a912173695b71c9ff7df2488da178da9803c2faa43968918b5b73ec"
+      "bytes": 19627,
+      "sha256": "86206832c5e1b04901a8e057a56be859071bc5f961a8a0f8117e1841c24f0b5f"
     },
     {
       "path": "resource-library/verify_phase2.py",
-      "bytes": 5676,
-      "sha256": "a88e8b4fb7321d4471119e05d729a6b58e0090fed8cbe9b5e1a365b8b6eb8af3"
+      "bytes": 6182,
+      "sha256": "2ce68ba161cd1789f2e325dd8beeeff5080dd2b92c739f1842389bb46c172b99"
     },
     {
       "path": "resource-library/verify_pipeline.py",
@@ -502,6 +502,16 @@
       "sha256": "7e18a1d64837f3f1699d43654cb250ec7dafb1c0e5b573328854e96ffaedb68d"
     },
     {
+      "path": "sacred-texts/corpus/atharvaveda-shaunaka-accented-sa.json.gz",
+      "bytes": 347503,
+      "sha256": "984c1690dba5e1618494c101b701460a98f45a0b743fb1aa5eb8e8ffa8326361"
+    },
+    {
+      "path": "sacred-texts/corpus/atharvaveda-shaunaka-accented-sa.jsonl.gz",
+      "bytes": 350973,
+      "sha256": "e6993a9a52e6e23b5c5957c8a7dc533c24b4ecfb3c34555322af987ecc03b503"
+    },
+    {
       "path": "sacred-texts/corpus/atharvaveda-shaunaka-sa.json.gz",
       "bytes": 3371,
       "sha256": "86908c9edfe45ee25fc19098e785d0fa08cc2f2a316cba132d7473aef6a86a70"
@@ -510,6 +520,26 @@
       "path": "sacred-texts/corpus/atharvaveda-shaunaka-sa.jsonl.gz",
       "bytes": 3595,
       "sha256": "af52c3cc17e7f99d6b27b9d002712efd41027bd202664ed8e4640881017834cc"
+    },
+    {
+      "path": "sacred-texts/corpus/atharvaveda-whitney-vol1.jsonl.gz",
+      "bytes": 814895,
+      "sha256": "1936d5c9c04ae7ab0c23aa895298ed23f22b59736fb887c0cd94e97dce3310c0"
+    },
+    {
+      "path": "sacred-texts/corpus/atharvaveda-whitney-vol1.txt.gz",
+      "bytes": 799245,
+      "sha256": "65009fe56af02ff535d6a4fdadc3abc2c3f2c6876a7c2807446d8e8a7cf44e3b"
+    },
+    {
+      "path": "sacred-texts/corpus/atharvaveda-whitney-vol2.jsonl.gz",
+      "bytes": 754571,
+      "sha256": "ed9efeb4f45375836acd0f20cb6ff46e1aaf40816a69bc89b0cdad41e95bd548"
+    },
+    {
+      "path": "sacred-texts/corpus/atharvaveda-whitney-vol2.txt.gz",
+      "bytes": 740188,
+      "sha256": "ef8127df66bf46a0acc135e3deb37f221621f706d56c121a886753ae3d2b58e4"
     },
     {
       "path": "sacred-texts/corpus/avesta-fragments-ae.json.gz",
@@ -570,6 +600,26 @@
       "path": "sacred-texts/corpus/bilara-pli.zip",
       "bytes": 119298,
       "sha256": "d3fa1435cb3f7d2129e0652d921d31367a440a7d6a4ea3cc04ea3ef48d5ab98b"
+    },
+    {
+      "path": "sacred-texts/corpus/chaldean-oracles-mead-vol1.jsonl.gz",
+      "bytes": 33948,
+      "sha256": "97fec9c8b78f14e6ce344cc80c93c737285dcd5cb02d3e2c3820efc4f20447e2"
+    },
+    {
+      "path": "sacred-texts/corpus/chaldean-oracles-mead-vol1.txt.gz",
+      "bytes": 32580,
+      "sha256": "7ff0f5aaabfc95fdcb3d5ff4c2eef830f1fee038406e78604eaec1583f104062"
+    },
+    {
+      "path": "sacred-texts/corpus/chaldean-oracles-mead-vol2.jsonl.gz",
+      "bytes": 35223,
+      "sha256": "c6a75851e90dec9cdec32112e078a3525e4e0564657eb3e1c83ee351a128942e"
+    },
+    {
+      "path": "sacred-texts/corpus/chaldean-oracles-mead-vol2.txt.gz",
+      "bytes": 33776,
+      "sha256": "390d7024a75166c70c7fef5378345c32624b8a08e4730739c4a4d37ce85dca81"
     },
     {
       "path": "sacred-texts/corpus/dhammapada-bilara-en.jsonl.gz",
@@ -752,6 +802,16 @@
       "sha256": "2f9093ac9ee27e840b72d3f1333b50a8b1102a8ce271570900a9638165f4647b"
     },
     {
+      "path": "sacred-texts/corpus/hermetica-mead-1906-vol2.jsonl.gz",
+      "bytes": 241042,
+      "sha256": "237e8ce2c90ee19104de824595ea72b95399d4649fb5bf17eee44d4e28535e3d"
+    },
+    {
+      "path": "sacred-texts/corpus/hermetica-mead-1906-vol2.txt.gz",
+      "bytes": 234096,
+      "sha256": "76004aa36f11e59eaf7aca8f094e20f608f7dca9fe6c9c7c4da0b39b59a1a1ed"
+    },
+    {
       "path": "sacred-texts/corpus/hesiod-shield-grc.jsonl.gz",
       "bytes": 20551,
       "sha256": "f9837acbca89f08fee3c608d87a825f8b207f7c71a6f9ed8922a7581d5470946"
@@ -802,6 +862,16 @@
       "sha256": "fe9e0cc194d92f64924b6f2591318ea192f784360d87c704a91fcf33593aaad0"
     },
     {
+      "path": "sacred-texts/corpus/isha-upanishad-sa.json.gz",
+      "bytes": 1623,
+      "sha256": "04612b33cb44fffd8014ad3e14c464b0c47b940abe7622d797c0578c8d1d4669"
+    },
+    {
+      "path": "sacred-texts/corpus/isha-upanishad-sa.jsonl.gz",
+      "bytes": 1903,
+      "sha256": "96920eab996e47daf16e86fdb0bad5a6657c011231406d5f533210eb1dbc93c3"
+    },
+    {
       "path": "sacred-texts/corpus/jubilees-charles-1902.jsonl.gz",
       "bytes": 376845,
       "sha256": "cb0c17d8cb1bab4035bc06d524799da8b74192a1c350706952204904ba1482c3"
@@ -810,6 +880,16 @@
       "path": "sacred-texts/corpus/jubilees-charles-1902.txt.gz",
       "bytes": 364769,
       "sha256": "c9421f9b666683851b7e28f5a68647fccf43d701f3d276585d677eee9d852e20"
+    },
+    {
+      "path": "sacred-texts/corpus/katha-upanishad-sa.json.gz",
+      "bytes": 8210,
+      "sha256": "7ec3c8a877202eba09f600a1326316c59b518f22927cab86336c0bcff9ca18bf"
+    },
+    {
+      "path": "sacred-texts/corpus/katha-upanishad-sa.jsonl.gz",
+      "bytes": 8436,
+      "sha256": "31a77625709802aa88fa80b415b30e680be9a0dbf68b3f7130a48675562ad518"
     },
     {
       "path": "sacred-texts/corpus/kojiki-chamberlain.json.gz",
@@ -872,6 +952,16 @@
       "sha256": "f50026d202a6e2560903c1fc49f1b8384c27dd359f95ee6f573629b5fe9e9066"
     },
     {
+      "path": "sacred-texts/corpus/orphic-hymns-taylor-1824.jsonl.gz",
+      "bytes": 143841,
+      "sha256": "d7c6a75043cd4d37f5632b1671dc59e6f83e521a6284697b0ed4882e38ab8e0e"
+    },
+    {
+      "path": "sacred-texts/corpus/orphic-hymns-taylor-1824.txt.gz",
+      "bytes": 139921,
+      "sha256": "76c629f19a3a936c070eaf8530829652e1d7ec629ff30efc22a6dbed00f4d0f9"
+    },
+    {
       "path": "sacred-texts/corpus/oshb-wlc.jsonl.gz",
       "bytes": 1725018,
       "sha256": "50edb519bbd8c550b2326ec684cb37796e1522aeeaa6d9d2fb2ea56a7f8a1cd9"
@@ -902,14 +992,24 @@
       "sha256": "1b49056c17fb5db04162b3ef9fefbd3d51ff35ac67872eea9344f33c67d86ad4"
     },
     {
+      "path": "sacred-texts/corpus/rigveda-accented-sa.json.gz",
+      "bytes": 737041,
+      "sha256": "dfb24f7de1cc70f68bc21f8e061224773729bd646cc35d8390c415c0c702cffd"
+    },
+    {
+      "path": "sacred-texts/corpus/rigveda-accented-sa.jsonl.gz",
+      "bytes": 745743,
+      "sha256": "7b731489c39e17a10e11fdbb572a70680364f0860de444f58c920db426fc7901"
+    },
+    {
       "path": "sacred-texts/corpus/rigveda-griffith-en.json.gz",
-      "bytes": 590910,
-      "sha256": "1e9d0ceeadea8722ea70e2ec5799057b508458b60c61154d096e132bd18a3e92"
+      "bytes": 649467,
+      "sha256": "75ce7fe1d005f1d892fe26c06aaac6c7fd2997ffc28b117f7971c85f05c06b6b"
     },
     {
       "path": "sacred-texts/corpus/rigveda-griffith-en.jsonl.gz",
-      "bytes": 602397,
-      "sha256": "03e82e24d270795c5850a19543ef997d31155e78e5c935bc3f98c32153f5b006"
+      "bytes": 662319,
+      "sha256": "0721b5a633a9793e0a4dc94905d9aafbd9d58c246c4c89831554de6265746e9b"
     },
     {
       "path": "sacred-texts/corpus/rigveda-griffith.json.gz",
@@ -1022,6 +1122,16 @@
       "sha256": "d74c6ff725294ddb31f9742080c3886f74eff17f80bc04762159a4ad0564e327"
     },
     {
+      "path": "sacred-texts/corpus/upanishads-hume-1921.jsonl.gz",
+      "bytes": 404845,
+      "sha256": "549dc7c65939ab88f857d47c529ca47f4c40d89516ddfd96cc4d74a811c1644a"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-hume-1921.txt.gz",
+      "bytes": 392742,
+      "sha256": "7d0a4ecf2a49ed9992beef8a21833c6c4c0641bd34f0fa3a5e737ef48e92f805"
+    },
+    {
       "path": "sacred-texts/corpus/upanishads-mueller.json.gz",
       "bytes": 20379,
       "sha256": "401fbcb2373e8560a98a9e03413e91f14373059a5a11f1bae3d30bb554ab8c1a"
@@ -1113,8 +1223,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 151327,
-      "sha256": "19fb2cfcadd3ee61d8dce0aff4731b1216dff087a0548b32c43a7fda7a45369d"
+      "bytes": 169570,
+      "sha256": "3c89856a7a594afebd98ba1969e3542cd997a6d73cd3dc5cfc6f2595e52ba299"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -1123,8 +1233,8 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 4876,
-      "sha256": "a1873043645a565d3d60e28132f37822232c8e1e1112ea4ec9f30852cbb1e5a0"
+      "bytes": 5714,
+      "sha256": "bbcb29933c354b98ef21f51defdeeea6ecf7a783dcef1fde2cc2debb7fc348c9"
     },
     {
       "path": "sacred-texts/sources.json",
@@ -1138,18 +1248,18 @@
     },
     {
       "path": "source-library/availability.json",
-      "bytes": 3944,
-      "sha256": "a44befac1748508a00749868805dc88ea7377419587e4ee53998d3f426a39146"
+      "bytes": 3481,
+      "sha256": "2db77679a2d5be32f6d3bdba721f1e4032a56df9f224465d1b162c2a1448c706"
     },
     {
       "path": "source-library/entries.jsonl",
-      "bytes": 38351,
-      "sha256": "6de6b893f44c3b4c04be2f468d59411f3df0ab2a8ef1dd7aeddd2fcda7b035ed"
+      "bytes": 46286,
+      "sha256": "f56cb66a51180a31819997d1ab2cc5f5147a3c0dc410d6a1d8f6fb39d12f1749"
     },
     {
       "path": "source-library/sources.json",
-      "bytes": 232939,
-      "sha256": "605ce2c25729c99c96c67c33507aafd93501a50277b5f4cbcd8ff96df2072f64"
+      "bytes": 239705,
+      "sha256": "e8e3142bf07ba1cd13e06878bfd06ee926109f741f0df2b3212e2c411d8d5c4b"
     },
     {
       "path": "source-library/texts/berens.txt.gz",

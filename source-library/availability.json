@@ -60,18 +60,6 @@
     "reason": "Further original-language and translation editions require clearance and glyph-level collation. The Book of the Dead archive is independent."
   },
   {
-    "resource": "Orphic Hymns and Chaldean Oracles",
-    "status": "reference",
-    "url": "https://www.perseus.tufts.edu/",
-    "reason": "A scope-matched, verified text and translation were not acquired."
-  },
-  {
-    "resource": "Corpus Hermeticum",
-    "status": "reference",
-    "url": "https://www.britannica.com/topic/Hermetic-writings",
-    "reason": "Distinguish the historical translation and abridgments from modern editions before bundling."
-  },
-  {
     "resource": "Enuma Elish and Atrahasis",
     "status": "reference",
     "url": "https://www.worldhistory.org/Enuma_Elish/",

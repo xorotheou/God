@@ -26,3 +26,9 @@ The Avesta.org Visperad witness was withdrawn from the current release after rev
 ## Supplemental historical witnesses
 
 Project Gutenberg no. 124 is bundled with the credits and licence in the unmodified source. Its 15-work scope and numbering follow the Gutenberg edition. The Griffith Rigveda text cites each pinned Wikisource hymn revision and retains the CC BY-SA 4.0 attribution for digital transcription. The bundled 1902 Charles *Book of Jubilees* witness is Internet Archive OCR of a historical public-domain edition in the United States. The catalogue records all three source SHA-256 digests and each edition’s limitations. [Edition catalogue](editions.json)
+
+## Completion of the Rigveda witnesses and historical OCR additions
+
+The Griffith English and accented Sanskrit Rigveda witnesses each contain all 1,028 hymn IDs in their ten-book sequence. The new Sanskrit records for the Rigveda, Śaunaka Atharvaveda, Īśā and Kaṭha retain Wikisource revision attribution under CC BY-SA 4.0. Their source and passage SHA-256 values are maintained in the catalogue and resource manifest.
+
+The historical Whitney–Lanman, Hume, Taylor and Mead editions are bundled as raw OCR of editions in the public domain in the United States. The catalogue identifies the scans, historical editions, scope and translator or editor. The Wellcome Collection applies the Public Domain Mark to its Taylor scan. Consult the corresponding scans for quotation and variant readings. [Edition catalogue](editions.json)

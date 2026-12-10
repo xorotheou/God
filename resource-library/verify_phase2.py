@@ -32,7 +32,8 @@ def execute(packs):
                 ("Bodhisattva","lotus-kern"),("Koine","belief:sacred-languages"),
                 ("ੴ","sggs-shabados-gurmukhi"),("Zarathushtra","avesta-yasna-ae"),
                 ("Josias","apocrypha-pg124"),("exodus","jubilees-charles-1902"),
-                ("Agni","rigveda-griffith-en")
+                ("Agni","rigveda-griffith-en"),
+                ("नचिकेता","katha-upanishad-sa"),("Brahma","upanishads-hume-1921")
             ):
                 if source=="sggs-shabados-gurmukhi":
                     query="ਸਤਿ"
@@ -42,6 +43,10 @@ def execute(packs):
             first_hymn=library.citation(db,"rigveda-griffith-en/1.1")
             must(first_hymn["text"].startswith("I laud Agni") and "oldid=" in first_hymn["url"],
                  "Griffith hymn text or pinned citation")
+            original_hymn=library.citation(db,"rigveda-accented-sa/1.1")
+            must("अ॒ग्निमी॑ळे" in original_hymn["text"],"Accented Sanskrit Rigveda locator")
+            must(library.citation(db,"rigveda-griffith-en/10.191")["text"],"Closing hymn missing")
+            must(library.citation(db,"atharvaveda-shaunaka-accented-sa/Kanda/20")["text"],"Atharvaveda Book 20 missing")
             source=library.citation(db,"sggs-shabados-gurmukhi/ang-0001/0NVY")
             must(source["text"].startswith("ੴ ਸਤਿ ਨਾਮੁ") and source["metadata"]["passageMetadata"]["ang"]==1,
                  "SGGS exact first line and Ang")

@@ -123,7 +123,7 @@ class Audit:
             blanks += bool(row.get("upstreamBlank"))
             if key == "sggs-shabados-gurmukhi":
                 angs.add(row["passageMetadata"]["ang"])
-            if key == "rigveda-griffith-en":
+            if key in {"rigveda-griffith-en", "rigveda-accented-sa"}:
                 mandala, hymn = locator.split(".")
                 groups[mandala].append(int(hymn))
             separator = "." if key == "oshb-wlc" else ":"
@@ -150,6 +150,11 @@ class Audit:
             self.require(coverage == edition["hymnCoverage"], "Rigveda hymn coverage differs from catalogue")
             gaps = {mandala: details["missing"] for mandala, details in coverage.items()
                     if details["missing"]}
+        elif key == "rigveda-accented-sa":
+            sizes = (191, 43, 62, 58, 87, 75, 104, 103, 114, 191)
+            self.require({int(book): sorted(hymns) for book, hymns in groups.items()} ==
+                         {book: list(range(1, count + 1)) for book, count in enumerate(sizes, 1)},
+                         "Accented Sanskrit Rigveda hymn coverage changed")
         else:
             self.require(gaps == KNOWN_SOURCE_GAPS.get(key, edition.get("upstreamNumberingGaps", {})),
                          f"New internal verse gaps in {key}: {gaps}")
