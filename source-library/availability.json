@@ -20,19 +20,19 @@
   {
     "resource": "Gospel of Judas",
     "status": "reference",
-    "url": "https://www.nationalgeographic.com/history/article/gospel-of-judas",
+    "url": "https://www.earlychristianwritings.com/gospeljudas.html",
     "reason": "A complete, independently cleared English translation was not established."
   },
   {
     "resource": "Book of Jubilees",
     "status": "reference",
-    "url": "https://www.ccel.org/ccel/charles/otpseudepig",
+    "url": "https://www.earlyjewishwritings.com/jubilees.html",
     "reason": "A complete digitization of the historical translation was not collated in this release."
   },
   {
     "resource": "Selected Church Fathers",
     "status": "reference",
-    "url": "https://www.ccel.org/fathers",
+    "url": "https://www.newadvent.org/fathers/",
     "reason": "Historical translations are available to review edition by edition. The Didache is bundled separately."
   },
   {
@@ -62,7 +62,7 @@
   {
     "resource": "Egyptian Pyramid Texts and Coffin Texts",
     "status": "reference",
-    "url": "https://www.metmuseum.org/toah/hd/pyrm/hd_pyrm.htm",
+    "url": "https://www.britannica.com/topic/Pyramid-Texts",
     "reason": "Further original-language and translation editions require clearance and glyph-level collation. The Book of the Dead archive is independent."
   },
   {
@@ -74,7 +74,7 @@
   {
     "resource": "Corpus Hermeticum",
     "status": "reference",
-    "url": "https://www.earlychristianwritings.com/hermetica.html",
+    "url": "https://www.britannica.com/topic/Hermetic-writings",
     "reason": "Distinguish the historical translation and abridgments from modern editions before bundling."
   },
   {
@@ -86,7 +86,7 @@
   {
     "resource": "Popol Vuh",
     "status": "reference",
-    "url": "https://www.loc.gov/item/2021669235/",
+    "url": "https://www.britannica.com/topic/Popol-Vuh",
     "reason": "Consult K’iche’ community protocols and a rights-cleared edition before public reproduction or derivative use."
   },
   {
@@ -98,7 +98,7 @@
   {
     "resource": "Biblical Apocrypha",
     "status": "reference",
-    "url": "https://www.ccel.org/ccel/charles/otpseudepig",
+    "url": "https://www.kingjamesbibleonline.org/Apocrypha-Books/",
     "reason": "A separate edition with its exact deuterocanonical scope, digital rights and passage structure remains pending."
   }
 ]

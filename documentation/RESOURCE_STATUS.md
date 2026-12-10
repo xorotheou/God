@@ -1,5 +1,17 @@
 # Production resource status
 
+## Phase II resource release
+
+The current release bundles 55 editions with 191,867 scripture and religious-literature records. The knowledge library has 3,959 entries and 4,346 graph nodes connected by 3,980 edges. Seventeen knowledge datasets, 18 additional SVGs and the fictional creation templates are included. The broader corpus is still in progress.
+
+The measured desktop SQLite index is 283,803,648 bytes. The 41 modular Android packs total 15,364,159 compressed bytes. Package sizes and versions are in the [Android pack index](ANDROID_PACK_INDEX.json). Native Room integration and device measurements are pending.
+
+See [Phase II coverage](PHASE_II.md), the [edition catalogue](../sacred-texts/editions.json), the [licence register](../sacred-texts/licence-register.md) and the [completion report](../resource-completion.json).
+
+## Phase I snapshot
+
+The following figures and scripture gaps describe Phase I. Use the Phase II coverage and edition catalogue for the current release.
+
 The repository includes an offline resource library and a reproducible integrity audit. Production clearance remains open for the items below. [Completion report](../resource-completion.json) · [File manifest](../resource-manifest.json)
 
 ## Sacred texts
@@ -39,7 +51,3 @@ The six pre-existing UI examples are described in the existing UI README. The so
 ## Retrieval and validation
 
 The Python tools index scripture, comparative material and fictional chapters into local SQLite. The tools support incremental ingestion, FTS5, optional local semantic vectors, comparison, stable citations, branch snapshots and explicit scoped proposition checks. The RAG interface accepts an injected text-generation provider. Semantic models are installed independently. An English model and a multilingual model can both generate and search vectors. Modeled-proposition detection covers explicit contradictions. Full multilingual ranking evaluation, live LLM integration and theological inference over unstructured doctrine remain open. [Tool instructions](../resource-library/README.md)
-
-## Phase II resource release
-
-The updated [Phase II coverage](PHASE_II.md), [Android pack index](ANDROID_PACK_INDEX.json), and [completion report](../resource-completion.json) record the new resource scope and remaining gaps. Phase I figures above describe that earlier release.

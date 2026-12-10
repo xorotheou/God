@@ -133,7 +133,7 @@
     "territory": "United States; consult local rights for other territories",
     "retrieved": "2026-12-10",
     "classification": "historical edited publication",
-    "localFile": "source-library/texts/pg:didache-hitchcock-brown.txt.gz",
+    "localFile": "source-library/texts/pg-didache-hitchcock-brown.txt.gz",
     "sha256": "b921419b5afa3ce53138f035e0d9f0e8685cfa7cb1655d845248d418d7478ee7",
     "upstreamSha256": "2a8f41c51db5286e686f0d520c5c5d272a49e9ad940c0d99ee216e8eb89a0550"
   },
@@ -159,7 +159,7 @@
     "territory": "United States; consult local rights for other territories",
     "retrieved": "2026-12-10",
     "classification": "historical edited publication",
-    "localFile": "source-library/texts/pg:enoch-charles.txt.gz",
+    "localFile": "source-library/texts/pg-enoch-charles.txt.gz",
     "sha256": "a1658bc1315c110717f92c062483fbee0adb560694c1b121d7d8e6b01fcb228b",
     "upstreamSha256": "10d325355a810badf67bbbd1fe6bda77dc6e294eae78c2f6c69290188af45b14"
   },

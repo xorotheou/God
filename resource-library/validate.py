@@ -299,6 +299,9 @@ def main():
         knowledge = validate_knowledge()
         for source in read_json(SOURCE).values():
             audit.url(source["url"], source["title"])
+        for item in read_json(ROOT / "source-library/availability.json"):
+            audit.require(bool(item["reason"]), f"Missing availability reason: {item['resource']}")
+            audit.url(item["url"], item["resource"])
     except (OSError, ValueError, KeyError) as error:
         audit.errors.append(f"Knowledge validation: {error}")
         knowledge = {}

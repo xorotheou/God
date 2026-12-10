@@ -9,3 +9,15 @@ Each `*.jsonl.gz` file is UTF-8 JSON Lines. Its IDs are prefixed with the editio
 Read a dataset with `gzip -dc sacred-texts/corpus/tanzil-uthmani.jsonl.gz`. Rebuild all JSONL from local source files with `python resource-library/prepare.py`.
 
 The illustrated Book of the Dead HTML edition is preserved byte for byte in the ordered `egyptian-renouf-illustrated.zip.part*` files. Reassemble it with `cat sacred-texts/corpus/egyptian-renouf-illustrated.zip.part* > egyptian-renouf-illustrated.zip` and extract into a fresh directory. Its complete ZIP SHA-256 and publisher URL are under `supplementalArchive` in the edition record.
+
+## Private Guru Granth Sahib import
+
+Supply a UTF-8 JSONL file or its gzip equivalent that you are authorized to use. Each row requires integer `ang` and `sequence` plus `gurmukhi` text. Optional text fields are `raga`, `author`, `transliteration` and `translation`. Number each Ang's rows consecutively from one.
+
+```sh
+python resource-library/sggs_import.py authorized.jsonl private.sqlite \
+  --edition 'Edition name and revision' --source 'https://edition-source.example/' \
+  --rights 'Terms covering your copy and use'
+```
+
+The importer verifies coverage of Angs 1–1,430 by default and supports explicitly partial imports with `--allow-partial`. Use a new private SQLite path outside the checkout. This database remains separate from the downloadable resource packs.

@@ -263,13 +263,13 @@
     },
     {
       "id": "belief-sacred-symbolism",
-      "version": "880c142c9bf97f251dce57337e2c67bb184f4d9209b9161be75eb0415787d28f",
-      "sha256": "dc9b34f95235163f00b715eef58202b910a27e314859b2559866b931e2600d30",
-      "bytes": 30493,
-      "expandedBytes": 466996,
-      "decodedDatasetBytes": 466613,
+      "version": "02b15ecdca0d657bdf9cfd47fa41962c2f42776ea2d242e607b2b18a69ce58cb",
+      "sha256": "07f0076cb9765ad19745fd7226b9cec3accd32f77c35402a69cd505982d4c25d",
+      "bytes": 30516,
+      "expandedBytes": 467043,
+      "decodedDatasetBytes": 466660,
       "payloadFiles": 2,
-      "file": "belief-sacred-symbolism-880c142c9bf97f25.zip"
+      "file": "belief-sacred-symbolism-02b15ecdca0d657b.zip"
     },
     {
       "id": "belief-ritual-anthropology",
@@ -393,13 +393,13 @@
     },
     {
       "id": "belief-graph",
-      "version": "8023e10762b812b89aef440c257ab3437f728d332de5a17e9edc206f84432d30",
-      "sha256": "d8c627ac2bb86497b9b885e851a540da5185331cabfd862437919a7365576a53",
-      "bytes": 86914,
+      "version": "0b1465fbbb3c71dc38d298ef5a92fea5d9887a4b1398b0f36ab44d334291c292",
+      "sha256": "9696669fcbc67fc775dd3c881e693f75a8c26c4d8a9b67eadfa2f23c9ff93095",
+      "bytes": 86916,
       "expandedBytes": 1750590,
       "decodedDatasetBytes": 1750084,
       "payloadFiles": 3,
-      "file": "belief-graph-8023e10762b812b8.zip"
+      "file": "belief-graph-0b1465fbbb3c71dc.zip"
     },
     {
       "id": "art-phase2",
@@ -412,7 +412,7 @@
       "file": "art-phase2-cdb5a329bea0510e.zip"
     }
   ],
-  "compressedBytes": 15364134,
-  "expandedBytes": 22123148,
-  "decodedDatasetBytes": 132069259
+  "compressedBytes": 15364159,
+  "expandedBytes": 22123195,
+  "decodedDatasetBytes": 132069306
 }

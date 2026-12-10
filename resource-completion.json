@@ -574,7 +574,12 @@
     "sources": 387
   },
   "fileCount": 457,
-  "linkChecks": "skipped by invocation",
+  "linkChecks": {
+    "checked": 840,
+    "reachable": 840,
+    "unreachable": [],
+    "scope": "HTTPS accessibility only. Independent claim-level verification remains open."
+  },
   "phaseII": {
     "validation": {
       "ingestion": "pass",
@@ -632,9 +637,9 @@
     },
     "android": {
       "format": 1,
-      "compressedBytes": 15364134,
-      "expandedBytes": 22123148,
-      "decodedDatasetBytes": 132069259,
+      "compressedBytes": 15364159,
+      "expandedBytes": 22123195,
+      "decodedDatasetBytes": 132069306,
       "packCount": 41,
       "index": "documentation/ANDROID_PACK_INDEX.json"
     },
