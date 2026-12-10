@@ -1,0 +1,2 @@
+# Resource status
+Original SVG assets and five fictional short-form books added. Full sacred corpora and verified licence clearance remain pending; do not claim they are bundled. Six original UI PNGs remain pending binary transfer. Denomination profiles remain research drafts. The import script requires approved metadata and checksums; it does not bypass rights review.
