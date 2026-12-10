@@ -22,15 +22,18 @@ def source_bytes(edition):
 
 def passages(edition, data):
     key = edition["id"]
-    source_links = ({row["locator"]: row["sourceUrl"] for row in json.loads(data)}
-                    if edition["parser"] == "selection" else {})
+    selection = ({row["locator"]: row for row in json.loads(data)}
+                 if edition["parser"] == "selection" else {})
     seen = set()
     for locator, text in parse(edition, data):
         if locator in seen:
             raise ValueError(f"Duplicate passage: {key}/{locator}")
         row = dict(id=f"{key}/{locator}", sourceId=key, locator=locator, text=text,
                    language=edition["language"], rights=edition["rights"],
-                   sourceUrl=source_links.get(locator, edition["sourceUrl"]))
+                   sourceUrl=selection.get(locator, {}).get("sourceUrl", edition["sourceUrl"]))
+        metadata = selection.get(locator, {}).get("passageMetadata")
+        if metadata is not None:
+            row["passageMetadata"] = metadata
         if not seen and edition.get("notice"):
             row["notice"] = edition["notice"]
         if not text.strip():

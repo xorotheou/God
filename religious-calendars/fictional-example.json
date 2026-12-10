@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "era": "Lantern Compact",
+  "epoch": "2032-01-01",
+  "startYear": 1,
+  "week": ["Rill", "Stone", "Leaf", "Flame", "Still"],
+  "months": [{"name": "Waking", "days": 120}, {"name": "Gathering", "days": 120}, {"name": "Keeping", "days": 125}],
+  "leap": {"month": "Keeping", "interval": 4, "skip": 100, "restore": 400},
+  "festivals": [
+    {"id": "open-books", "title": "Open Books", "month": "Waking", "day": 1},
+    {"id": "lantern-work", "title": "Lantern Work", "month": "Gathering", "weekday": "Still", "occurrence": 2},
+    {"id": "extra-light", "title": "The Extra Light", "month": "Keeping", "day": 126},
+    {"id": "renew-compact", "title": "Renewal of the Compact", "month": "Keeping", "day": 120, "every": 3}
+  ]
+}

@@ -29,3 +29,10 @@ Android-first creative studio for building fictional religions and publishing or
 - [SHA-256 file manifest](resource-manifest.json) and [machine-readable completion report](resource-completion.json)
 
 Run `python resource-library/library.py ingest` to build the local SQLite database. Run `python resource-library/validate.py` from a Git checkout to audit the release. The status page records edition coverage and pending production work.
+
+## Phase II belief library
+
+- [Scope and remaining source work](documentation/PHASE_II.md)
+- [Knowledge graph](knowledge-graph/)
+- [Android resource packs](documentation/ANDROID_RESOURCES.md)
+- [External source and permissions register](source-library/availability.json)

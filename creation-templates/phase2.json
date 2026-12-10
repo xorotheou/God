@@ -1,0 +1,32 @@
+{
+  "fictional": true,
+  "literaryForms": [
+    {"id": "parable", "slots": ["ordinary action", "decision", "consequence", "question left open"]},
+    {"id": "hymn", "slots": ["invocation", "natural image", "response", "communal resolve"]},
+    {"id": "lament", "slots": ["name of loss", "remembered place", "witness", "closing breath"]},
+    {"id": "dialogue", "slots": ["question", "claim", "counterexample", "qualified agreement"]},
+    {"id": "aphorism", "slots": ["image", "short contrasting observation", "optional gloss"]},
+    {"id": "origin-myth", "slots": ["initial condition", "intervention", "consequence", "local variant"]},
+    {"id": "creed", "slots": ["shared proposition", "alternative understanding", "right to dissent"]},
+    {"id": "responsory", "slots": ["leader line", "optional participant response", "silent alternative"]},
+    {"id": "charter", "slots": ["rights", "office and powers", "records", "appeal", "amendment"]}
+  ],
+  "rituals": [
+    {"id": "giving-a-name", "context": "Naming or self-naming", "steps": ["Invite a chosen name or silence", "Read a short welcome", "Offer participants their own words if they wish"]},
+    {"id": "seasonal-witness", "context": "Seasonal assembly", "steps": ["Gather in an accessible public space", "Notice two local seasonal changes", "Share a voluntary cultural or ecological observation"]},
+    {"id": "memory-table", "context": "Memorial", "steps": ["Offer a quiet point of entry and exit", "Invite a written memory or a silent gesture", "Let contributors decide whether to retain or take home their contribution"]},
+    {"id": "repair-agreement", "context": "Voluntary reconciliation", "steps": ["Offer independent support", "Invite each party to decline or pause", "Record agreed repair only with consent", "Offer an independent appeal"]}
+  ],
+  "governance": {
+    "membership": "Voluntary entry and equally simple withdrawal. Belief, doubt and dissent do not restrict access to civil services or personal property.",
+    "authority": "Office descriptions define term lengths, appointments, removals and powers. No role may determine a member’s civil rights.",
+    "finances": "Publish aggregate budgets and conflicts of interest. Require two independent approvals for disbursements.",
+    "property": "Keep property records separate from personal gifts and account for restrictions on use under applicable law.",
+    "amendments": "Publish a draft and comment deadline before voting. Record changes and their effective date without rewriting the previous version.",
+    "appeals": "Use a reviewer outside the original decision and allow parties to leave the process or seek outside advice."
+  },
+  "language": {"fictional": true, "name": "Taveli", "consonants": ["t","v","l","m","n","r","s","k"], "vowels": ["a","e","i","o","u"], "syllable": "CV", "wordOrder": "SOV",
+               "grammar": {"pluralSuffix":"li","questionParticle":"ve","negationParticle":"na","adjectivePosition":"follows noun"},
+               "writing":{"type":"romanized sample","direction":"left-to-right","permittedMarks":["·","○","◇"]},
+               "lexicon":[{"word":"tave","gloss":"lamplight"},{"word":"mori","gloss":"reed"},{"word":"sena","gloss":"assembly"},{"word":"kalu","gloss":"to remember"}]}
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "resource": "Dead Sea Scrolls selections",
+    "status": "reference",
+    "url": "https://www.deadseascrolls.org.il/",
+    "reason": "Original artifacts and modern images or editions have separate rights. The Israel Antiquities Authority digital library is an external reference."
+  },
+  {
+    "resource": "Nag Hammadi texts and Gospel of Thomas",
+    "status": "reference",
+    "url": "https://ccdl.claremont.edu/digital/collection/nha",
+    "reason": "Claremont's archive provides primary documentary context. A cleared complete translation of the Coptic Thomas and other tractates was not established."
+  },
+  {
+    "resource": "Gospel of Mary",
+    "status": "reference",
+    "url": "https://www.earlychristianwritings.com/gospelmary.html",
+    "reason": "Modern translations and reconstructions need independent clearance, and manuscript lacunae must be preserved."
+  },
+  {
+    "resource": "Gospel of Judas",
+    "status": "reference",
+    "url": "https://www.nationalgeographic.com/history/article/gospel-of-judas",
+    "reason": "A complete, independently cleared English translation was not established."
+  },
+  {
+    "resource": "Book of Jubilees",
+    "status": "reference",
+    "url": "https://www.ccel.org/ccel/charles/otpseudepig",
+    "reason": "A complete digitization of the historical translation was not collated in this release."
+  },
+  {
+    "resource": "Selected Church Fathers",
+    "status": "reference",
+    "url": "https://www.ccel.org/fathers",
+    "reason": "Historical translations are available to review edition by edition. The Didache is bundled separately."
+  },
+  {
+    "resource": "Selected Hadith collections",
+    "status": "reference",
+    "url": "https://sunnah.com/",
+    "reason": "Each Arabic transcription and translation has distinct provenance and redistribution terms."
+  },
+  {
+    "resource": "Islamic mystical and theological literature",
+    "status": "reference",
+    "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/",
+    "reason": "Comparative records are bundled. Full textual editions remain pending."
+  },
+  {
+    "resource": "Jain Agamas and philosophical literature",
+    "status": "reference",
+    "url": "https://jainelibrary.org/",
+    "reason": "Identify a specific text, edition and permission before copying."
+  },
+  {
+    "resource": "Baháʼí authoritative writings",
+    "status": "reference",
+    "url": "https://www.bahai.org/library/authoritative-texts/",
+    "reason": "Publisher links retained pending verification of the redistribution terms of each desired text."
+  },
+  {
+    "resource": "Egyptian Pyramid Texts and Coffin Texts",
+    "status": "reference",
+    "url": "https://www.metmuseum.org/toah/hd/pyrm/hd_pyrm.htm",
+    "reason": "Further original-language and translation editions require clearance and glyph-level collation. The Book of the Dead archive is independent."
+  },
+  {
+    "resource": "Orphic Hymns and Chaldean Oracles",
+    "status": "reference",
+    "url": "https://www.perseus.tufts.edu/",
+    "reason": "A scope-matched, verified text and translation were not acquired."
+  },
+  {
+    "resource": "Corpus Hermeticum",
+    "status": "reference",
+    "url": "https://www.earlychristianwritings.com/hermetica.html",
+    "reason": "Distinguish the historical translation and abridgments from modern editions before bundling."
+  },
+  {
+    "resource": "Enuma Elish and Atrahasis",
+    "status": "reference",
+    "url": "https://www.worldhistory.org/Enuma_Elish/",
+    "reason": "Modern translations and tablet reassemblies require review. The Old Babylonian Gilgamesh witness is separate."
+  },
+  {
+    "resource": "Popol Vuh",
+    "status": "reference",
+    "url": "https://www.loc.gov/item/2021669235/",
+    "reason": "Consult K’iche’ community protocols and a rights-cleared edition before public reproduction or derivative use."
+  },
+  {
+    "resource": "Selected Indigenous oral traditions",
+    "status": "permission-required",
+    "url": "https://www.wipo.int/tk/en/folklore/",
+    "reason": "Community-specific consent, cultural protocols, intended audience and custodianship must be established before collecting or redistributing material."
+  },
+  {
+    "resource": "Biblical Apocrypha",
+    "status": "reference",
+    "url": "https://www.ccel.org/ccel/charles/otpseudepig",
+    "reason": "A separate edition with its exact deuterocanonical scope, digital rights and passage structure remains pending."
+  }
+]

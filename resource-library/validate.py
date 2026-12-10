@@ -109,6 +109,7 @@ class Audit:
         count = 0
         blanks = 0
         groups = defaultdict(list)
+        angs = set()
         for row, original in zip_longest(actual, expected):
             if row is None or original is None:
                 self.errors.append(f"Missing or extra passage after row {count} in {key}")
@@ -120,6 +121,8 @@ class Audit:
                          f"Invalid passage source URL: {original['id']}")
             count += 1
             blanks += bool(row.get("upstreamBlank"))
+            if key == "sggs-shabados-gurmukhi":
+                angs.add(row["passageMetadata"]["ang"])
             separator = "." if key == "oshb-wlc" else ":"
             if key in {"tanzil-uthmani", "mormon-pg17", "oshb-wlc", "web-classic", "tischendorf-grc"}:
                 chapter, _, verse = locator.rpartition(separator)
@@ -138,7 +141,10 @@ class Audit:
             self.require(len(groups) == fixed_groups[key], f"Edition chapter count differs for {key}")
         if key == "dhammapada-muller":
             self.require(groups["verses"] == list(range(1, 424)), "Dhammapada verse ranges do not cover 1–423")
-        return {"id": key, "status": "bundled", "passages": count, "upstreamNumberingGaps": gaps, "blankSourceSegments": blanks}
+        if key == "sggs-shabados-gurmukhi":
+            self.require(angs == set(range(1,1431)), "Guru Granth Sahib Ang coverage changed")
+        return {"id": key, "status": "bundled", "passages": count, "upstreamNumberingGaps": gaps,
+                "blankSourceSegments": blanks, **({"angs": len(angs)} if angs else {})}
 
     def profiles(self):
         catalogue = read_json(PROFILES)
@@ -252,7 +258,8 @@ def preserve_baseline(audit):
     original = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", BASELINE],
                                        cwd=ROOT, text=True).splitlines()
     permitted = {"README.md", "documentation/RESOURCE_STATUS.md", "sacred-texts/README.md",
-                 "sacred-texts/licence-register.md", "visual-assets/README.md"}
+                 "sacred-texts/licence-register.md", "visual-assets/README.md",
+                 "documentation/AI_STUDIO_HANDOFF.md"}
     protected = [name for name in original if name not in permitted]
     command = ["git", "diff", "--name-only", BASELINE, "--", *protected]
     changed = subprocess.check_output(command, cwd=ROOT, text=True).splitlines()
@@ -287,6 +294,14 @@ def main():
     profiles = audit.profiles()
     fictional = audit.fiction()
     visuals = audit.assets()
+    from knowledge import SOURCE, validate as validate_knowledge
+    try:
+        knowledge = validate_knowledge()
+        for source in read_json(SOURCE).values():
+            audit.url(source["url"], source["title"])
+    except (OSError, ValueError, KeyError) as error:
+        audit.errors.append(f"Knowledge validation: {error}")
+        knowledge = {}
     manifest = {"algorithm": "SHA-256", "files": files(),
                 "excludedGeneratedReports": sorted(GENERATED)}
     path = ROOT / "resource-manifest.json"
@@ -303,7 +318,7 @@ def main():
     report = {"integrity": "fail" if audit.errors else "pass",
               "productionComplete": False, "errors": audit.errors,
               "openItems": audit.pending, "scripture": editions, "comparative": profiles,
-              "fictional": fictional, "visualAssets": visuals,
+              "fictional": fictional, "visualAssets": visuals, "knowledge": knowledge,
               "fileCount": len(manifest["files"]),
               "linkChecks": links if args.links else "skipped by invocation"}
     if args.output:

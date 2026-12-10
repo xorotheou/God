@@ -4,3 +4,7 @@ __pycache__/
 *.sqlite-wal
 *.sqlite-shm
 .venv/
+
+# User-supplied sacred texts and generated offline packages
+private-resources/
+android-packs-output/

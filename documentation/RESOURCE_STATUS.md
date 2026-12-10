@@ -39,3 +39,7 @@ The six pre-existing UI examples are described in the existing UI README. The so
 ## Retrieval and validation
 
 The Python tools index scripture, comparative material and fictional chapters into local SQLite. The tools support incremental ingestion, FTS5, optional local semantic vectors, comparison, stable citations, branch snapshots and explicit scoped proposition checks. The RAG interface accepts an injected text-generation provider. Semantic models are installed independently. An English model and a multilingual model can both generate and search vectors. Modeled-proposition detection covers explicit contradictions. Full multilingual ranking evaluation, live LLM integration and theological inference over unstructured doctrine remain open. [Tool instructions](../resource-library/README.md)
+
+## Phase II resource release
+
+The updated [Phase II coverage](PHASE_II.md), [Android pack index](ANDROID_PACK_INDEX.json), and [completion report](../resource-completion.json) record the new resource scope and remaining gaps. Phase I figures above describe that earlier release.

@@ -1,0 +1,98 @@
+"""Integration checks with bundled corpora and an isolated SGGS import."""
+import argparse
+import gzip
+import json
+from pathlib import Path
+import tempfile
+
+import android_packs
+import knowledge
+import library
+from ritual_calendar import generate
+from sggs_import import import_private
+
+
+def must(condition, diagnostic):
+    if not condition:
+        raise AssertionError(diagnostic)
+
+
+def execute(packs):
+    with tempfile.TemporaryDirectory() as folder:
+        folder=Path(folder)
+        db_path=folder/"test.sqlite"
+        db=library.open_db(db_path)
+        try:
+            indexed=library.ingest(db)
+            must(indexed["records"]>175000,"expanded corpus not indexed")
+            must(not library.ingest(db)["updated"],"identical import changed resources")
+            for query, source in (
+                ("Hercules","belief:mythology"), ("bairn","belief:superstition"),
+                ("tortoise","belief:folklore"),("Borobudur","belief:sacred-places"),
+                ("Bodhisattva","lotus-kern"),("Koine","belief:sacred-languages"),
+                ("ੴ","sggs-shabados-gurmukhi"),("Zarathushtra","avesta-yasna-ae")
+            ):
+                if source=="sggs-shabados-gurmukhi":
+                    query="ਸਤਿ"
+                must(library.context(db,query,source=source),f"no results for {source}")
+            source=library.citation(db,"sggs-shabados-gurmukhi/ang-0001/0NVY")
+            must(source["text"].startswith("ੴ ਸਤਿ ਨਾਮੁ") and source["metadata"]["passageMetadata"]["ang"]==1,
+                 "SGGS exact first line and Ang")
+            hit=library.context(db,"bairn",source="belief:superstition")[0]
+            must(hit["evidence"]=="documented-folklore" and hit["culture"],"RAG misses source context")
+            graph=knowledge.validate()
+            knowledge.index(db)
+            must(db.execute("PRAGMA foreign_key_check").fetchall()==[],"SQLite graph foreign keys")
+            must(knowledge.neighbors(db,"myth:enoch-watchers","shares-motif-with","conceptual-similarity"),
+                 "documented cross-cultural motif comparison")
+            must(not knowledge.neighbors(db,"myth:enoch-watchers","influenced-by"),"motif assigned historical influence")
+
+            # Exercise the fallback with a real, cleared scripture line. Require full Ang coverage by default.
+            payload=folder/"source.jsonl.gz"
+            with gzip.open(payload,"wt",encoding="utf-8") as handle:
+                handle.write(json.dumps({"ang":1,"sequence":1,"gurmukhi":source["text"]},ensure_ascii=False)+"\n")
+            args=(payload,folder/"private.sqlite","test subset",source["url"],"Bundled original Gurmukhi")
+            try:
+                import_private(*args)
+            except ValueError as error:
+                must("Missing 1429 Angs" in str(error),"unexpected coverage result")
+            else:
+                raise AssertionError("partial input passed the default coverage check")
+            private=import_private(*args,allow_partial=True)
+            must(private["passages"]==1 and private["missingAngs"]==1429,"private import result")
+            local=library.open_db(args[1])
+            try:
+                must(library.citation(local,"private-sggs/ang-0001/1")["text"]==source["text"],
+                     "private scripture changed")
+                try:
+                    library.ingest(local)
+                except ValueError:
+                    pass
+                else:
+                    raise AssertionError("public ingestion replaced a private library")
+            finally:
+                local.close()
+            spec=json.loads((library.ROOT/"religious-calendars/fictional-example.json").read_bytes())
+            dates=generate(spec,8)
+            must(dates[0]["civilDate"]=="2032-01-01","incorrect civil epoch")
+            must([r["year"] for r in dates if r["id"]=="extra-light"]==[4,8],"incorrect leap recurrence")
+            must(all(r["weekday"]=="Still" for r in dates if r["id"]=="lantern-work"),"incorrect weekday recurrence")
+            spec["startYear"]=99
+            must(not any(r["id"]=="extra-light" for r in generate(spec,2)),"incorrect century skip")
+            spec["startYear"]=399
+            must(any(r["id"]=="extra-light" and r["year"]==400 for r in generate(spec,2)),"incorrect leap restoration")
+        finally:
+            db.close()
+        # This is the actual SQLite on disk, including the FTS and graph indexes built above.
+        return dict(ingestion="pass",unchangedImport="pass",indexedRecords=indexed["records"],
+                    sqliteWithFtsAndGraphBytes=db_path.stat().st_size,keywordRetrieval="pass",
+                    passageAndAng="pass",ragContextLabeling="pass",graphForeignKeys="pass",
+                    motifComparison="pass",privateImport="pass",calendar="pass",
+                    graph=graph,android=android_packs.build(packs))
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--packs",type=Path,required=True)
+    opt=cli.parse_args()
+    print(json.dumps(execute(opt.packs),ensure_ascii=False,indent=2))

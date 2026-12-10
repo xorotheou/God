@@ -14,3 +14,11 @@ The per-edition release records in [editions.json](editions.json) give the sourc
 - Guru Granth Sahib and the full Avesta have unavailable-for-bundling entries with source references and clearance reasons.
 
 The extension adds Kumārajīva’s Lotus Sutra and Vedic Sanskrit selections using pinned Wikisource revisions, both in the original historical language of the respective witness. Sanskrit Wikisource is the bundled source. The Aufrecht GRETIL transcription carries a separate noncommercial condition and is outside this distribution. The Avestan Vendidad and Visperad entries use the Zoroastrian Archives copies covered by its copying notice. The separately copyrighted digital Yasna was excluded. The additional Greek works use the CC BY-SA 4.0 Perseus TEI releases with their licensing headers intact.
+
+## Phase II editions
+
+The [edition catalogue](editions.json) records edition-level rights, edition identifiers, language, retrieval dates, source links, scope and source SHA-256. Historical public-domain assertions apply to the stated jurisdiction. Wikisource revisions carry their own attribution and share-alike terms.
+
+The Shabad OS 4.8.7 release’s Gurbani data declaration applies to the source text itself. The export selects source_id 1 and historical factual Ang, Shabad, author and Raga metadata. Translation and transliteration tables from that release were excluded. See the [version-specific data declaration](https://github.com/shabados/database/blob/4.8.7/README.md#gurbani-and-panthic-compositions).
+
+The Avesta.org Visperad witness was withdrawn from the current release after review of its private-use notice in the source markup. The catalogue retains the reference. Separately cleared witnesses may be added when their rights are established.

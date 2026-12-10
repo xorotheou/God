@@ -1,0 +1,418 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "scripture-analects",
+      "version": "950a5122159bd71f6ad1967f47cbc2890811ecec4b554bc580cb0d6ed3cca86c",
+      "sha256": "27e0fa9d9e5cd33b46771243df8af126e4e119fb71cf1ecf0120f7ce3eca75ae",
+      "bytes": 121705,
+      "expandedBytes": 122222,
+      "decodedDatasetBytes": 332523,
+      "payloadFiles": 3,
+      "file": "scripture-analects-950a5122159bd71f.zip"
+    },
+    {
+      "id": "scripture-ancient-egyptian-religious-texts",
+      "version": "a3847c05600a33a85fc1ccd84e53ce61c87889c4a4c50301e03e6f47a2c1b2d0",
+      "sha256": "2823e59d6b52c230b6b08853cd0e427c741f21f4134822e078e9b10bb2330fad",
+      "bytes": 368363,
+      "expandedBytes": 368384,
+      "decodedDatasetBytes": 2289763,
+      "payloadFiles": 2,
+      "file": "scripture-ancient-egyptian-religious-texts-a3847c05600a33a8.zip"
+    },
+    {
+      "id": "scripture-ancient-greek-religious-texts",
+      "version": "a6a5f81d4266071d52a9191c0eb3ff8ce997b63276b928e949d74e659a56b0d9",
+      "sha256": "50b216e6e4065615f5c1281a723e7af93fb912f8c07fc4e20664aeb1219b8c32",
+      "bytes": 212438,
+      "expandedBytes": 215144,
+      "decodedDatasetBytes": 1352422,
+      "payloadFiles": 6,
+      "file": "scripture-ancient-greek-religious-texts-a6a5f81d4266071d.zip"
+    },
+    {
+      "id": "scripture-avesta",
+      "version": "f7c5dbeb43f6e6ca67b823726d6b1d74b0fc85ce42b719969b8e72d88d41275f",
+      "sha256": "ae4a32d935861c2ba1695222a51ace1c51a70631cb4dea9acf7977c408ba3664",
+      "bytes": 107971,
+      "expandedBytes": 111630,
+      "decodedDatasetBytes": 484749,
+      "payloadFiles": 5,
+      "file": "scripture-avesta-f7c5dbeb43f6e6ca.zip"
+    },
+    {
+      "id": "scripture-bhagavad-gita",
+      "version": "e533307b98ba4a4c9d6552ec3b0f297af89fad032426f329aa0193f139d1a070",
+      "sha256": "b0af26736382999500e5829f91dcdb1dbbb5663230ebbcbf0654ec38f9457ca6",
+      "bytes": 96658,
+      "expandedBytes": 97325,
+      "decodedDatasetBytes": 537602,
+      "payloadFiles": 3,
+      "file": "scripture-bhagavad-gita-e533307b98ba4a4c.zip"
+    },
+    {
+      "id": "scripture-bible",
+      "version": "04ca2f12287a8b85b53c53eb12ca86a0f87ac8ed32a5e9259b9d887f736b94ba",
+      "sha256": "c7e8b4cbfef84e7a931487823efb5a5a3d106dfcb8b9d674ca94175d7f3d3664",
+      "bytes": 2538510,
+      "expandedBytes": 2538538,
+      "decodedDatasetBytes": 17283104,
+      "payloadFiles": 3,
+      "file": "scripture-bible-04ca2f12287a8b85.zip"
+    },
+    {
+      "id": "scripture-biblical-apocrypha",
+      "version": "abbe540a16f98a83fa3a8df602bff3b34ef9a5805c5e8d3f8eba948b5cc1eec8",
+      "sha256": "da474ad366690a9d646d34c15fae88168897e2ac48cae5da28bd7176bffa0933",
+      "bytes": 48280,
+      "expandedBytes": 48487,
+      "decodedDatasetBytes": 153269,
+      "payloadFiles": 2,
+      "file": "scripture-biblical-apocrypha-abbe540a16f98a83.zip"
+    },
+    {
+      "id": "scripture-book-of-mormon",
+      "version": "1a99a28eb371ff8b189a998627b49515abe2dc777a2e669292a5eba88ec0b4d4",
+      "sha256": "7969da19b34df7106273696f58f10f6d929728bbc4bcfeafa262395ca986af1a",
+      "bytes": 518454,
+      "expandedBytes": 518414,
+      "decodedDatasetBytes": 3354168,
+      "payloadFiles": 2,
+      "file": "scripture-book-of-mormon-1a99a28eb371ff8b.zip"
+    },
+    {
+      "id": "scripture-buddhist-sutras",
+      "version": "0a756708d134d345bb7bb7802c01903a02213153fdb8364c3bc65389cba673fb",
+      "sha256": "4223ff7d41a3cf9bf78a1fa19b47582c81bebf43d7d41684e52a1498c35ec4bd",
+      "bytes": 733303,
+      "expandedBytes": 739553,
+      "decodedDatasetBytes": 5345081,
+      "payloadFiles": 7,
+      "file": "scripture-buddhist-sutras-0a756708d134d345.zip"
+    },
+    {
+      "id": "scripture-dhammapada",
+      "version": "f9933364af7c286bc08615e36db38ad1429614dda916f09fcbb33d5eb463c1c6",
+      "sha256": "7c543bf4ae737c9e2a0e694d83320b9faeaf0552b498c6846a20297452ba1e2b",
+      "bytes": 115548,
+      "expandedBytes": 117496,
+      "decodedDatasetBytes": 1714960,
+      "payloadFiles": 4,
+      "file": "scripture-dhammapada-f9933364af7c286b.zip"
+    },
+    {
+      "id": "scripture-early-christian-writings",
+      "version": "719f6e9ffa0e849df2999ba8f3b57a5cdc54ece1b06afe6d498faeed2ad5e5cc",
+      "sha256": "c678127d308d1fefe7d3d023c713650855a54f1fb414c8674415755f00e58905",
+      "bytes": 16913,
+      "expandedBytes": 17137,
+      "decodedDatasetBytes": 48942,
+      "payloadFiles": 2,
+      "file": "scripture-early-christian-writings-719f6e9ffa0e849d.zip"
+    },
+    {
+      "id": "scripture-guru-granth-sahib",
+      "version": "dc0aac2d788a90b09f0cf1b5ca13902c4547a530ce42411959914704c62cfb72",
+      "sha256": "a05c038336ca886a7bab2bf031d481604255f93649d4ddfac213b521afa3dea8",
+      "bytes": 2671229,
+      "expandedBytes": 2672892,
+      "decodedDatasetBytes": 53856742,
+      "payloadFiles": 2,
+      "file": "scripture-guru-granth-sahib-dc0aac2d788a90b0.zip"
+    },
+    {
+      "id": "scripture-japanese-religious-chronicles",
+      "version": "e4ce15c66f42f454dcf1c03174204fb34db03e35dd073d58b6a90791037e933c",
+      "sha256": "07f410518f1e2d37aae1946b5ad049f98811a555cf1d79b687bc6369596c7cda",
+      "bytes": 524277,
+      "expandedBytes": 535867,
+      "decodedDatasetBytes": 1722463,
+      "payloadFiles": 3,
+      "file": "scripture-japanese-religious-chronicles-e4ce15c66f42f454.zip"
+    },
+    {
+      "id": "scripture-jewish-religious-literature",
+      "version": "970dc7e42d10f85a3c54cf4e61dea03ef5a9ab1ace4baa5b9b57e4012abd2c9f",
+      "sha256": "3042ffc9b92ee7a6f4f3be7bfd1a82c7c95665b971a62c4f60244ca1eda8671d",
+      "bytes": 403014,
+      "expandedBytes": 403052,
+      "decodedDatasetBytes": 2195545,
+      "payloadFiles": 2,
+      "file": "scripture-jewish-religious-literature-970dc7e42d10f85a.zip"
+    },
+    {
+      "id": "scripture-mesopotamian-religious-literature",
+      "version": "08f3b4e94b1bea72c83ebc2aff69817127aef58a96fc71170573494ff23be33f",
+      "sha256": "7d092db9bcebdd37b36ebe9de6f7125f7f4fdc4248b1a6fb028c845f9a92ada5",
+      "bytes": 97357,
+      "expandedBytes": 97473,
+      "decodedDatasetBytes": 396904,
+      "payloadFiles": 2,
+      "file": "scripture-mesopotamian-religious-literature-08f3b4e94b1bea72.zip"
+    },
+    {
+      "id": "scripture-norse-eddas",
+      "version": "0b20306dd74a074ff200480cff51913721c5982d5965ac80166fecb48c04bce2",
+      "sha256": "35f31f3edbebb6289c14856fe04f1962c9676fe8ff755dd3262cb38400ba3da8",
+      "bytes": 701211,
+      "expandedBytes": 702313,
+      "decodedDatasetBytes": 2728234,
+      "payloadFiles": 4,
+      "file": "scripture-norse-eddas-0b20306dd74a074f.zip"
+    },
+    {
+      "id": "scripture-quran",
+      "version": "13db45633427cf5180fcb772b2f3d062d97295458fc8097fa51506948f9789b6",
+      "sha256": "d812a81a8dc39ef34b943bfab0a4fccf7debc81a21b57ccbaab1d65637b46272",
+      "bytes": 885390,
+      "expandedBytes": 886232,
+      "decodedDatasetBytes": 6328008,
+      "payloadFiles": 3,
+      "file": "scripture-quran-13db45633427cf51.zip"
+    },
+    {
+      "id": "scripture-selected-vedas",
+      "version": "1bae0daf73ac420b3f861b6c5904cfaac5e790a8b4ecb143c488b54b11b088f4",
+      "sha256": "f0d9e876e8d1246b558dc4bb47ac48785711a912bd16c098588feecfcf100f5e",
+      "bytes": 1064580,
+      "expandedBytes": 1070195,
+      "decodedDatasetBytes": 7540196,
+      "payloadFiles": 8,
+      "file": "scripture-selected-vedas-1bae0daf73ac420b.zip"
+    },
+    {
+      "id": "scripture-tao-te-ching",
+      "version": "3acad928502c2d848a7b5319933af43ca21a62cf91562fecd8e8f044e82d7c7e",
+      "sha256": "0d13c17e815d07402dd9f30aabe80b18663ab60ba7b4c8018094fcbd1b605ed0",
+      "bytes": 38894,
+      "expandedBytes": 39422,
+      "decodedDatasetBytes": 184978,
+      "payloadFiles": 3,
+      "file": "scripture-tao-te-ching-3acad928502c2d84.zip"
+    },
+    {
+      "id": "scripture-torah-and-tanakh",
+      "version": "0843957d62966a7788df766c1e098f4aaf2d0ebede1846726eaee78240b40803",
+      "sha256": "cde92ee4f3dc02b89ae18797d8338ec84d5a789921170a2134f303c5d533dc50",
+      "bytes": 1726675,
+      "expandedBytes": 1726292,
+      "decodedDatasetBytes": 12949950,
+      "payloadFiles": 2,
+      "file": "scripture-torah-and-tanakh-0843957d62966a77.zip"
+    },
+    {
+      "id": "scripture-upanishads",
+      "version": "2e2d5902611daf83786eac9d7e3b55bd8c9b0bde983d1a385be6b36e3f3b0362",
+      "sha256": "360bb07cba216957b9c7c6fc0a404b453a2a2dd9a552ef7429b320978ca8ec5d",
+      "bytes": 645903,
+      "expandedBytes": 648693,
+      "decodedDatasetBytes": 2283516,
+      "payloadFiles": 6,
+      "file": "scripture-upanishads-2e2d5902611daf83.zip"
+    },
+    {
+      "id": "scripture-zhuangzi",
+      "version": "f5d189b8d4b589829e3f445afd932b92675ed1463661c1ec1ac0fe27cf8177e0",
+      "sha256": "f3295263bd5b6df260470ccd6cbff1fbdea484ca1e8371750c81a7a9a42e3eda",
+      "bytes": 327953,
+      "expandedBytes": 330010,
+      "decodedDatasetBytes": 879534,
+      "payloadFiles": 3,
+      "file": "scripture-zhuangzi-f5d189b8d4b58982.zip"
+    },
+    {
+      "id": "belief-mythology",
+      "version": "f36ea0814b1bf29fa31876cf2e28287633cdf7445a9a3b4e700762d22b831d03",
+      "sha256": "67654d29b419f73ad7e39ed0141473b21d1da98907584ca41fbf01c7f0d7065f",
+      "bytes": 241321,
+      "expandedBytes": 1161447,
+      "decodedDatasetBytes": 1161077,
+      "payloadFiles": 2,
+      "file": "belief-mythology-f36ea0814b1bf29f.zip"
+    },
+    {
+      "id": "belief-folklore",
+      "version": "1134a5477e8f1b183ca759e733bf7038145995dd4986b87643da9856d6043144",
+      "sha256": "bbc74151932c037970c90315a9ed9595ed882f3b2277fd3a8ab1c95394fd9923",
+      "bytes": 738767,
+      "expandedBytes": 2427933,
+      "decodedDatasetBytes": 2427565,
+      "payloadFiles": 2,
+      "file": "belief-folklore-1134a5477e8f1b18.zip"
+    },
+    {
+      "id": "belief-superstition",
+      "version": "5d5d426d8599fc7ec1de9f5cb8388e508e44e506d3d7990abe904b4cad3be544",
+      "sha256": "c182241d8e3029db5b1e8e059a04174bc34b0e5da69669a183b2c847ac46f167",
+      "bytes": 110288,
+      "expandedBytes": 1442411,
+      "decodedDatasetBytes": 1442036,
+      "payloadFiles": 2,
+      "file": "belief-superstition-5d5d426d8599fc7e.zip"
+    },
+    {
+      "id": "belief-supernatural-entities",
+      "version": "29340964f9e928f6f16e7cf94181b13e87e1bd9e96fd575f2131c2584757d834",
+      "sha256": "3298073b4fcc54fc6760fdec58b096e131e8502efc9629c3b1d37ab049e1737a",
+      "bytes": 107267,
+      "expandedBytes": 338995,
+      "decodedDatasetBytes": 338602,
+      "payloadFiles": 2,
+      "file": "belief-supernatural-entities-29340964f9e928f6.zip"
+    },
+    {
+      "id": "belief-sacred-symbolism",
+      "version": "880c142c9bf97f251dce57337e2c67bb184f4d9209b9161be75eb0415787d28f",
+      "sha256": "dc9b34f95235163f00b715eef58202b910a27e314859b2559866b931e2600d30",
+      "bytes": 30493,
+      "expandedBytes": 466996,
+      "decodedDatasetBytes": 466613,
+      "payloadFiles": 2,
+      "file": "belief-sacred-symbolism-880c142c9bf97f25.zip"
+    },
+    {
+      "id": "belief-ritual-anthropology",
+      "version": "73d4cd84c05ed13255dd15c57497081bda8a843ccd53514cf51f04c57e7010d5",
+      "sha256": "a0ee3f793d75a89accd226ffa22330b5fb0a75879a3c5762f0cf0032519e6477",
+      "bytes": 2690,
+      "expandedBytes": 8746,
+      "decodedDatasetBytes": 8359,
+      "payloadFiles": 2,
+      "file": "belief-ritual-anthropology-73d4cd84c05ed132.zip"
+    },
+    {
+      "id": "belief-sacred-places",
+      "version": "d5b87680206d9ffe19793e083c89c95a13f2b11afd1a4d74b47144ed53432fac",
+      "sha256": "f299e0bea4c7070b48f210cb1dd8e8656ad5f6e3c2b88b5361aeebe91dda4940",
+      "bytes": 29230,
+      "expandedBytes": 314190,
+      "decodedDatasetBytes": 313811,
+      "payloadFiles": 2,
+      "file": "belief-sacred-places-d5b87680206d9ffe.zip"
+    },
+    {
+      "id": "belief-religious-architecture",
+      "version": "918f740949b1abd814ec723a7984293ed777a0fd9d1fb77e1fb2372bed9b78a9",
+      "sha256": "9a827f662fb60dee96d82be89d834049394476d8f0298c5669a47871406e9f00",
+      "bytes": 1574,
+      "expandedBytes": 2775,
+      "decodedDatasetBytes": 2382,
+      "payloadFiles": 2,
+      "file": "belief-religious-architecture-918f740949b1abd8.zip"
+    },
+    {
+      "id": "belief-religious-calendars",
+      "version": "f29ec4e4b1e5ca2150464b4bb6ab4d2fb62e25db7140b64849742fa46aa5e5ec",
+      "sha256": "f938a6e06abc72c68d8261b6e8ec115b119d5c7f862f316b1ef7730d8fd51343",
+      "bytes": 2928,
+      "expandedBytes": 11619,
+      "decodedDatasetBytes": 11232,
+      "payloadFiles": 2,
+      "file": "belief-religious-calendars-f29ec4e4b1e5ca21.zip"
+    },
+    {
+      "id": "belief-religious-philosophy",
+      "version": "f04b285fa7f6333240ede6dac2ddafae8a5d56a44c5e9c109417ad0573dc779f",
+      "sha256": "40534d49266e34aa2bac567d995a13dc64a9b71c8e2828eb16c2f146f0254a41",
+      "bytes": 5631,
+      "expandedBytes": 33800,
+      "decodedDatasetBytes": 33409,
+      "payloadFiles": 2,
+      "file": "belief-religious-philosophy-f04b285fa7f63332.zip"
+    },
+    {
+      "id": "belief-sociology-of-religion",
+      "version": "3a3023a340ce781f0fa5df0a1c845f043530e85677a64595a0d6e019e1d54e24",
+      "sha256": "2fdbe9ea33edc90761e774c067ae15e25e0b0d41d54f6471d6ae72252aaae24e",
+      "bytes": 2737,
+      "expandedBytes": 9092,
+      "decodedDatasetBytes": 8701,
+      "payloadFiles": 2,
+      "file": "belief-sociology-of-religion-3a3023a340ce781f.zip"
+    },
+    {
+      "id": "belief-psychology-of-religion",
+      "version": "3b516d454d12e06320ae38d449bc930a68e8681dcdde5202ab6303ed4b6eeab9",
+      "sha256": "5d73e50ceba29a04e81c4365e1b86f407bf5b1dcbcfecde4d3487e7581b7893c",
+      "bytes": 2387,
+      "expandedBytes": 8592,
+      "decodedDatasetBytes": 8199,
+      "payloadFiles": 2,
+      "file": "belief-psychology-of-religion-3b516d454d12e063.zip"
+    },
+    {
+      "id": "belief-modern-religious-movements",
+      "version": "be6686314ef596d4a2b4415ad8deabe5c80bc8b7aab27054e5f3f0d6556223d3",
+      "sha256": "58af9609e5fa63cf9f8a1200c5bc52fd6145594c3decd38e86a54561f5b42d96",
+      "bytes": 2472,
+      "expandedBytes": 7496,
+      "decodedDatasetBytes": 7095,
+      "payloadFiles": 2,
+      "file": "belief-modern-religious-movements-be6686314ef596d4.zip"
+    },
+    {
+      "id": "belief-sacred-languages",
+      "version": "7afe14da214c402d6b8c0b99a24f13c50d3ec4e6a84be1db626c399091046c99",
+      "sha256": "8bda46911c7aeb12ef990bfc8dabd15e1cca1be521bbd455a65bfb97e48cb5e9",
+      "bytes": 2073,
+      "expandedBytes": 6263,
+      "decodedDatasetBytes": 5882,
+      "payloadFiles": 2,
+      "file": "belief-sacred-languages-7afe14da214c402d.zip"
+    },
+    {
+      "id": "belief-esoteric-traditions",
+      "version": "2773d13d48c210d9e5e2f9a5945468a8f00126d814cb98c1a856245d8ea49c12",
+      "sha256": "b574c179a42a72ce11ad2ee1e1c4d8850093da61673d261e5b52604caf4836a5",
+      "bytes": 3427,
+      "expandedBytes": 14672,
+      "decodedDatasetBytes": 14285,
+      "payloadFiles": 2,
+      "file": "belief-esoteric-traditions-2773d13d48c210d9.zip"
+    },
+    {
+      "id": "belief-religious-law",
+      "version": "e3c9bc01899979438136610b68472c99db54b1ed8fb9b85a8ee29d3b0bbab8b0",
+      "sha256": "ab0e8f49a4b8829c8c5a881e9b9a7841b33f6571f87ae5824fe7ed145bf5d6b1",
+      "bytes": 2096,
+      "expandedBytes": 5287,
+      "decodedDatasetBytes": 4912,
+      "payloadFiles": 2,
+      "file": "belief-religious-law-e3c9bc0189997943.zip"
+    },
+    {
+      "id": "belief-source-library",
+      "version": "5082c8389f545cf0e95f8cd9242f0a30ee97a47788762fdc95138e8e746d951e",
+      "sha256": "ff80d54c0d01d60dbc96362e1893bd8c4b27d69632f806be09040ad346f0a964",
+      "bytes": 11833,
+      "expandedBytes": 68144,
+      "decodedDatasetBytes": 67765,
+      "payloadFiles": 2,
+      "file": "belief-source-library-5082c8389f545cf0.zip"
+    },
+    {
+      "id": "belief-graph",
+      "version": "8023e10762b812b89aef440c257ab3437f728d332de5a17e9edc206f84432d30",
+      "sha256": "d8c627ac2bb86497b9b885e851a540da5185331cabfd862437919a7365576a53",
+      "bytes": 86914,
+      "expandedBytes": 1750590,
+      "decodedDatasetBytes": 1750084,
+      "payloadFiles": 3,
+      "file": "belief-graph-8023e10762b812b8.zip"
+    },
+    {
+      "id": "art-phase2",
+      "version": "cdb5a329bea0510ea140ab5a5434cb4c671198acd08179c2e9fde62f6cef142c",
+      "sha256": "5af3f95cfb78f1309e40fc3b3217383e186621a1c11df7a0c47d38d2b57566d1",
+      "bytes": 15380,
+      "expandedBytes": 37329,
+      "decodedDatasetBytes": 34597,
+      "payloadFiles": 19,
+      "file": "art-phase2-cdb5a329bea0510e.zip"
+    }
+  ],
+  "compressedBytes": 15364134,
+  "expandedBytes": 22123148,
+  "decodedDatasetBytes": 132069259
+}

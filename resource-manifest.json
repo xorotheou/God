@@ -8,13 +8,13 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 72,
-      "sha256": "33153cfec9bc11ed15bdc82756cad09175917978aeb6a7fa51413dff84d01817"
+      "bytes": 174,
+      "sha256": "cbfea3c8b7ce32e13c131e720b83e96c791109e3844a09382cef556604d16834"
     },
     {
       "path": "README.md",
-      "bytes": 2111,
-      "sha256": "9d002a8606f81d1233376fea90d31c626cfb9ed001de73ff7215270f9774822f"
+      "bytes": 2383,
+      "sha256": "4f054e38c1576c4792c4ec2c3985a81d019c1f25acc4196f1473572a22669c77"
     },
     {
       "path": "UI examples/README.md",
@@ -30,6 +30,11 @@
       "path": "ai-instructions/roles.json",
       "bytes": 5566,
       "sha256": "5f6f5e602a934e908290972a0efbd0405fe9b89892032bf8b810803e8b2ef931"
+    },
+    {
+      "path": "creation-templates/phase2.json",
+      "bytes": 3263,
+      "sha256": "b8ca4b90c49ea87deaa395fbd1d2a7093d56e8e84ad6cfc644ed0c7a5bdafb1c"
     },
     {
       "path": "creation-templates/templates.json",
@@ -48,13 +53,33 @@
     },
     {
       "path": "documentation/AI_STUDIO_HANDOFF.md",
-      "bytes": 793,
-      "sha256": "9f295af3863a68dd7f45d717cfd784c4df7080c89232f550c40a4109107c9c02"
+      "bytes": 1359,
+      "sha256": "a5fc77ec4b55beb8b6d47ac5c8fbfbc0a7f637dba7112b95dee028808487841d"
+    },
+    {
+      "path": "documentation/ANDROID_PACK_INDEX.json",
+      "bytes": 16537,
+      "sha256": "c1123e78cbf079d6424f4eb5e6464798fb66b954ec1b759a9bbdc2dd52a0dfb1"
+    },
+    {
+      "path": "documentation/ANDROID_RESOURCES.md",
+      "bytes": 1644,
+      "sha256": "333734c8ae4b5845eb24f0837a5c0d2f47f0352c79cb7ba440ce4ef83ba4e8c0"
+    },
+    {
+      "path": "documentation/PHASE_II.md",
+      "bytes": 3799,
+      "sha256": "83592d2b8c791198f1e6d2fdce18b7c0c5a5998396213cb78cdb6cef777a8708"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
-      "bytes": 6791,
-      "sha256": "a7768a86c29a356046455b93ae329ad4e52628376c6ae3a32698c464728ef056"
+      "bytes": 7071,
+      "sha256": "c30966d0c6561bc79a0b90d07521e205989f596c8256970c043ed8ce487c26da"
+    },
+    {
+      "path": "esoteric-traditions/entries.jsonl",
+      "bytes": 7819,
+      "sha256": "06054054652a14c6578968eb069174fa808187263c335103064fc5675db152b3"
     },
     {
       "path": "example-religions/balance/book.md",
@@ -187,6 +212,36 @@
       "sha256": "60641c5b62dacd0f63eb7cab1ded2e010201c1b2fa0c8c60dfba4d13d707418d"
     },
     {
+      "path": "folklore/entries.jsonl",
+      "bytes": 2423737,
+      "sha256": "d20377caeb28025614a7f1ba916357a563e6af26d4ed38bbf7181018464b31cf"
+    },
+    {
+      "path": "knowledge-graph/README.md",
+      "bytes": 777,
+      "sha256": "9b38e4831a3b717dba075dcf4e34c9003263a85f7fb712a27f0cb705996f35fc"
+    },
+    {
+      "path": "knowledge-graph/edges.jsonl",
+      "bytes": 1518462,
+      "sha256": "c27a99ffb798cc0754d1545d1f2874c1550c6fb6d50eaa17a66127a589104413"
+    },
+    {
+      "path": "knowledge-graph/schema.sql",
+      "bytes": 740,
+      "sha256": "894f022e1025f59c8ad20c3fa12dc1cb6cac8015cae0222dfd173fa63ede820b"
+    },
+    {
+      "path": "modern-religious-movements/entries.jsonl",
+      "bytes": 3965,
+      "sha256": "6095f59fa847d8a9edad2a49226b73a5c11f4880f869a541f01b3f417c781c1e"
+    },
+    {
+      "path": "mythology/entries.jsonl",
+      "bytes": 1155814,
+      "sha256": "f88d8ef53bf5cfd8abda2b690ca6d37e970be4166062e2c002d264a66a877f2a"
+    },
+    {
       "path": "prompts/00_MASTER_PROMPT.md",
       "bytes": 709,
       "sha256": "638abc78eb7aaff09a472abac35b91f117fb15fa31392ad6fba0c1d821a817c3"
@@ -267,6 +322,11 @@
       "sha256": "9b626380889b531bf15f22f8dac81c53e5ab61b4739bad3f99ff4ada0ac9255d"
     },
     {
+      "path": "psychology-of-religion/entries.jsonl",
+      "bytes": 4758,
+      "sha256": "591c63da3bef5576494aeae1d112433fad4a7295b134a34bf1c0525795ca1e0b"
+    },
+    {
       "path": "publishing-templates/styles.json",
       "bytes": 479,
       "sha256": "21d286d87a15921fbe02b7489576afb3d292d728207aa0ef3356c9075ac22918"
@@ -282,9 +342,44 @@
       "sha256": "8ff9f13a0541745ae3e46babd87c58acfd9ee36f29cae3af1f9f59d211b27187"
     },
     {
+      "path": "religious-architecture/entries.jsonl",
+      "bytes": 1309,
+      "sha256": "d2ebda9b393d23870d87dd16c10932f7739d4fff6a5312aa4fea0df1152262d4"
+    },
+    {
+      "path": "religious-calendars/entries.jsonl",
+      "bytes": 6750,
+      "sha256": "d60b904e521d23df518048ff4001a81a8ade71f355beeded1c762aab1ef368df"
+    },
+    {
+      "path": "religious-calendars/fictional-example.json",
+      "bytes": 749,
+      "sha256": "5c8a61567c8006df1e479340db63d40228cb7b9d17c5623d94858ad7ab7302c0"
+    },
+    {
+      "path": "religious-law/entries.jsonl",
+      "bytes": 2478,
+      "sha256": "b0feaccfc883fa4a4124802c134af40c8989226246a897ae3ca99ccea12a83c6"
+    },
+    {
+      "path": "religious-philosophy/entries.jsonl",
+      "bytes": 18030,
+      "sha256": "7566d3077bd733923cf7df7fc3cda64a3d0fe3f63576757f428085d9631629a7"
+    },
+    {
       "path": "resource-library/README.md",
       "bytes": 5003,
       "sha256": "c936846e71f371e2401094127a4c14448a19d39f9592e22a7154879be70495f2"
+    },
+    {
+      "path": "resource-library/android_packs.py",
+      "bytes": 6870,
+      "sha256": "9c3407aeae395d41f2cc31a3f8efa6588d79065f2c6a5adb42e4be8f1c5ef54e"
+    },
+    {
+      "path": "resource-library/fiction_tools.py",
+      "bytes": 1754,
+      "sha256": "9cdada75f8685a2df9c518a2ffea31af436c74c715fc11db465ef7acab397cda"
     },
     {
       "path": "resource-library/illustrate.py",
@@ -292,9 +387,14 @@
       "sha256": "ceab2015a46e0f15ccba2c34c7ec0fbf3733b7439ab06bc0af7dd1775f303382"
     },
     {
+      "path": "resource-library/knowledge.py",
+      "bytes": 10390,
+      "sha256": "d536df0e03ce2fdf7e9a75100889f56a314a3d14e8be84c1527932a49646b161"
+    },
+    {
       "path": "resource-library/library.py",
-      "bytes": 21720,
-      "sha256": "0adfc0c611ecddca8260d9f4182ee7c16ece248fae67fc3bfea18c815c353fc0"
+      "bytes": 22963,
+      "sha256": "2c08ecbb82a38d81495f6e75a5e7e7555ca2b2e068be04d754f4978018a5246d"
     },
     {
       "path": "resource-library/parse.py",
@@ -302,9 +402,14 @@
       "sha256": "185f7c4724e144b2804aafb2a181cab398c615c97d6cd271406260cc80f1f54d"
     },
     {
+      "path": "resource-library/phase2_art.py",
+      "bytes": 5743,
+      "sha256": "8f59f42ef9176fc980337fe1a9eadf11637e4cbfa0428d0fea815d54f33a0d6e"
+    },
+    {
       "path": "resource-library/prepare.py",
-      "bytes": 2719,
-      "sha256": "021dd4c5169e837681c4498680a92c7df90b5914fe92f3fa760e126d69eeb3f7"
+      "bytes": 2866,
+      "sha256": "288119db2935b8bdb95143f6313872af111aea876d7f39004f9e641c4928db07"
     },
     {
       "path": "resource-library/render_books.py",
@@ -312,19 +417,54 @@
       "sha256": "1ccc0f395b7b5b888755e4bbecff5dad4658d2d9a90f624cc822221c6a4a1c3f"
     },
     {
+      "path": "resource-library/ritual_calendar.py",
+      "bytes": 3867,
+      "sha256": "b4a70d9f771e69b8c109292c329ad392815f9b44b0ac669ed67698cc09d56e5b"
+    },
+    {
       "path": "resource-library/semantic-requirements.txt",
       "bytes": 56,
       "sha256": "3b7d2c229713d9a8d81e887a4d38a2f0f2d65aac77b32a44bbfce547cb352e5a"
     },
     {
+      "path": "resource-library/sggs_import.py",
+      "bytes": 4624,
+      "sha256": "defb2b5855c3d833cc01c44b481a9af8ae8702382c6cad8d7a7650441aed3521"
+    },
+    {
       "path": "resource-library/validate.py",
-      "bytes": 17242,
-      "sha256": "13443b25c07e344c700be09896eec8e0dad0fb4e164fe956bb0b6be10bdf0e79"
+      "bytes": 17999,
+      "sha256": "51bcd7cac68357b14227d4f2556219151c0b380cb399d3598dbe9371c75ea356"
+    },
+    {
+      "path": "resource-library/verify_phase2.py",
+      "bytes": 5140,
+      "sha256": "0a2706be10250df32bd8e596d7620b195509fb4ecc3a450d362142a2e2ce618b"
     },
     {
       "path": "resource-library/verify_pipeline.py",
       "bytes": 5787,
       "sha256": "c14a6312ba9be7e400f0a47a38973ed2e110d3ef4d1a105226b249f7c51245bc"
+    },
+    {
+      "path": "ritual-anthropology/entries.jsonl",
+      "bytes": 4544,
+      "sha256": "04ee58c53181f73cc46e8d035cf916a1480b10cb0cf24a1e60d5760d06cad9d8"
+    },
+    {
+      "path": "sacred-languages/entries.jsonl",
+      "bytes": 3100,
+      "sha256": "e647fad29c0706df12b681b72c273ce150cafa8ef83ae70cac0633fa42378dc1"
+    },
+    {
+      "path": "sacred-places/entries.jsonl",
+      "bytes": 193261,
+      "sha256": "47bfa56c63de2212f9b982cf222ab658c162ba19047407b7b474c42a6b98b1b9"
+    },
+    {
+      "path": "sacred-symbolism/entries.jsonl",
+      "bytes": 460180,
+      "sha256": "6783347478cbf9031ff463cebeef5f826cda62aa6d69b0083fb9345d35a824d6"
     },
     {
       "path": "sacred-texts/README.md",
@@ -352,6 +492,26 @@
       "sha256": "9d1a58a6efb8c2da8e489996998a67a265c869baf075c8b75f5c98698082ebb8"
     },
     {
+      "path": "sacred-texts/corpus/atharvaveda-shaunaka-sa.json.gz",
+      "bytes": 3371,
+      "sha256": "86908c9edfe45ee25fc19098e785d0fa08cc2f2a316cba132d7473aef6a86a70"
+    },
+    {
+      "path": "sacred-texts/corpus/atharvaveda-shaunaka-sa.jsonl.gz",
+      "bytes": 3595,
+      "sha256": "af52c3cc17e7f99d6b27b9d002712efd41027bd202664ed8e4640881017834cc"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-fragments-ae.json.gz",
+      "bytes": 5596,
+      "sha256": "1df63d50cc7b4741aed431312265fbc8cea0473b2604a30006d4b5161af0e770"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-fragments-ae.jsonl.gz",
+      "bytes": 5766,
+      "sha256": "fc3b3261f719bc3bd90160828d05cc37386e7f4de63e1a3b150a514c6aa4ea2b"
+    },
+    {
       "path": "sacred-texts/corpus/avesta-vendidad-ae.json.gz",
       "bytes": 38922,
       "sha256": "330f97909413d7306928f55bc3965e2aa975b91c304edcfddb65a57d8a852556"
@@ -372,14 +532,14 @@
       "sha256": "4937127e735af4b5c075298bd125d39d33fc06e73faebadded9143b5e113fc1b"
     },
     {
-      "path": "sacred-texts/corpus/avesta-visperad-ae.json.gz",
-      "bytes": 7913,
-      "sha256": "5b09ad3ae5d526025b9b11f2e04193c136320890c926c2e131602b61d56bf1be"
+      "path": "sacred-texts/corpus/avesta-yasna-ae.json.gz",
+      "bytes": 51798,
+      "sha256": "db17f957c74fb1e451ccd4b3bb259759af131aa3aef654f9acf472a5aaceec64"
     },
     {
-      "path": "sacred-texts/corpus/avesta-visperad-ae.jsonl.gz",
-      "bytes": 8173,
-      "sha256": "6a066d04f41a469b560f1e8dce4c7d48de71e906b17c25586442942f7b6ac642"
+      "path": "sacred-texts/corpus/avesta-yasna-ae.jsonl.gz",
+      "bytes": 52970,
+      "sha256": "8622d8e847abcd48aa26daafcefeb7e1b4c8f4c974fa46f1568406456f71629d"
     },
     {
       "path": "sacred-texts/corpus/bilara-en.jsonl.gz",
@@ -442,6 +602,51 @@
       "sha256": "9b7272586b14af8d04a33750fa05e3c7c4a6c530f9fe4b45c8d73fabce4500a5"
     },
     {
+      "path": "sacred-texts/corpus/didache-hitchcock-brown.json.gz",
+      "bytes": 15353,
+      "sha256": "79ce2ee6ebbca367a98f440d0949730f90e466b57fb2d70115000fb9a4f8afdd"
+    },
+    {
+      "path": "sacred-texts/corpus/didache-hitchcock-brown.jsonl.gz",
+      "bytes": 15599,
+      "sha256": "9a34100cff763d50b3469f7dd8b1e172d2799b0072399367eb95600be16211a2"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part01",
+      "bytes": 4194304,
+      "sha256": "c00e3cbcc3c5d6ee9e6d3ff83238c28aa43fd3599b3f0cd3d7d1ccacd538db07"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part02",
+      "bytes": 4194304,
+      "sha256": "702ee5ca0fa84d7fdf70c6b93401476435cef20a7353838ebe87bc9c1e87e72d"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part03",
+      "bytes": 4194304,
+      "sha256": "94d90219bef322e1ed22efa168603b4f02baedd10920aa716238827aa7a5dcdc"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part04",
+      "bytes": 4194304,
+      "sha256": "67be7fa55f46469f316c3dfd0af01290780d51805e46d3e95a5cbdef9dae52c1"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part05",
+      "bytes": 4194304,
+      "sha256": "f71102693d6bcb79b09d7fbd2d5d7446cd0a337b5947680e51e67cabb03a3c80"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part06",
+      "bytes": 4194304,
+      "sha256": "836e6455d3caecf2d93e91c92f75c31bc5691dbbaaa350566e117e8dd8774b5d"
+    },
+    {
+      "path": "sacred-texts/corpus/edda-finnur-illustrated.zip.part07",
+      "bytes": 24322,
+      "sha256": "f3f774cf11f0812ac0554d33197e1a13c318330f7d966b93316bab6b91b40742"
+    },
+    {
       "path": "sacred-texts/corpus/eddas-bellows.jsonl.gz",
       "bytes": 301139,
       "sha256": "b90d933995d0f19b3eb2bab8b5360b7bb99af4948f1a7962f5af0dc4ebde5678"
@@ -495,6 +700,26 @@
       "path": "sacred-texts/corpus/egyptian-renouf.txt.gz",
       "bytes": 294851,
       "sha256": "e972c8c902af0bd278104f03a7eef0b5e0dc460116c48b11ccaa4f8cad5acae1"
+    },
+    {
+      "path": "sacred-texts/corpus/enoch-charles.json.gz",
+      "bytes": 46890,
+      "sha256": "1c883d3d9bafc8da85cb79e6e1e1caedd17d2d86f2388718a38600bf557ea3b3"
+    },
+    {
+      "path": "sacred-texts/corpus/enoch-charles.jsonl.gz",
+      "bytes": 47010,
+      "sha256": "a86c22fd1533c53c2bc2f29ff485c3fb2f6adec66486371b7cf8ee2b4fb62be4"
+    },
+    {
+      "path": "sacred-texts/corpus/gilgamesh-old-babylonian.json.gz",
+      "bytes": 90786,
+      "sha256": "f9771ecd2112f507cbb1fcc84d4546404f9a66821295d9e18f9d1cdaaedc094d"
+    },
+    {
+      "path": "sacred-texts/corpus/gilgamesh-old-babylonian.jsonl.gz",
+      "bytes": 96086,
+      "sha256": "036792221fff6e5b2c13c49c549d9b941d79211aed8bd6963578b7febffc959c"
     },
     {
       "path": "sacred-texts/corpus/gita-arnold.jsonl.gz",
@@ -567,6 +792,26 @@
       "sha256": "fe9e0cc194d92f64924b6f2591318ea192f784360d87c704a91fcf33593aaad0"
     },
     {
+      "path": "sacred-texts/corpus/kojiki-chamberlain.json.gz",
+      "bytes": 87853,
+      "sha256": "c37a97c970e462674304e5d4848fdfab82c66cd8c27229cbfb165248b83ee7ae"
+    },
+    {
+      "path": "sacred-texts/corpus/kojiki-chamberlain.jsonl.gz",
+      "bytes": 90026,
+      "sha256": "52d728f3ac5bc4c9b8bde0b0a47f69de437f5ba615e43c140bde10e0648a04ac"
+    },
+    {
+      "path": "sacred-texts/corpus/lotus-kern.json.gz",
+      "bytes": 202471,
+      "sha256": "2897edf71d9a268025ef0a88d260b5eb3f22705cb688fab7bfeb78e5f9256eed"
+    },
+    {
+      "path": "sacred-texts/corpus/lotus-kern.jsonl.gz",
+      "bytes": 203199,
+      "sha256": "28b21b641fc25754b93bea2ddb5e716e017ba1989778b3c12ddb95fdb297dbb4"
+    },
+    {
       "path": "sacred-texts/corpus/lotus-kumarajiva-lzh.json.gz",
       "bytes": 82027,
       "sha256": "da950182685208d5b4b9b16325d7bc91a552fff301b2df0fa0d799860f1f3fd7"
@@ -597,6 +842,16 @@
       "sha256": "fa536601135600a17a904c4f82d2c7a552c28fe44673b7e77639bbaad8c40d79"
     },
     {
+      "path": "sacred-texts/corpus/nihongi-aston.json.gz",
+      "bytes": 429888,
+      "sha256": "1223e1417c64b029493d7b920ef05b143811c138bdc85bfd556da1eef6adcb47"
+    },
+    {
+      "path": "sacred-texts/corpus/nihongi-aston.jsonl.gz",
+      "bytes": 431611,
+      "sha256": "f50026d202a6e2560903c1fc49f1b8384c27dd359f95ee6f573629b5fe9e9066"
+    },
+    {
       "path": "sacred-texts/corpus/oshb-wlc.jsonl.gz",
       "bytes": 1725018,
       "sha256": "50edb519bbd8c550b2326ec684cb37796e1522aeeaa6d9d2fb2ea56a7f8a1cd9"
@@ -605,6 +860,16 @@
       "path": "sacred-texts/corpus/oshb-wlc.tar.gz",
       "bytes": 5089691,
       "sha256": "b29626280d3a5b94a82c6eba0e5168c80c76b10e004ad30e53586eb2e996418b"
+    },
+    {
+      "path": "sacred-texts/corpus/prose-edda-finnur-non.json.gz",
+      "bytes": 150406,
+      "sha256": "f0cdf5d19e60eff62bd8a672760073df44a5946628eb91fd315d7dd42efe5e74"
+    },
+    {
+      "path": "sacred-texts/corpus/prose-edda-finnur-non.jsonl.gz",
+      "bytes": 150917,
+      "sha256": "a797fa31851dbd2640d1b7d4c60b7c6b8f0d0025166e2e76e4f5b4c0e73b767c"
     },
     {
       "path": "sacred-texts/corpus/quran-rodwell.jsonl.gz",
@@ -635,6 +900,56 @@
       "path": "sacred-texts/corpus/rigveda-wikisource-sa.jsonl.gz",
       "bytes": 4977,
       "sha256": "4071f7ca0d1633672267d3f337a437a8c6ec8d458c5e8652f917909468116b16"
+    },
+    {
+      "path": "sacred-texts/corpus/samaveda-kauthuma-sa.json.gz",
+      "bytes": 118300,
+      "sha256": "7b2e66d22c6ce1c5f87dce9e5059a8e7ca064914608a11d9a57e491e6dd4f27f"
+    },
+    {
+      "path": "sacred-texts/corpus/samaveda-kauthuma-sa.jsonl.gz",
+      "bytes": 118772,
+      "sha256": "ae4a9ed84847b3cc4d692ceb966b370a84026598cab65808a5a4feeafeb3b0b3"
+    },
+    {
+      "path": "sacred-texts/corpus/sggs-shabados-gurmukhi.json.gz",
+      "bytes": 2228542,
+      "sha256": "dbc100551e0b378d9ac5ea9ebb9bdc5dd170e4fa39f812beb182f082290e5f92"
+    },
+    {
+      "path": "sacred-texts/corpus/sggs-shabados-gurmukhi.jsonl.gz",
+      "bytes": 2670817,
+      "sha256": "75105a881fcf9f8ac1003a3d25e0da9b61ce760e5cdd7335ff88d5990fbf69e7"
+    },
+    {
+      "path": "sacred-texts/corpus/taittiriya-aranyaka-sa.json.gz",
+      "bytes": 112899,
+      "sha256": "f06d61b2ffdaabf5c0fd895a7055e8809e9acc1bf5897ac4ee37b26fb2cab6ee"
+    },
+    {
+      "path": "sacred-texts/corpus/taittiriya-aranyaka-sa.jsonl.gz",
+      "bytes": 119292,
+      "sha256": "cf862e1878c4cd9681cb3abd784a0607d7b674738aeb263051b5203981621a06"
+    },
+    {
+      "path": "sacred-texts/corpus/taittiriya-brahmana-sa.json.gz",
+      "bytes": 306896,
+      "sha256": "0348df412e6a11c045b7c323cc33035c7f06746636c026fedd079a164658cc72"
+    },
+    {
+      "path": "sacred-texts/corpus/taittiriya-brahmana-sa.jsonl.gz",
+      "bytes": 325140,
+      "sha256": "66459c93395341c002cbf328b49e760a67aae2d3608c2c1506dbdd49898cc122"
+    },
+    {
+      "path": "sacred-texts/corpus/talmud-midrash-harris.json.gz",
+      "bytes": 361732,
+      "sha256": "e2dc4057c2520a589cb527fc713d1fa9b99e23cee587c399183f35610cff7a2d"
+    },
+    {
+      "path": "sacred-texts/corpus/talmud-midrash-harris.jsonl.gz",
+      "bytes": 401665,
+      "sha256": "3a8574f139bb16ad8c0711e8ecd229eb072cbf161618baee9c7a3d04d3d0cc28"
     },
     {
       "path": "sacred-texts/corpus/tanzil-uthmani.jsonl.gz",
@@ -687,6 +1002,26 @@
       "sha256": "b1ea6914a44049b0a910ffbf61058cfb6dba3f77fdf64c29b980c91b7bc4841d"
     },
     {
+      "path": "sacred-texts/corpus/upanishads-muller-vol1.json.gz",
+      "bytes": 293689,
+      "sha256": "f8d14d17a3babbf5fb5c77c8ba1580d4be861a02936082a2d30e0d6ef333648e"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-muller-vol1.jsonl.gz",
+      "bytes": 296211,
+      "sha256": "c477903531bd856c26d0a3e60853210092ad531928297daaa5f2f1e969250c20"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-muller-vol2.json.gz",
+      "bytes": 280752,
+      "sha256": "e9d9011ba6c30e192c937c74eabda6849ce48f0c152dccf930adf45ff9ca938a"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-muller-vol2.jsonl.gz",
+      "bytes": 283220,
+      "sha256": "7deec3630e52e706a049dbab4aa04e17408d395674ba9b5d90987c9af6add59e"
+    },
+    {
       "path": "sacred-texts/corpus/upanishads-paramananda.jsonl.gz",
       "bytes": 39941,
       "sha256": "58b5ec6ec7d13c92332367fc9eb588d5d04d7917c04cd43a990e0d47e4029727"
@@ -717,6 +1052,16 @@
       "sha256": "f0107d95702814444319dfa85999b198c31c7fc1c5239c3825f8ba198d78406c"
     },
     {
+      "path": "sacred-texts/corpus/yajurveda-taittiriya-sa.json.gz",
+      "bytes": 456074,
+      "sha256": "66501eaa84b32483f3eb816fa5c2cc692d41a6de5d7eb8ed7aca0d7c4937984d"
+    },
+    {
+      "path": "sacred-texts/corpus/yajurveda-taittiriya-sa.jsonl.gz",
+      "bytes": 483172,
+      "sha256": "0998a0c005f313ffea1368523c73b02b71da4563098ba85e4aedb814b019f373"
+    },
+    {
       "path": "sacred-texts/corpus/zhuangzi-giles.jsonl.gz",
       "bytes": 217283,
       "sha256": "e0ede9ca6bf6dea33842cbdda570505450336aed6cbb883fa13ad210bff2b055"
@@ -738,8 +1083,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 49781,
-      "sha256": "2f2ce2b08dc8989f2f8e6eaf68c7967cb0d794df7017e58f174e0b562f1a235d"
+      "bytes": 87666,
+      "sha256": "21e814bac95075ed7b531da246c59acb2e9e3db8fee60e6400ce0f6828cb8c4f"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -748,13 +1093,113 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 3322,
-      "sha256": "783d8b3cb07c6034a4bc043208a13a18270f226a77edba72217b5b736f952c68"
+      "bytes": 4286,
+      "sha256": "21760103babcf1e6fb067d0848161264a6103ff66220a892c508f09fcbef7565"
     },
     {
       "path": "sacred-texts/sources.json",
       "bytes": 1299,
       "sha256": "4b169719d1dcf5d2d7e541e7efd78cc0a7f965fd3fb32046d76d214b6bca92ae"
+    },
+    {
+      "path": "sociology-of-religion/entries.jsonl",
+      "bytes": 4750,
+      "sha256": "b6dd91abd15454992e88f5b666c8caf8de2f28528b36e35daa9fcd7d34a3389a"
+    },
+    {
+      "path": "source-library/availability.json",
+      "bytes": 4448,
+      "sha256": "da4d66db52fb92a4f0c65d2e84448369fbb99ac7797eac9f90eadb8c961d8f47"
+    },
+    {
+      "path": "source-library/entries.jsonl",
+      "bytes": 36007,
+      "sha256": "872302704a5da08be5be0906fc72bc2f9d1273d55d577bc9061c962cb7dec86e"
+    },
+    {
+      "path": "source-library/sources.json",
+      "bytes": 230882,
+      "sha256": "0f7f7c2845956ce3c26e2f66d260e2e1b27f4b46c64234f8f8de3744bc7040cf"
+    },
+    {
+      "path": "source-library/texts/berens.txt.gz",
+      "bytes": 250499,
+      "sha256": "a27cd5c9ffd106b4184a27cc244d469a957ec2a7a85d94631c1990f133d60efc"
+    },
+    {
+      "path": "source-library/texts/bergen.txt.gz",
+      "bytes": 113163,
+      "sha256": "76f01f952ac8ebb3e23e697ca47c130b31cf2a1ee1b22c37780a909e11ef00fa"
+    },
+    {
+      "path": "source-library/texts/curtin-tales.txt.gz",
+      "bytes": 265821,
+      "sha256": "4a388d33c0f72d106333793fb4942735ec68090741e026e5ed8b6bd46946bd3b"
+    },
+    {
+      "path": "source-library/texts/ellis.txt.gz",
+      "bytes": 84036,
+      "sha256": "904f846112d3a9b02642ba7ff80f49af6ca9ea51632c087f05cc7b61dee5c128"
+    },
+    {
+      "path": "source-library/texts/gilgamesh-old-babylonian.txt.gz",
+      "bytes": 92068,
+      "sha256": "d4f00e03bdcad78cc1efd5e751d7dffe7770f5a1fca13c795c1faeace905d8d2"
+    },
+    {
+      "path": "source-library/texts/greenaway.txt.gz",
+      "bytes": 39251,
+      "sha256": "9c015345ed01fa59e29244aee1b7948ee35c5b767784f5fe5c3b01d6aedb41a4"
+    },
+    {
+      "path": "source-library/texts/grimm-hunt.txt.gz",
+      "bytes": 193166,
+      "sha256": "eef8c7fac30b5da276edccdd50d9e9c8668654ec168cd83724f3e23d90d2220e"
+    },
+    {
+      "path": "source-library/texts/keightley.txt.gz",
+      "bytes": 479565,
+      "sha256": "0c562727cbaab6133dbc53ddcef2bb54c1878cd9808a3d0ec8e561aef908a280"
+    },
+    {
+      "path": "source-library/texts/naomi-tales.txt.gz",
+      "bytes": 116151,
+      "sha256": "62148e7ae721c0a7091f5a7490edd2303dfbffadecb063a21db58af3059b7f3c"
+    },
+    {
+      "path": "source-library/texts/ozaki-tales.txt.gz",
+      "bytes": 144792,
+      "sha256": "da23bab87148ab8ce80060f7a91d480d370295a46fe18ca5f8f93b4e64860b13"
+    },
+    {
+      "path": "source-library/texts/pg:didache-hitchcock-brown.txt.gz",
+      "bytes": 28866,
+      "sha256": "b921419b5afa3ce53138f035e0d9f0e8685cfa7cb1655d845248d418d7478ee7"
+    },
+    {
+      "path": "source-library/texts/pg:enoch-charles.txt.gz",
+      "bytes": 93960,
+      "sha256": "a1658bc1315c110717f92c062483fbee0adb560694c1b121d7d8e6b01fcb228b"
+    },
+    {
+      "path": "source-library/texts/talmud-midrash-harris.txt.gz",
+      "bytes": 324662,
+      "sha256": "263766a4d4fb1f484bf91e81bac28bb9ebb5a3fcbc2b7b5bb85c402bea9452ef"
+    },
+    {
+      "path": "source-library/texts/townsend-aesop.txt.gz",
+      "bytes": 102380,
+      "sha256": "0714c36ea10f726deba9ef0b1a4689f196e06044b90590da89390425aac1d376"
+    },
+    {
+      "path": "supernatural-entities/entries.jsonl",
+      "bytes": 334686,
+      "sha256": "b6623431fd059b1915d2ae7b8cbf87c89e8eb98d5e939e9ce5b757a136fbf819"
+    },
+    {
+      "path": "superstition/entries.jsonl",
+      "bytes": 1441249,
+      "sha256": "1460198619457fed61721058385bd7eff36cb4a9cd9ec929081d4113c4e00398"
     },
     {
       "path": "test-data/scenarios.json",
@@ -1745,6 +2190,101 @@
       "path": "visual-assets/manifest.json",
       "bytes": 81248,
       "sha256": "428ed73fd06e7bf22ec93f4d907368d06ff1288b6d0db4b118071a2c9e1293f3"
+    },
+    {
+      "path": "visual-assets/phase2/celestial-orbit.svg",
+      "bytes": 1502,
+      "sha256": "7e097c01b3e3585c8b54456b0ff849d7659a232394f88ea3d7032567d6c21080"
+    },
+    {
+      "path": "visual-assets/phase2/esoteric-diagram.svg",
+      "bytes": 1451,
+      "sha256": "84a394ea5a32c9f13f8b357ebb8e01aa6c84e777ff13525f3b81f7760cd6e406"
+    },
+    {
+      "path": "visual-assets/phase2/feathered-serpent.svg",
+      "bytes": 1361,
+      "sha256": "af4204a36c765b20b9f05ab0bcad0da7ac8519489135b91c00542fe9206a05a1"
+    },
+    {
+      "path": "visual-assets/phase2/grove-and-spring.svg",
+      "bytes": 1357,
+      "sha256": "7b41590d3f83114fcde3e3a4159df14bd9e337010c35ad7fbe104b53d7a5e1b5"
+    },
+    {
+      "path": "visual-assets/phase2/lotus-cosmogram.svg",
+      "bytes": 1496,
+      "sha256": "c9e7cff7ec8ea242ec18122312cbfc1b93ebdfea0a5eef1ee373144088fa7b53"
+    },
+    {
+      "path": "visual-assets/phase2/manifest.json",
+      "bytes": 9720,
+      "sha256": "31ff4c373ee069575dcd8308056bb36cb39ffdb0d277affc6ee024b2e7dd6148"
+    },
+    {
+      "path": "visual-assets/phase2/manuscript-leaf.svg",
+      "bytes": 1340,
+      "sha256": "45fc19dff5e893f3b605b55590bbd87f21645942f6a8002b985752162d112c2f"
+    },
+    {
+      "path": "visual-assets/phase2/moon-hare.svg",
+      "bytes": 1499,
+      "sha256": "53a2864739516d29672127538d9e67ee31e02aad298c5e707e700a985958d59c"
+    },
+    {
+      "path": "visual-assets/phase2/mountain-gateway.svg",
+      "bytes": 1318,
+      "sha256": "0d4590cf677a2aa47f6192cd16083b4f5bbbb2a27e1de7229819b6bf214145e1"
+    },
+    {
+      "path": "visual-assets/phase2/mythic-bird.svg",
+      "bytes": 1351,
+      "sha256": "895761b51c58d2fa694a820115f680408a9b77c17d8e690018ead95d4b907f35"
+    },
+    {
+      "path": "visual-assets/phase2/plant-study.svg",
+      "bytes": 1373,
+      "sha256": "238fc3c13886e07b9c3c8113834af48fe490c1e7c1417c2a2c013b559efaca7a"
+    },
+    {
+      "path": "visual-assets/phase2/ritual-calendar.svg",
+      "bytes": 1500,
+      "sha256": "ba4ad24d5b0ff211d9a8144bf4655ecd76fb89e1d3a48cdd9b7c1d620ef79357"
+    },
+    {
+      "path": "visual-assets/phase2/ritual-mantle.svg",
+      "bytes": 1340,
+      "sha256": "5d0e9741aadd5f2af48c842dbfe98e98fa192b1386bc3796bd107cc96703017c"
+    },
+    {
+      "path": "visual-assets/phase2/river-procession.svg",
+      "bytes": 1326,
+      "sha256": "b113c8a89ea91f08ed768153bfdcd8f1e3e3aeef9c5ae089c052ce1194de8ac5"
+    },
+    {
+      "path": "visual-assets/phase2/sacred-lamp.svg",
+      "bytes": 1324,
+      "sha256": "f7043f8f190baede6fd682e17fbfd6dd3440827a2f34e8c7f7890826eadb53cd"
+    },
+    {
+      "path": "visual-assets/phase2/star-vault.svg",
+      "bytes": 1339,
+      "sha256": "23dd3fe4afad4954b1e71920c4466da2281d2caeed21754316d7a478390ff084"
+    },
+    {
+      "path": "visual-assets/phase2/thunder-drum.svg",
+      "bytes": 1325,
+      "sha256": "e3a82f6a4a5f5f37a2312576488c1524a0b14bf7cf41b576fb72edb809786594"
+    },
+    {
+      "path": "visual-assets/phase2/underworld-ferry.svg",
+      "bytes": 1314,
+      "sha256": "bc61dac5da2d0c4b85eca4ff1ed3f59de4ffa80663bd3e4a0e6b59daab15f28e"
+    },
+    {
+      "path": "visual-assets/phase2/world-tree.svg",
+      "bytes": 1361,
+      "sha256": "52d1ffdffaece73ebec9f507a0e5fad7f3ae1be6c77d4a3f0890987bda112e67"
     }
   ],
   "excludedGeneratedReports": [
