@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bible-kjv",
+    "title": "King James Bible",
+    "url": "https://www.gutenberg.org/ebooks/10",
+    "rights": "Public domain in US; UK Crown rights require separate review"
+  },
+  {
+    "id": "quran-pickthall",
+    "title": "Quran, Pickthall translation",
+    "rights": "Verify edition and jurisdiction before ingestion",
+    "status": "pending"
+  },
+  {
+    "id": "bom",
+    "title": "Book of Mormon",
+    "url": "https://www.gutenberg.org/ebooks/17",
+    "rights": "Verify edition and territorial rights"
+  },
+  {
+    "id": "dhammapada",
+    "title": "Dhammapada, Max Müller translation",
+    "url": "https://www.gutenberg.org/ebooks/2017",
+    "rights": "Verify edition before ingestion"
+  },
+  {
+    "id": "gita",
+    "title": "Bhagavad Gita",
+    "url": "https://www.gutenberg.org/ebooks/2388",
+    "rights": "Verify edition before ingestion"
+  },
+  {
+    "id": "tao",
+    "title": "Tao Te Ching",
+    "rights": "Select verified public-domain translation"
+  },
+  {
+    "id": "tanakh",
+    "title": "Tanakh",
+    "rights": "Select verified licensed edition"
+  },
+  {
+    "id": "avesta",
+    "title": "Avesta",
+    "rights": "Select verified public-domain translation"
+  },
+  {
+    "id": "sikh",
+    "title": "Guru Granth Sahib",
+    "rights": "Select licensed translation"
+  }
+]
