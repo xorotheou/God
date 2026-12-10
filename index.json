@@ -33,13 +33,23 @@
     },
     {
       "id": "scripture-avesta",
-      "version": "edb63d2814b75ed1611db5ceee07ae5f6e3870a8c58b3d34eb6ee98d226be6b4",
-      "sha256": "0d9490d85b4f02349e488252b52301f455c79d2c8a49fd0696920ff2d480d1e1",
-      "bytes": 1306145,
-      "expandedBytes": 1312383,
-      "decodedDatasetBytes": 4375728,
-      "payloadFiles": 9,
-      "file": "scripture-avesta-edb63d2814b75ed1.zip"
+      "version": "d2ce87b1e5d4f77938833a1c2e7b42e62b9451bc88dd49fc1d511ce49debafd5",
+      "sha256": "bd7d80802cf70d84c8a2ec942d624ffab548882865dd0a16e2c5871d614a7a1f",
+      "bytes": 2326740,
+      "expandedBytes": 2333488,
+      "decodedDatasetBytes": 6658838,
+      "payloadFiles": 10,
+      "file": "scripture-avesta-d2ce87b1e5d4f779.zip"
+    },
+    {
+      "id": "scripture-bah-religious-literature",
+      "version": "51c791fccdabb872faee0a0ce7c9fbf04fdd2cc1bff19c8810a20be571020dd9",
+      "sha256": "3875eff9ce9a6cc23b60d4cbb55cd3d96d2785efda886034d458518ca2f8bfd5",
+      "bytes": 174312,
+      "expandedBytes": 174451,
+      "decodedDatasetBytes": 600611,
+      "payloadFiles": 2,
+      "file": "scripture-bah-religious-literature-51c791fccdabb872.zip"
     },
     {
       "id": "scripture-bhagavad-gita",
@@ -103,13 +113,13 @@
     },
     {
       "id": "scripture-early-christian-writings",
-      "version": "c9aaad332647fde4e6210e94421c3fe85c2d4e082926ae88e879608604b57416",
-      "sha256": "bb1f8424e36c0b983f80218e6ca9a115b3b52abfce6a79f0724ee2605566062a",
-      "bytes": 563265,
-      "expandedBytes": 563902,
-      "decodedDatasetBytes": 1414610,
-      "payloadFiles": 3,
-      "file": "scripture-early-christian-writings-c9aaad332647fde4.zip"
+      "version": "1bbd75ed24a677bc9a07e89ed4455da97719b19e9fcb0d59d93e6473bfc88b81",
+      "sha256": "d99b7d409f425ac3ba0b1a4eec14afa1372acffe22116a3c949c046e93f91e60",
+      "bytes": 578088,
+      "expandedBytes": 579691,
+      "decodedDatasetBytes": 1536183,
+      "payloadFiles": 4,
+      "file": "scripture-early-christian-writings-1bbd75ed24a677bc.zip"
     },
     {
       "id": "scripture-guru-granth-sahib",
@@ -130,6 +140,26 @@
       "decodedDatasetBytes": 1375430,
       "payloadFiles": 5,
       "file": "scripture-hermetic-and-orphic-literature-1e413f8b7d68706b.zip"
+    },
+    {
+      "id": "scripture-islamic-theological-and-mystical-literature",
+      "version": "8ffcadfb0369a281bb465ed93bc114ab74d5243ef3b16c8fc8a982576be2f731",
+      "sha256": "992bd4363a3003fcc1584c72364ebe72263529de924b2740717cd1ca31406907",
+      "bytes": 321342,
+      "expandedBytes": 322096,
+      "decodedDatasetBytes": 972515,
+      "payloadFiles": 3,
+      "file": "scripture-islamic-theological-and-mystical-literature-8ffcadfb0369a281.zip"
+    },
+    {
+      "id": "scripture-jain-sacred-literature",
+      "version": "df12687ea991443a9b1a5b7d785ad9862a6ba9db5d4adc40a88f1768a6e9810c",
+      "sha256": "5781115f5ed8569be2c6c6c7677a34b9d159d860a68ca72c83e3777b314c7357",
+      "bytes": 596628,
+      "expandedBytes": 597442,
+      "decodedDatasetBytes": 1939616,
+      "payloadFiles": 3,
+      "file": "scripture-jain-sacred-literature-df12687ea991443a.zip"
     },
     {
       "id": "scripture-japanese-religious-chronicles",
@@ -190,6 +220,16 @@
       "decodedDatasetBytes": 20036844,
       "payloadFiles": 13,
       "file": "scripture-selected-vedas-98377d5b6b75d5ea.zip"
+    },
+    {
+      "id": "scripture-sikh-historical-literature",
+      "version": "dda8a964c5f63742897943594b01ad1e7c64e45f27d8f633e5b009f542901e57",
+      "sha256": "8c0af899778b532a6b17f0fc289bce6a589c7018ae51ea72f26e33a32d32c343",
+      "bytes": 1686823,
+      "expandedBytes": 1691063,
+      "decodedDatasetBytes": 5505419,
+      "payloadFiles": 7,
+      "file": "scripture-sikh-historical-literature-dda8a964c5f63742.zip"
     },
     {
       "id": "scripture-tao-te-ching",
@@ -393,23 +433,23 @@
     },
     {
       "id": "belief-source-library",
-      "version": "443aaa50d99e7661728bab47cf7ae19f8aa78cd13515382c5f34e610f099e694",
-      "sha256": "397a1e473bd2ad467482d8be0960988540d383afee42c0ba116ca9f93f1f9e43",
-      "bytes": 15811,
-      "expandedBytes": 95934,
-      "decodedDatasetBytes": 95555,
+      "version": "e9c0ea586f845ffa7c7be8b390d9334d8fae3c46d68b79aaeed9b3cdabd61534",
+      "sha256": "f6d6e4fb2f898280a5f1a870e55d0d4f416b5f6dd1131acd369f5f2c2780059c",
+      "bytes": 18352,
+      "expandedBytes": 114308,
+      "decodedDatasetBytes": 113929,
       "payloadFiles": 2,
-      "file": "belief-source-library-443aaa50d99e7661.zip"
+      "file": "belief-source-library-e9c0ea586f845ffa.zip"
     },
     {
       "id": "belief-graph",
-      "version": "c976d13638a5892f2bdcc1eb0cc79c32966d1d343e850acc8a76f41b852c3118",
-      "sha256": "996f7fdd056216272f276c8cbb07f4bdef1ca62cf01a014929c04fa7408e0874",
-      "bytes": 92189,
-      "expandedBytes": 1831171,
-      "decodedDatasetBytes": 1830665,
+      "version": "833cbf3c407d22c32d3f6f65992fbaf7b0f00e6ee239a4270983fae6becc72d8",
+      "sha256": "f713af8dc5b4c157222a78737babd4d7407e7eba427bdb6c6a3d9d6da262e90e",
+      "bytes": 93716,
+      "expandedBytes": 1845424,
+      "decodedDatasetBytes": 1844918,
       "payloadFiles": 3,
-      "file": "belief-graph-c976d13638a5892f.zip"
+      "file": "belief-graph-833cbf3c407d22c3.zip"
     },
     {
       "id": "art-phase2",
@@ -422,7 +462,7 @@
       "file": "art-phase2-cdb5a329bea0510e.zip"
     }
   ],
-  "compressedBytes": 22395067,
-  "expandedBytes": 29480823,
-  "decodedDatasetBytes": 157906478
+  "compressedBytes": 26213658,
+  "expandedBytes": 33335396,
+  "decodedDatasetBytes": 169361949
 }
