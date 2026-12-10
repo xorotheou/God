@@ -1,0 +1,291 @@
+[
+  {
+    "name": "Catholic Christianity",
+    "family": "Christianity",
+    "summary": "Trinity; sacraments; papal and episcopal authority",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Eastern Orthodoxy",
+    "family": "Christianity",
+    "summary": "Trinity; sacraments; conciliar tradition; theosis",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Lutheranism",
+    "family": "Christianity",
+    "summary": "Justification by faith; scripture; confessional traditions",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Reformed Christianity",
+    "family": "Christianity",
+    "summary": "Divine sovereignty; covenant theology; varied polity",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Anglicanism",
+    "family": "Christianity",
+    "summary": "Scripture, tradition and reason; diverse churchmanship",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Pentecostalism",
+    "family": "Christianity",
+    "summary": "Holy Spirit; spiritual gifts; diverse denominations",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Latter-day Saints",
+    "family": "Restorationist Christianity",
+    "summary": "Restoration; additional scriptures; living prophetic authority",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Jehovah's Witnesses",
+    "family": "Restorationist Christianity",
+    "summary": "Non-Trinitarian theology; Kingdom of God",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Sunni Islam",
+    "family": "Islam",
+    "summary": "Quran; Sunnah; diverse legal schools",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Shia Islam",
+    "family": "Islam",
+    "summary": "Quran; prophetic tradition; diverse understandings of Imamate",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Judaism",
+    "family": "Judaism",
+    "summary": "Torah; covenant; diverse rabbinic traditions",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Theravada",
+    "family": "Buddhism",
+    "summary": "Four Noble Truths; Eightfold Path; Pali canon",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Mahayana",
+    "family": "Buddhism",
+    "summary": "Bodhisattva ideal; diverse sutras and schools",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Hindu traditions",
+    "family": "Hinduism",
+    "summary": "Diverse understandings of dharma, karma and liberation",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Sikhism",
+    "family": "Sikhism",
+    "summary": "One God; Guru Granth Sahib; service",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Taoism",
+    "family": "Chinese traditions",
+    "summary": "Dao; diverse philosophical and ritual traditions",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  },
+  {
+    "name": "Zoroastrianism",
+    "family": "Iranian traditions",
+    "summary": "Ahura Mazda; ethical choice; Avesta",
+    "status": "draft_requires_sources",
+    "fieldsToResearch": [
+      "origins",
+      "scriptures",
+      "cosmology",
+      "ethics",
+      "rituals",
+      "authority",
+      "afterlife",
+      "internal diversity",
+      "schisms"
+    ]
+  }
+]
