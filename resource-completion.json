@@ -2374,11 +2374,14 @@
     },
     "android": {
       "format": 1,
-      "compressedBytes": 22395775,
-      "expandedBytes": 29481081,
+      "compressedBytes": 22395067,
+      "expandedBytes": 29480823,
       "decodedDatasetBytes": 157906478,
-      "packCount": 43,
-      "index": "documentation/ANDROID_PACK_INDEX.json"
+      "packCount": 42,
+      "index": "documentation/ANDROID_PACK_INDEX.json",
+      "commit": "c3debb3bc0c091aa1c9915c36ba9711ea7182b98",
+      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/c3debb3bc0c091aa1c9915c36ba9711ea7182b98/index.json",
+      "verifiedPublicDownloads": 42
     },
     "additionalSvgAssets": 18,
     "remainingScope": "documentation/PHASE_II.md",

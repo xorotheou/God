@@ -31,10 +31,11 @@ def safe_id(category):
 
 def targets():
     catalogue = json.loads((ROOT/"sacred-texts/editions.json").read_bytes())
-    grouped=defaultdict(list)
+    grouped = defaultdict(list)
     for edition in catalogue:
-        if edition["status"]=="bundled":
-            grouped[edition["category"]].append(edition)
+        if edition["status"] == "bundled":
+            category = edition["category"].casefold()
+            grouped[category].append(edition)
     for name, editions in sorted(grouped.items()):
         selected=[]
         payload={}
@@ -105,7 +106,11 @@ def verify(path, expected=None):
 def build(destination):
     destination.mkdir(parents=True,exist_ok=True)
     results=[]
+    ids = set()
     for pack,payload in targets():
+        if pack in ids:
+            raise ValueError(f"Duplicate Android pack ID: {pack}")
+        ids.add(pack)
         hashes={}
         for name,value in sorted(payload.items()):
             length=value.stat().st_size if isinstance(value,Path) else len(value)

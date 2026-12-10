@@ -63,23 +63,13 @@
     },
     {
       "id": "scripture-biblical-apocrypha",
-      "version": "f9c0657445b4366908da3afd8bf461a5612657915402be7537fa33be9fe5bd95",
-      "sha256": "d0b016a7d85c187537154f6b36a857d982c877e3306a09a9e03ec32fb39e2cb1",
-      "bytes": 742956,
-      "expandedBytes": 743607,
-      "decodedDatasetBytes": 4075862,
-      "payloadFiles": 3,
-      "file": "scripture-biblical-apocrypha-f9c0657445b43669.zip"
-    },
-    {
-      "id": "scripture-biblical-apocrypha",
-      "version": "abbe540a16f98a83fa3a8df602bff3b34ef9a5805c5e8d3f8eba948b5cc1eec8",
-      "sha256": "da474ad366690a9d646d34c15fae88168897e2ac48cae5da28bd7176bffa0933",
-      "bytes": 48280,
-      "expandedBytes": 48487,
-      "decodedDatasetBytes": 153269,
-      "payloadFiles": 2,
-      "file": "scripture-biblical-apocrypha-abbe540a16f98a83.zip"
+      "version": "a666d7e478c05699da49052ea57710d3d05a4eec8fe061e8e1a701512f49632a",
+      "sha256": "8b9c2c1cfd14950a687c05648194fc5b26fa21bf59fca293b8507f1b3ed9c1c8",
+      "bytes": 790528,
+      "expandedBytes": 791836,
+      "decodedDatasetBytes": 4229131,
+      "payloadFiles": 4,
+      "file": "scripture-biblical-apocrypha-a666d7e478c05699.zip"
     },
     {
       "id": "scripture-book-of-mormon",
@@ -432,7 +422,7 @@
       "file": "art-phase2-cdb5a329bea0510e.zip"
     }
   ],
-  "compressedBytes": 22395775,
-  "expandedBytes": 29481081,
+  "compressedBytes": 22395067,
+  "expandedBytes": 29480823,
   "decodedDatasetBytes": 157906478
 }

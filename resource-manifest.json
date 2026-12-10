@@ -58,13 +58,13 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 17393,
-      "sha256": "d63b6279f627871a7069e085365f830870c408da07f5e41497414c2884f95260"
+      "bytes": 16987,
+      "sha256": "8427a7c242a26cddf2ce3db04ba3d4409d4708e5c7182261fe85d41a712626be"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
-      "bytes": 1644,
-      "sha256": "333734c8ae4b5845eb24f0837a5c0d2f47f0352c79cb7ba440ce4ef83ba4e8c0"
+      "bytes": 1922,
+      "sha256": "c113962379a573cc0cadc14849f89dc9638fdce72d8fccf821f734bf855ed508"
     },
     {
       "path": "documentation/PHASE_II.md",
@@ -74,7 +74,7 @@
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 7782,
-      "sha256": "44cff8ad22123057b015e56e8e92640bd06c534ad4cdac7cb22c57d9b40744ae"
+      "sha256": "1d4f9c50fead5a40bab6d5ebc46882f3baa1850b9689f56e7c44e914543e7081"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -373,8 +373,8 @@
     },
     {
       "path": "resource-library/android_packs.py",
-      "bytes": 6870,
-      "sha256": "9c3407aeae395d41f2cc31a3f8efa6588d79065f2c6a5adb42e4be8f1c5ef54e"
+      "bytes": 7046,
+      "sha256": "a32a0ae3b14ece7c84a6e9349b0a7abd2b571e9f782141ad4701864e05d9ceb4"
     },
     {
       "path": "resource-library/fiction_tools.py",
