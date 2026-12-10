@@ -1,0 +1,2 @@
+# Corpus ingestion
+Source manifest is a candidate list, not a verified corpus. Download only after verifying edition, licence, territory and redistribution rights. Store original checksum, source URL, translator, language, licence and stable passage identifiers. Parse into JSONL with book/chapter/verse or tradition-specific locator. Never invent missing passages. Build keyword and semantic indexes; retain original text and distinguish paraphrases. Do not bundle restricted editions.
