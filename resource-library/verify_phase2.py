@@ -30,11 +30,18 @@ def execute(packs):
                 ("Hercules","belief:mythology"), ("bairn","belief:superstition"),
                 ("tortoise","belief:folklore"),("Borobudur","belief:sacred-places"),
                 ("Bodhisattva","lotus-kern"),("Koine","belief:sacred-languages"),
-                ("ੴ","sggs-shabados-gurmukhi"),("Zarathushtra","avesta-yasna-ae")
+                ("ੴ","sggs-shabados-gurmukhi"),("Zarathushtra","avesta-yasna-ae"),
+                ("Josias","apocrypha-pg124"),("exodus","jubilees-charles-1902"),
+                ("Agni","rigveda-griffith-en")
             ):
                 if source=="sggs-shabados-gurmukhi":
                     query="ਸਤਿ"
                 must(library.context(db,query,source=source),f"no results for {source}")
+            first_esdras=library.citation(db,"apocrypha-pg124/1-esdras/1:1")
+            must(first_esdras["text"].startswith("And Josias held the feast"),"Apocrypha verse locator")
+            first_hymn=library.citation(db,"rigveda-griffith-en/1.1")
+            must(first_hymn["text"].startswith("I laud Agni") and "oldid=" in first_hymn["url"],
+                 "Griffith hymn text or pinned citation")
             source=library.citation(db,"sggs-shabados-gurmukhi/ang-0001/0NVY")
             must(source["text"].startswith("ੴ ਸਤਿ ਨਾਮੁ") and source["metadata"]["passageMetadata"]["ang"]==1,
                  "SGGS exact first line and Ang")

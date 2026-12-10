@@ -123,6 +123,9 @@ class Audit:
             blanks += bool(row.get("upstreamBlank"))
             if key == "sggs-shabados-gurmukhi":
                 angs.add(row["passageMetadata"]["ang"])
+            if key == "rigveda-griffith-en":
+                mandala, hymn = locator.split(".")
+                groups[mandala].append(int(hymn))
             separator = "." if key == "oshb-wlc" else ":"
             if key in {"tanzil-uthmani", "mormon-pg17", "oshb-wlc", "web-classic", "tischendorf-grc"}:
                 chapter, _, verse = locator.rpartition(separator)
@@ -135,7 +138,21 @@ class Audit:
             self.require(count == edition["expectedPassages"], f"Pinned coverage differs for {key}")
         gaps = {chapter: absent for chapter, verses in groups.items()
                 if (absent := sorted(set(range(1, max(verses) + 1)) - set(verses)))}
-        self.require(gaps == KNOWN_SOURCE_GAPS.get(key, edition.get("upstreamNumberingGaps", {})), f"New internal verse gaps in {key}: {gaps}")
+        if key == "rigveda-griffith-en":
+            sizes = (191, 43, 62, 58, 87, 75, 104, 103, 114, 191)
+            coverage = {}
+            for mandala, total in enumerate(sizes, 1):
+                included = set(groups[str(mandala)])
+                expected = set(range(1, total + 1))
+                self.require(included <= expected, f"Out-of-range Rigveda hymn in Maṇḍala {mandala}")
+                coverage[str(mandala)] = {"witnessHymns": total, "bundled": len(included),
+                                          "missing": sorted(expected - included)}
+            self.require(coverage == edition["hymnCoverage"], "Rigveda hymn coverage differs from catalogue")
+            gaps = {mandala: details["missing"] for mandala, details in coverage.items()
+                    if details["missing"]}
+        else:
+            self.require(gaps == KNOWN_SOURCE_GAPS.get(key, edition.get("upstreamNumberingGaps", {})),
+                         f"New internal verse gaps in {key}: {gaps}")
         fixed_groups = {"tanzil-uthmani": 114, "mormon-pg17": 239, "oshb-wlc": 929, "web-classic": 1402, "tischendorf-grc": 260}
         if key in fixed_groups:
             self.require(len(groups) == fixed_groups[key], f"Edition chapter count differs for {key}")

@@ -63,6 +63,16 @@
     },
     {
       "id": "scripture-biblical-apocrypha",
+      "version": "f9c0657445b4366908da3afd8bf461a5612657915402be7537fa33be9fe5bd95",
+      "sha256": "d0b016a7d85c187537154f6b36a857d982c877e3306a09a9e03ec32fb39e2cb1",
+      "bytes": 742956,
+      "expandedBytes": 743607,
+      "decodedDatasetBytes": 4075862,
+      "payloadFiles": 3,
+      "file": "scripture-biblical-apocrypha-f9c0657445b43669.zip"
+    },
+    {
+      "id": "scripture-biblical-apocrypha",
       "version": "abbe540a16f98a83fa3a8df602bff3b34ef9a5805c5e8d3f8eba948b5cc1eec8",
       "sha256": "da474ad366690a9d646d34c15fae88168897e2ac48cae5da28bd7176bffa0933",
       "bytes": 48280,
@@ -173,13 +183,13 @@
     },
     {
       "id": "scripture-selected-vedas",
-      "version": "1bae0daf73ac420b3f861b6c5904cfaac5e790a8b4ecb143c488b54b11b088f4",
-      "sha256": "f0d9e876e8d1246b558dc4bb47ac48785711a912bd16c098588feecfcf100f5e",
-      "bytes": 1064580,
-      "expandedBytes": 1070195,
-      "decodedDatasetBytes": 7540196,
-      "payloadFiles": 8,
-      "file": "scripture-selected-vedas-1bae0daf73ac420b.zip"
+      "version": "0e5b3cd587cea317d47e3451419b9f49467376c65491868066a4a380c3c7f955",
+      "sha256": "027d31c347ef80ed854df2b677862a4316e8b45add6295ff31c462d135fc1423",
+      "bytes": 1671139,
+      "expandedBytes": 1726672,
+      "decodedDatasetBytes": 9563107,
+      "payloadFiles": 9,
+      "file": "scripture-selected-vedas-0e5b3cd587cea317.zip"
     },
     {
       "id": "scripture-tao-te-ching",
@@ -383,23 +393,23 @@
     },
     {
       "id": "belief-source-library",
-      "version": "5082c8389f545cf0e95f8cd9242f0a30ee97a47788762fdc95138e8e746d951e",
-      "sha256": "ff80d54c0d01d60dbc96362e1893bd8c4b27d69632f806be09040ad346f0a964",
-      "bytes": 11833,
-      "expandedBytes": 68144,
-      "decodedDatasetBytes": 67765,
+      "version": "4865e45fdff81be6cec3c6492b5dadf9cebd8b8a5e4ea83e4d28f8c8cbd9bc36",
+      "sha256": "e8aafbbee9821af0a51809a2bc3f153063e162d263714cacdd45bb32f0528a13",
+      "bytes": 12668,
+      "expandedBytes": 72407,
+      "decodedDatasetBytes": 72028,
       "payloadFiles": 2,
-      "file": "belief-source-library-5082c8389f545cf0.zip"
+      "file": "belief-source-library-4865e45fdff81be6.zip"
     },
     {
       "id": "belief-graph",
-      "version": "0b1465fbbb3c71dc38d298ef5a92fea5d9887a4b1398b0f36ab44d334291c292",
-      "sha256": "9696669fcbc67fc775dd3c881e693f75a8c26c4d8a9b67eadfa2f23c9ff93095",
-      "bytes": 86916,
-      "expandedBytes": 1750590,
-      "decodedDatasetBytes": 1750084,
+      "version": "0c1dc103586e2ae85b3853efbef4265b687d4e94f4b4440c2fbd3d8d0ea5812e",
+      "sha256": "8f80aa0c6e2904d2dc5e0b4f52bc28a3af1f8179fd54340d10ae8bde1125e981",
+      "bytes": 87361,
+      "expandedBytes": 1753900,
+      "decodedDatasetBytes": 1753394,
       "payloadFiles": 3,
-      "file": "belief-graph-0b1465fbbb3c71dc.zip"
+      "file": "belief-graph-0c1dc103586e2ae8.zip"
     },
     {
       "id": "art-phase2",
@@ -412,7 +422,7 @@
       "file": "art-phase2-cdb5a329bea0510e.zip"
     }
   ],
-  "compressedBytes": 15364159,
-  "expandedBytes": 22123195,
-  "decodedDatasetBytes": 132069306
+  "compressedBytes": 16714954,
+  "expandedBytes": 23530852,
+  "decodedDatasetBytes": 138175652
 }

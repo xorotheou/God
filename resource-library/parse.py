@@ -44,6 +44,46 @@ def mormon(text):
 
 
 
+APOCRYPHA_TITLES = {
+    "The First Book of Esdras": "1-esdras",
+    "The Second Book of Esdras": "2-esdras",
+    "The Book of Tobit": "tobit",
+    "The Book of Judith": "judith",
+    "The Greek Additions to Esther": "additions-esther",
+    "The Book of Wisdom": "wisdom",
+    "The Book of Sirach (or Ecclesiasticus)": "sirach",
+    "The Book of Baruch": "baruch",
+    "The Epistle [or Letter] of Jeremiah [Jeremy]": "letter-jeremiah",
+    "The Song of the Three Holy Children": "song-three-children",
+    "The Book of Susanna [in Daniel]": "susanna",
+    "The History of the Destruction of": "bel-and-dragon",
+    "The Prayer of Manasses": "prayer-manasses",
+    "The First Book of the Maccabees": "1-maccabees",
+    "The Second Book of the Maccabees": "2-maccabees",
+}
+
+
+def apocrypha(text):
+    headings = "|".join(map(re.escape, APOCRYPHA_TITLES))
+    books = list(sections(text, rf"^({headings})$"))
+    if [heading for heading, _ in books] != list(APOCRYPHA_TITLES):
+        raise ValueError("The Gutenberg Apocrypha book headings changed")
+    for heading, block in books:
+        book = APOCRYPHA_TITLES[heading]
+        body = block.split("\n", 1)[1]
+        pattern = r"^(\d+) " if book == "song-three-children" else r"^(\d+:\d+) "
+        if book == "prayer-manasses":
+            yield f"{book}/prayer", body.strip()
+            continue
+        first = re.search(pattern, body, re.M)
+        if first is None:
+            raise ValueError(f"No verses for {book}")
+        if body[:first.start()].strip():
+            yield f"{book}/preface", body[:first.start()].strip()
+        for verse, paragraph in sections(body, pattern):
+            yield f"{book}/{verse}", paragraph.split(" ", 1)[1].strip()
+
+
 def parse(source, data):
     kind = source["parser"]
     if kind == "web":
@@ -95,6 +135,13 @@ def parse(source, data):
                             yield line.attrib["n"], " ".join(reading(line).split())
                     else:
                         yield str(int(name[3:6])), "\n".join(" ".join(reading(line).split()) for line in lines)
+    elif kind == "archive-ocr":
+        lines = data.decode("utf-8").splitlines(keepends=True)
+        for start in range(0, len(lines), 140):
+            end = min(start + 140, len(lines))
+            text = "".join(lines[start:end]).strip()
+            if text:
+                yield f"OCR-lines/{start+1}-{end}", text
     elif kind == "selection":
         for unit in json.loads(data):
             yield unit["locator"], unit["text"]
@@ -102,6 +149,8 @@ def parse(source, data):
         text = gutenberg(data)
         if kind == "mormon":
             yield from mormon(text)
+        elif kind == "apocrypha":
+            yield from apocrypha(text)
         elif kind == "dhammapada":
             text = text[text.index("Chapter I. The Twin-Verses"):]
             for _, paragraph in paragraphs(text):

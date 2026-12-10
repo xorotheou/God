@@ -22,3 +22,7 @@ The [edition catalogue](editions.json) records edition-level rights, edition ide
 The Shabad OS 4.8.7 release’s Gurbani data declaration applies to the source text itself. The export selects source_id 1 and historical factual Ang, Shabad, author and Raga metadata. Translation and transliteration tables from that release were excluded. See the [version-specific data declaration](https://github.com/shabados/database/blob/4.8.7/README.md#gurbani-and-panthic-compositions).
 
 The Avesta.org Visperad witness was withdrawn from the current release after review of its private-use notice in the source markup. The catalogue retains the reference. Separately cleared witnesses may be added when their rights are established.
+
+## Supplemental historical witnesses
+
+Project Gutenberg no. 124 is bundled with the credits and licence in the unmodified source. Its 15-work scope and numbering follow the Gutenberg edition. The Griffith Rigveda text cites each pinned Wikisource hymn revision and retains the CC BY-SA 4.0 attribution for digital transcription. The bundled 1902 Charles *Book of Jubilees* witness is Internet Archive OCR of a historical public-domain edition in the United States. The catalogue records all three source SHA-256 digests and each edition’s limitations. [Edition catalogue](editions.json)

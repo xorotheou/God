@@ -24,12 +24,6 @@
     "reason": "A complete, independently cleared English translation was not established."
   },
   {
-    "resource": "Book of Jubilees",
-    "status": "reference",
-    "url": "https://www.earlyjewishwritings.com/jubilees.html",
-    "reason": "A complete digitization of the historical translation was not collated in this release."
-  },
-  {
     "resource": "Selected Church Fathers",
     "status": "reference",
     "url": "https://www.newadvent.org/fathers/",
@@ -94,11 +88,5 @@
     "status": "permission-required",
     "url": "https://www.wipo.int/tk/en/folklore/",
     "reason": "Community-specific consent, cultural protocols, intended audience and custodianship must be established before collecting or redistributing material."
-  },
-  {
-    "resource": "Biblical Apocrypha",
-    "status": "reference",
-    "url": "https://www.kingjamesbibleonline.org/Apocrypha-Books/",
-    "reason": "A separate edition with its exact deuterocanonical scope, digital rights and passage structure remains pending."
   }
 ]

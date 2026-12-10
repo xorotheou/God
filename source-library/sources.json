@@ -4606,5 +4606,41 @@
     "retrieved": "2026-12-10",
     "classification": "Bundled textual witness",
     "editionId": "upanishads-muller-vol2"
+  },
+  "source:apocrypha-pg124": {
+    "title": "Deuterocanonical Books of the Bible",
+    "author": "Historical English translation; Project Gutenberg lists anonymous authorship and credits Robert Kraft for the eBook",
+    "edition": "Project Gutenberg no. 124, updated 26 August 2021",
+    "url": "https://www.gutenberg.org/ebooks/124",
+    "rights": "Public domain in the United States; bundled unmodified source retains Project Gutenberg licence and instructions for redistribution and trademark use. Verify local rights outside the United States.",
+    "licenceUrl": "https://www.gutenberg.org/policy/license.html",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "apocrypha-pg124"
+  },
+  "source:jubilees-charles-1902": {
+    "title": "The Book of Jubilees, or The Little Genesis",
+    "author": "R. H. Charles",
+    "edition": "Adam and Charles Black, London, 1902",
+    "url": "https://archive.org/details/bookofjubileesor00char",
+    "rights": "1902 edition is public domain in the United States; Charles died in 1931. Internet Archive scanned witness and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "jubilees-charles-1902"
+  },
+  "source:rigveda-griffith-en": {
+    "title": "The Hymns of the Rigveda",
+    "author": "Ralph T. H. Griffith",
+    "edition": "Historical Griffith translation, pinned Wikisource hymn revisions",
+    "url": "https://en.wikisource.org/w/index.php?oldid=14506090",
+    "rights": "Historical original or translation public domain; Wikisource transcriptions and editorial contributions credited by revision under CC BY-SA 4.0.",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "rigveda-griffith-en"
   }
 }
