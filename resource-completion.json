@@ -9,7 +9,7 @@
     },
     {
       "resource": "avesta-full",
-      "reason": "A complete cleared digital edition of the intended scope was not acquired. Online collections combine historical translations and modern editorial additions."
+      "reason": "The Vendidad and Visperad transcriptions are bundled independently. The candidate digital Yasna explicitly reserves rights, and the remaining collections lack a cleared and collated full edition."
     },
     {
       "resource": "comparative claims",
@@ -17,15 +17,15 @@
     },
     {
       "resource": "Upanishads",
-      "reason": "The bundled historical English edition is a complete three-work selection. Broader coverage and Sanskrit sources are pending."
+      "reason": "Sanskrit Īśa and Māṇḍūkya and four Müller translations were added. Broader principal-Upanishad coverage and original witnesses of further texts remain open."
     },
     {
       "resource": "Vedas",
-      "reason": "The selection contains ten complete Griffith Rigveda hymns. Original Sanskrit and selections from the other Vedas remain pending."
+      "reason": "Ten hymns are now available in Sanskrit and English. Selections from Sāmaveda, Yajurveda and Atharvaveda remain pending."
     },
     {
       "resource": "Buddhist sutras",
-      "reason": "The bundle contains 15 early discourses, leaving other canonical collections and Mahayana materials outside its scope."
+      "reason": "The complete Classical Chinese Lotus and Gemmell Diamond were added along with Soothill’s abridged Lotus. A complete English Lotus and further canonical witnesses are still pending."
     },
     {
       "resource": "Book of the Dead hieroglyphic search",
@@ -33,11 +33,11 @@
     },
     {
       "resource": "Ancient Greek religious texts beyond Homeric Hymns",
-      "reason": "The project bundled the 33 Greek hymns and an English edition. Other collections were not obtained."
+      "reason": "The Homeric Hymns and three Greek works transmitted under Hesiod were acquired. Other collections such as the Orphic Hymns remain pending."
     },
     {
       "resource": "Complete Prose Edda and original Old Norse",
-      "reason": "The Norrœna historical English edition has selected Prose Edda material. Rights and scope of a modern edited Old Norse candidate remain unverified."
+      "reason": "Both volumes of Bellows’s Poetic Edda are bundled. The Norrœna English volume has selected Prose Edda material; a complete Prose Edda and cleared Old Norse editions remain pending."
     },
     {
       "resource": "Original UI example images",
@@ -326,6 +326,90 @@
     {
       "id": "avesta-full",
       "status": "unavailable_for_bundling"
+    },
+    {
+      "id": "diamond-gemmell",
+      "status": "bundled",
+      "passages": 31,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "lotus-soothill",
+      "status": "bundled",
+      "passages": 28,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "eddas-bellows",
+      "status": "bundled",
+      "passages": 35,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "lotus-kumarajiva-lzh",
+      "status": "bundled",
+      "passages": 28,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "rigveda-wikisource-sa",
+      "status": "bundled",
+      "passages": 10,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "avesta-vendidad-ae",
+      "status": "bundled",
+      "passages": 22,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "avesta-visperad-ae",
+      "status": "bundled",
+      "passages": 24,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "upanishads-mueller",
+      "status": "bundled",
+      "passages": 4,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "upanishads-wikisource-sa",
+      "status": "bundled",
+      "passages": 2,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "hesiod-theogony-grc",
+      "status": "bundled",
+      "passages": 1042,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "hesiod-works-and-days-grc",
+      "status": "bundled",
+      "passages": 831,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "hesiod-shield-grc",
+      "status": "bundled",
+      "passages": 479,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
     }
   ],
   "comparative": {
@@ -372,7 +456,7 @@
     "banners": 12,
     "ornaments": 10
   },
-  "fileCount": 325,
+  "fileCount": 349,
   "linkChecks": [
     {
       "url": "https://adventist.org/beliefs/",
@@ -413,6 +497,11 @@
       "url": "https://en.wikisource.org/w/index.php?oldid=11371881",
       "status": 200,
       "resolved": "https://en.wikisource.org/w/index.php?oldid=11371881"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=11374414",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=11374414"
     },
     {
       "url": "https://en.wikisource.org/w/index.php?oldid=14396730",
@@ -470,6 +559,26 @@
       "resolved": "https://en.wikisource.org/w/index.php?oldid=14726805"
     },
     {
+      "url": "https://en.wikisource.org/w/index.php?oldid=9500994",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=9500994"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=9500995",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=9500995"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=9500996",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=9500996"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15"
+    },
+    {
       "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_4",
       "status": 200,
       "resolved": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_4"
@@ -483,6 +592,21 @@
       "url": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0013",
       "status": 200,
       "resolved": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0013"
+    },
+    {
+      "url": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0020/tlg001",
+      "status": 200,
+      "resolved": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0020/tlg001"
+    },
+    {
+      "url": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0020/tlg002",
+      "status": 200,
+      "resolved": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0020/tlg002"
+    },
+    {
+      "url": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0020/tlg003",
+      "status": 200,
+      "resolved": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0020/tlg003"
     },
     {
       "url": "https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE",
@@ -555,6 +679,71 @@
       "resolved": "https://plato.stanford.edu/entries/stoicism/"
     },
     {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=196193",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=196193"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=262064",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=262064"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=300263",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=300263"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=300264",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=300264"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=304397",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=304397"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=310803",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=310803"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=330505",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=330505"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=350735",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=350735"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=37761",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=37761"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=400767",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=400767"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410218",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=410218"
+    },
+    {
+      "url": "https://sa.wikisource.org/w/index.php?oldid=414993",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/w/index.php?oldid=414993"
+    },
+    {
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83",
+      "status": 200,
+      "resolved": "https://sa.wikisource.org/wiki/%E0%A4%8B%E0%A4%97%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83"
+    },
+    {
       "url": "https://suttacentral.net/licensing",
       "status": 200,
       "resolved": "https://suttacentral.net/licensing"
@@ -578,6 +767,251 @@
       "url": "https://www.avesta.org/avesta.html",
       "status": 200,
       "resolved": "https://www.avesta.org/avesta.html"
+    },
+    {
+      "url": "https://www.avesta.org/copyright.htm",
+      "status": 200,
+      "resolved": "https://www.avesta.org/copyright.htm"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt10",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt10"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt11",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt11"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt12",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt12"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt13",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt13"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt14",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt14"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt15",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt15"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt16",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt16"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt17",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt17"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt18",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt18"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt19",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt19"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt20",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt20"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt21",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt21"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapt22",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapt22"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter1",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter1"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter2",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter2"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter3",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter3"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter4",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter4"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter5",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter5"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter6",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter6"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter7",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter7"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter8",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter8"
+    },
+    {
+      "url": "https://www.avesta.org/vendidad/vd.htm#chapter9",
+      "status": 200,
+      "resolved": "https://www.avesta.org/vendidad/vd.htm#chapter9"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap1",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap1"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap10",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap10"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap11",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap11"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap12",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap12"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap13",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap13"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap14",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap14"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap15",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap15"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap16",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap16"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap17",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap17"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap18",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap18"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap19",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap19"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap2",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap2"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap20",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap20"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap21",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap21"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap22",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap22"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap23",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap23"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap24",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap24"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap3",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap3"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap4",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap4"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap5",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap5"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap6",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap6"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap7",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap7"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap8",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap8"
+    },
+    {
+      "url": "https://www.avesta.org/visperad/visperad.htm#chap9",
+      "status": 200,
+      "resolved": "https://www.avesta.org/visperad/visperad.htm#chap9"
     },
     {
       "url": "https://www.bahai.org/beliefs/",
@@ -855,9 +1289,24 @@
       "resolved": "https://www.gutenberg.org/ebooks/59709"
     },
     {
+      "url": "https://www.gutenberg.org/ebooks/64623",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/64623"
+    },
+    {
       "url": "https://www.gutenberg.org/ebooks/69566",
       "status": 200,
       "resolved": "https://www.gutenberg.org/ebooks/69566"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/73533",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/73533"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/79267",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/79267"
     },
     {
       "url": "https://www.gutenberg.org/policy/license.html",
@@ -1050,6 +1499,151 @@
       "resolved": "https://zh.wikisource.org/w/index.php?oldid=12969977"
     },
     {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1474138",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=1474138"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2184428",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2184428"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2184429",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2184429"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2184430",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2184430"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2184432",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2184432"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2382085",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2382085"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2387543",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2387543"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2387571",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2387571"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2406577",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2406577"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2407344",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2407344"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2520529",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2520529"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2553009",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2553009"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2646614",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2646614"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2647867",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=2647867"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457676",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457676"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457677",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457677"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457685",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457685"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457686",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457686"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457687",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457687"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457688",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457688"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457690",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457690"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457693",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457693"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457695",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457695"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457696",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457696"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457697",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457697"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457699",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457699"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457701",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457701"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=457702",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=457702"
+    },
+    {
+      "url": "https://zh.wikisource.org/wiki/%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/wiki/%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93"
+    },
+    {
       "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90",
       "status": 200,
       "resolved": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90"
@@ -1059,7 +1653,7 @@
   "pipeline": {
     "offlineIngest": "pass",
     "unchangedIncrement": "pass",
-    "records": 116776,
+    "records": 119312,
     "keywordSearch": "pass",
     "citationRetrieval": "pass",
     "comparativeQuery": "pass",
@@ -1070,14 +1664,29 @@
     "semanticSearch": "pass",
     "testedVectorCount": 90,
     "multilingualSemanticSearch": "pass",
-    "testedMultilingualVectorCount": 81
+    "testedMultilingualVectorCount": 81,
+    "addedCorpusCitationAndSearch": "pass"
   },
+  "addedEditions": [
+    "diamond-gemmell",
+    "lotus-soothill",
+    "eddas-bellows",
+    "lotus-kumarajiva-lzh",
+    "rigveda-wikisource-sa",
+    "avesta-vendidad-ae",
+    "avesta-visperad-ae",
+    "upanishads-mueller",
+    "upanishads-wikisource-sa",
+    "hesiod-theogony-grc",
+    "hesiod-works-and-days-grc",
+    "hesiod-shield-grc"
+  ],
   "summary": {
-    "bundledEditions": 26,
-    "scripturePassages": 116382,
+    "bundledEditions": 38,
+    "scripturePassages": 118918,
     "categoriesWithBundledEditions": 16,
     "visuals": 191,
-    "verifiedExternalLinks": 136,
+    "verifiedExternalLinks": 238,
     "baseline": "3f93a3ae49ce7abca44e28d4a938c7e8a7311004"
   }
 }

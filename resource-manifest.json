@@ -53,8 +53,8 @@
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
-      "bytes": 6414,
-      "sha256": "fd95c4e2d85705dd1c927103be9ccb3a8ec31816adb8f35d6db6ad754bff06cb"
+      "bytes": 6791,
+      "sha256": "a7768a86c29a356046455b93ae329ad4e52628376c6ae3a32698c464728ef056"
     },
     {
       "path": "example-religions/balance/book.md",
@@ -298,8 +298,8 @@
     },
     {
       "path": "resource-library/parse.py",
-      "bytes": 5678,
-      "sha256": "260d5ce304e1987a2a00ddcfc3f1c4d389eaa1c127965dd5d0ce4ddbb1d9aa2f"
+      "bytes": 6562,
+      "sha256": "185f7c4724e144b2804aafb2a181cab398c615c97d6cd271406260cc80f1f54d"
     },
     {
       "path": "resource-library/prepare.py",
@@ -318,8 +318,8 @@
     },
     {
       "path": "resource-library/validate.py",
-      "bytes": 17671,
-      "sha256": "a9b82bbc0bcbb118a3dd42f63433e88ec34c182f45b65dbb35dfe6bc5d23749f"
+      "bytes": 17242,
+      "sha256": "13443b25c07e344c700be09896eec8e0dad0fb4e164fe956bb0b6be10bdf0e79"
     },
     {
       "path": "resource-library/verify_pipeline.py",
@@ -352,6 +352,16 @@
       "sha256": "9d1a58a6efb8c2da8e489996998a67a265c869baf075c8b75f5c98698082ebb8"
     },
     {
+      "path": "sacred-texts/corpus/avesta-vendidad-ae.json.gz",
+      "bytes": 38922,
+      "sha256": "330f97909413d7306928f55bc3965e2aa975b91c304edcfddb65a57d8a852556"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-vendidad-ae.jsonl.gz",
+      "bytes": 39229,
+      "sha256": "6e94866b5775fbc45a214a0a5a659204968221ad4ef07fbd72a507175b7dd7f8"
+    },
+    {
       "path": "sacred-texts/corpus/avesta-vendidad-darmesteter.json.gz",
       "bytes": 7055,
       "sha256": "d51fff8051d00a07faaef674387dea7ad94a55d98308e87ac04ce318b0a58759"
@@ -360,6 +370,16 @@
       "path": "sacred-texts/corpus/avesta-vendidad-darmesteter.jsonl.gz",
       "bytes": 7168,
       "sha256": "4937127e735af4b5c075298bd125d39d33fc06e73faebadded9143b5e113fc1b"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-visperad-ae.json.gz",
+      "bytes": 7913,
+      "sha256": "5b09ad3ae5d526025b9b11f2e04193c136320890c926c2e131602b61d56bf1be"
+    },
+    {
+      "path": "sacred-texts/corpus/avesta-visperad-ae.jsonl.gz",
+      "bytes": 8173,
+      "sha256": "6a066d04f41a469b560f1e8dce4c7d48de71e906b17c25586442942f7b6ac642"
     },
     {
       "path": "sacred-texts/corpus/bilara-en.jsonl.gz",
@@ -410,6 +430,26 @@
       "path": "sacred-texts/corpus/dhammapada-muller.txt.gz",
       "bytes": 30876,
       "sha256": "e47a9be25e5fd9a81e0edd8a2787b621c91d28dfa2c05ced33ebf60f13298e91"
+    },
+    {
+      "path": "sacred-texts/corpus/diamond-gemmell.jsonl.gz",
+      "bytes": 46347,
+      "sha256": "39df434ff458c307130ff59e41d257af353f00a37d0a480c7c19cd39c9106ee9"
+    },
+    {
+      "path": "sacred-texts/corpus/diamond-gemmell.txt.gz",
+      "bytes": 72534,
+      "sha256": "9b7272586b14af8d04a33750fa05e3c7c4a6c530f9fe4b45c8d73fabce4500a5"
+    },
+    {
+      "path": "sacred-texts/corpus/eddas-bellows.jsonl.gz",
+      "bytes": 301139,
+      "sha256": "b90d933995d0f19b3eb2bab8b5360b7bb99af4948f1a7962f5af0dc4ebde5678"
+    },
+    {
+      "path": "sacred-texts/corpus/eddas-bellows.txt.gz",
+      "bytes": 335929,
+      "sha256": "f1f95f12a4cc210708769df18e7625d37afff4080846605d654219482d82a024"
     },
     {
       "path": "sacred-texts/corpus/eddas-thorpe-blackwell.jsonl.gz",
@@ -477,6 +517,36 @@
       "sha256": "2f9093ac9ee27e840b72d3f1333b50a8b1102a8ce271570900a9638165f4647b"
     },
     {
+      "path": "sacred-texts/corpus/hesiod-shield-grc.jsonl.gz",
+      "bytes": 20551,
+      "sha256": "f9837acbca89f08fee3c608d87a825f8b207f7c71a6f9ed8922a7581d5470946"
+    },
+    {
+      "path": "sacred-texts/corpus/hesiod-shield-grc.zip",
+      "bytes": 18948,
+      "sha256": "e0f1e83556aa99d94d0fe2c60d41f32c120a93253b68a1979b7b7c18c5bd8c71"
+    },
+    {
+      "path": "sacred-texts/corpus/hesiod-theogony-grc.jsonl.gz",
+      "bytes": 42156,
+      "sha256": "24180273279c7a42f3182b83ea8637f1ce144c3210be5496a1919ac2309df1dd"
+    },
+    {
+      "path": "sacred-texts/corpus/hesiod-theogony-grc.zip",
+      "bytes": 36716,
+      "sha256": "5d0f5bf00617b76c195eea328095292114aafe6cb41542e2c079784e3b886d69"
+    },
+    {
+      "path": "sacred-texts/corpus/hesiod-works-and-days-grc.jsonl.gz",
+      "bytes": 35188,
+      "sha256": "2b647bf75d998c7e813cb7585ed1af631237fafbd918109fcb33dec6eca3fd91"
+    },
+    {
+      "path": "sacred-texts/corpus/hesiod-works-and-days-grc.zip",
+      "bytes": 30366,
+      "sha256": "3e9126365fa776233249ed2f478a161fec0fc1957eac86b38b8be6e395010c7f"
+    },
+    {
       "path": "sacred-texts/corpus/homeric-evelyn-white.jsonl.gz",
       "bytes": 51597,
       "sha256": "98b2a5f28d32e9a52e5d3a6b11bb84ee0dcac1404adabb45a67d88c1f587a045"
@@ -495,6 +565,26 @@
       "path": "sacred-texts/corpus/homeric-perseus-grc.zip",
       "bytes": 152755,
       "sha256": "fe9e0cc194d92f64924b6f2591318ea192f784360d87c704a91fcf33593aaad0"
+    },
+    {
+      "path": "sacred-texts/corpus/lotus-kumarajiva-lzh.json.gz",
+      "bytes": 82027,
+      "sha256": "da950182685208d5b4b9b16325d7bc91a552fff301b2df0fa0d799860f1f3fd7"
+    },
+    {
+      "path": "sacred-texts/corpus/lotus-kumarajiva-lzh.jsonl.gz",
+      "bytes": 82558,
+      "sha256": "ab76b9235b35984d3e0fde010472ee4312c80fdbc309a3a33ed5f8981235db79"
+    },
+    {
+      "path": "sacred-texts/corpus/lotus-soothill.jsonl.gz",
+      "bytes": 91923,
+      "sha256": "ccc9a3746a4f4a23d2323734f686b9b3e0562c831874b45edba8a94a52e3e639"
+    },
+    {
+      "path": "sacred-texts/corpus/lotus-soothill.txt.gz",
+      "bytes": 143608,
+      "sha256": "ab22b3812803b93617d00e5936ae4b670ed497b607df9d00f8aa452f66bca7b9"
     },
     {
       "path": "sacred-texts/corpus/mormon-pg17.jsonl.gz",
@@ -537,6 +627,16 @@
       "sha256": "ba53bfe24d00109addb6973cb8ca41ca9cfbc1bd1a2ad3c5530a3764dd6a8fae"
     },
     {
+      "path": "sacred-texts/corpus/rigveda-wikisource-sa.json.gz",
+      "bytes": 4766,
+      "sha256": "3ac120c9f084b85ac88db7647dee296403c8536a36d70c3988476437487ad756"
+    },
+    {
+      "path": "sacred-texts/corpus/rigveda-wikisource-sa.jsonl.gz",
+      "bytes": 4977,
+      "sha256": "4071f7ca0d1633672267d3f337a437a8c6ec8d458c5e8652f917909468116b16"
+    },
+    {
       "path": "sacred-texts/corpus/tanzil-uthmani.jsonl.gz",
       "bytes": 346596,
       "sha256": "955d857e580e2e3aee346955f69fe32f02094d073c4765dd84f9b9e5a26ad758"
@@ -577,6 +677,16 @@
       "sha256": "d74c6ff725294ddb31f9742080c3886f74eff17f80bc04762159a4ad0564e327"
     },
     {
+      "path": "sacred-texts/corpus/upanishads-mueller.json.gz",
+      "bytes": 20379,
+      "sha256": "401fbcb2373e8560a98a9e03413e91f14373059a5a11f1bae3d30bb554ab8c1a"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-mueller.jsonl.gz",
+      "bytes": 20508,
+      "sha256": "b1ea6914a44049b0a910ffbf61058cfb6dba3f77fdf64c29b980c91b7bc4841d"
+    },
+    {
       "path": "sacred-texts/corpus/upanishads-paramananda.jsonl.gz",
       "bytes": 39941,
       "sha256": "58b5ec6ec7d13c92332367fc9eb588d5d04d7917c04cd43a990e0d47e4029727"
@@ -585,6 +695,16 @@
       "path": "sacred-texts/corpus/upanishads-paramananda.txt.gz",
       "bytes": 44249,
       "sha256": "5df4e542fec5cc5910ab626091f27550465a6c313b3ac8f84be8d67752d27e8a"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-wikisource-sa.json.gz",
+      "bytes": 2481,
+      "sha256": "1c01fbce1794b8e9242951264e9ef5d4820bb87fcc5995d26462c82ac0375d1a"
+    },
+    {
+      "path": "sacred-texts/corpus/upanishads-wikisource-sa.jsonl.gz",
+      "bytes": 2628,
+      "sha256": "11e6c138dd9d1547499b32e72adda45a4b8c050a47d2061f85afe047832569d2"
     },
     {
       "path": "sacred-texts/corpus/web-classic.jsonl.gz",
@@ -618,8 +738,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 32041,
-      "sha256": "2e701125c0bbdf9dbf0fad4008d467ca8baedab75f2fed9060239bb6bd6ea077"
+      "bytes": 49781,
+      "sha256": "2f2ce2b08dc8989f2f8e6eaf68c7967cb0d794df7017e58f174e0b562f1a235d"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -628,8 +748,8 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 2716,
-      "sha256": "6505d7c43ff51970b73de37c47ebac5d3032ce7bc2e2372ea17f5cad871abc87"
+      "bytes": 3322,
+      "sha256": "783d8b3cb07c6034a4bc043208a13a18270f226a77edba72217b5b736f952c68"
     },
     {
       "path": "sacred-texts/sources.json",

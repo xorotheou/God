@@ -15,7 +15,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 from library import EDITIONS, PROFILES, ROOT, jsonl, read_json
-from parse import parse
+from prepare import passages
 
 MINIMUM_ASSETS = {
     "icons": 60, "geometry": 30, "landscapes": 20, "sanctuaries": 20,
@@ -105,7 +105,7 @@ class Audit:
                 self.require(len(downloaded.namelist()) == archive["entries"] and downloaded.testzip() is None,
                              f"Missing or damaged illustrated source entries for {key}")
         actual = jsonl(ROOT / edition["datasetFile"])
-        expected = parse(edition, data)
+        expected = passages(edition, data)
         count = 0
         blanks = 0
         groups = defaultdict(list)
@@ -113,16 +113,11 @@ class Audit:
             if row is None or original is None:
                 self.errors.append(f"Missing or extra passage after row {count} in {key}")
                 break
-            locator, content = original
-            row_id = f"{key}/{locator}"
+            locator = original["locator"]
             self.identifier("passage", row.get("id"))
-            self.require(row.get("id") == row_id and row.get("locator") == locator and row.get("text") == content
-                         and row.get("sourceId") == key and row.get("rights") == edition["rights"]
-                         and (bool(content.strip()) != bool(row.get("upstreamBlank"))), f"Passage differs from source or lacks text/rights: {row_id}")
+            self.require(row == original, f"Passage, attribution or locator differs from source: {original['id']}")
             self.require(isinstance(row.get("sourceUrl"), str) and row["sourceUrl"].startswith("https://"),
-                         f"Invalid passage source URL: {row_id}")
-            if count == 0 and edition.get("notice"):
-                self.require(row.get("notice") == edition["notice"], f"Missing verbatim notice in {key}")
+                         f"Invalid passage source URL: {original['id']}")
             count += 1
             blanks += bool(row.get("upstreamBlank"))
             separator = "." if key == "oshb-wlc" else ":"

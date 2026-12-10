@@ -73,7 +73,7 @@ def parse(source, data):
             for name in archive.namelist():
                 if name.endswith(".json"):
                     yield from json.loads(archive.read(name)).items()
-    elif kind == "perseus-hymns":
+    elif kind in {"perseus-hymns", "perseus-lines"}:
         ns = {"t": "http://www.tei-c.org/ns/1.0"}
         tags = {f"{{{ns['t']}}}note", f"{{{ns['t']}}}stage"}
 
@@ -89,8 +89,12 @@ def parse(source, data):
             for name in sorted(archive.namelist()):
                 if name.endswith(".xml"):
                     root = ET.fromstring(archive.read(name))
-                    lines = [" ".join(reading(line).split()) for line in root.findall(".//t:body//t:l", ns)]
-                    yield str(int(name[3:6])), "\n".join(lines)
+                    lines = root.findall(".//t:body//t:l", ns)
+                    if kind == "perseus-lines":
+                        for line in lines:
+                            yield line.attrib["n"], " ".join(reading(line).split())
+                    else:
+                        yield str(int(name[3:6])), "\n".join(" ".join(reading(line).split()) for line in lines)
     elif kind == "selection":
         for unit in json.loads(data):
             yield unit["locator"], unit["text"]
@@ -104,6 +108,15 @@ def parse(source, data):
                 match = re.match(r"(\d+(?:, \d+)?)\.\s+(.*)", paragraph, re.S)
                 if match:
                     yield match[1].replace(", ", "-"), match[2]
+        elif kind == "diamond-gemmell":
+            yield from sections(text, r"^\[Chapter (\d+(?: and \d+)?)\]$", "\n                               INDEX")
+        elif kind == "lotus-soothill":
+            yield from sections(text, r"^ {30,}([IVXLCDM]+)$", "\n                                GLOSSARY")
+        elif kind == "eddas-bellows":
+            table = text.split("CONTENTS [1]", 1)[1].split("\nNOTE", 1)[0]
+            titles = re.findall(r"^ {8}(.+?) {2,}\d+$", table, re.M)
+            headings = "|".join(re.escape(title.upper()) for title in titles)
+            yield from sections(text, rf"^({headings})$", "\nPRONOUNCING INDEX OF PROPER NAMES")
         elif kind == "gita":
             yield from sections(text, r"^\s*CHAPTER ([IVXLCDM]+)[ \t]*$")
         elif kind == "zhuangzi":
