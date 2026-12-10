@@ -38,3 +38,9 @@ The historical Whitney–Lanman, Hume, Taylor and Mead editions are bundled as r
 The Avesta additions use Internet Archive scans of the nineteenth-century printed English and French editions. These historical translations are public domain in the United States. The Visparad in Mills is distinct from the withdrawn modern Avesta.org transcription. The source and scope of each volume are recorded separately.
 
 Historical OCR from Lightfoot and Harmer, King, and Allen is bundled with exact edition metadata. Collin de Plancy’s 1863 French reference is recorded and checksummed in the knowledge source register. Encyclopedic excerpts describe the author’s historical reception of these figures. [Edition catalogue](editions.json) · [Knowledge source register](../source-library/sources.json)
+
+## Further original and translated witnesses
+
+The exact [Coptic Gospel of Thomas TEI revision](https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml) declares CC BY 4.0 at the document level. Attribution is to Coptic Scriptorium and Paul Dilley, Lydia Bremer-McCollum, Caroline T. Schroeder and Amir Zeldes. The search edition reflows the phrase groups. The original TEI is bundled intact.
+
+The Geldner Avesta scan preserves the historical original-script edition and its apparatus. The historical Macauliffe, Jacobi, Barney, Field and Whinfield volumes are bundled as Internet Archive OCR of printed editions in the United States public domain. The edition catalogue records exact scope, scan source and SHA-256. For these OCR witnesses, verify quotation and script readings against the scan. [Edition catalogue](editions.json)

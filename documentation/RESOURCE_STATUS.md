@@ -2,9 +2,9 @@
 
 ## Phase II resource release
 
-The current release bundles 76 editions with 202,145 scripture and religious-literature records. The knowledge library has 4,166 entries and 4,575 graph nodes connected by 4,128 edges. Seventeen knowledge datasets, 18 additional SVGs and the fictional creation templates are included. The broader corpus is still in progress.
+The current release bundles 89 editions with 204,469 scripture and religious-literature records. The knowledge library has 4,179 entries and 4,601 graph nodes connected by 4,141 edges. Seventeen knowledge datasets, 18 additional SVGs and the fictional creation templates are included. The broader corpus is still in progress.
 
-The measured desktop SQLite index is 358,600,704 bytes. The 42 modular Android packs total 22,395,067 compressed bytes. Package sizes and versions are in the [Android pack index](ANDROID_PACK_INDEX.json). Native Room integration and device measurements are pending.
+The measured desktop SQLite index is 394,993,664 bytes. The 46 modular Android packs total 26,213,658 compressed bytes. Package sizes and versions are in the [Android pack index](ANDROID_PACK_INDEX.json). Native Room integration and device measurements are pending.
 
 See [Phase II coverage](PHASE_II.md), the [edition catalogue](../sacred-texts/editions.json), the [licence register](../sacred-texts/licence-register.md) and the [completion report](../resource-completion.json).
 

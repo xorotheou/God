@@ -6,10 +6,10 @@
     "reason": "Original artifacts and modern images or editions have separate rights. The Israel Antiquities Authority digital library is an external reference."
   },
   {
-    "resource": "Nag Hammadi texts and Gospel of Thomas",
+    "resource": "Additional Nag Hammadi texts and English Gospel of Thomas",
     "status": "reference",
     "url": "https://ccdl.claremont.edu/digital/collection/nha",
-    "reason": "Claremont's archive provides primary documentary context. A cleared complete translation of the Coptic Thomas and other tractates was not established."
+    "reason": "The complete Coptic Thomas transcription is bundled under CC BY 4.0. Other Nag Hammadi works and a cleared English Thomas translation remain open."
   },
   {
     "resource": "Gospel of Mary",
@@ -39,19 +39,19 @@
     "resource": "Islamic mystical and theological literature",
     "status": "reference",
     "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/",
-    "reason": "Comparative records are bundled. Full textual editions remain pending."
+    "reason": "Historical English editions of al-Ghazālī and Whinfield’s abridged Rūmī are bundled. Further Arabic and Persian originals and translations remain pending."
   },
   {
     "resource": "Jain Agamas and philosophical literature",
     "status": "reference",
     "url": "https://jainelibrary.org/",
-    "reason": "Identify a specific text, edition and permission before copying."
+    "reason": "Jacobi’s historical English translations of four Śvetāmbara works are bundled. Further Agamas, original-language texts and philosophical works require edition review."
   },
   {
     "resource": "Baháʼí authoritative writings",
     "status": "reference",
     "url": "https://www.bahai.org/library/authoritative-texts/",
-    "reason": "Publisher links retained pending verification of the redistribution terms of each desired text."
+    "reason": "The 1908 English Some Answered Questions is bundled as a historical edition. Contemporary official editions and additional writings require independent rights review."
   },
   {
     "resource": "Egyptian Pyramid Texts and Coffin Texts",
@@ -76,5 +76,11 @@
     "status": "permission-required",
     "url": "https://www.wipo.int/tk/en/folklore/",
     "reason": "Community-specific consent, cultural protocols, intended audience and custodianship must be established before collecting or redistributing material."
+  },
+  {
+    "resource": "Complete English Háttatal",
+    "status": "reference",
+    "url": "https://vsnr.org/editions/snorri-sturluson-edda-hattatal/",
+    "reason": "The linked Faulkes edition is the publisher’s copyright-marked Old Norse critical text and commentary. The bundled 1907 Old Norse scan covers Háttatal. A full English translation with confirmed redistribution rights remains open."
   }
 ]

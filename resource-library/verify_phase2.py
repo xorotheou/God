@@ -47,6 +47,12 @@ def execute(packs):
             must("अ॒ग्निमी॑ळे" in original_hymn["text"],"Accented Sanskrit Rigveda locator")
             must(library.citation(db,"rigveda-griffith-en/10.191")["text"],"Closing hymn missing")
             must(library.citation(db,"atharvaveda-shaunaka-accented-sa/Kanda/20")["text"],"Atharvaveda Book 20 missing")
+            thomas = library.citation(db,"gospel-thomas-coptic-scriptorium/0")
+            must(thomas["text"].startswith("ⲛⲁⲉⲓ ⲛⲉ"),"Coptic prologue text")
+            must(library.citation(db,"gospel-thomas-coptic-scriptorium/114")["text"],
+                 "Final Coptic saying missing")
+            must(library.context(db,"Nanak",source="sikh-religion-macauliffe-1"),
+                 "Historical Sikh literature not searchable")
             source=library.citation(db,"sggs-shabados-gurmukhi/ang-0001/0NVY")
             must(source["text"].startswith("ੴ ਸਤਿ ਨਾਮੁ") and source["metadata"]["passageMetadata"]["ang"]==1,
                  "SGGS exact first line and Ang")

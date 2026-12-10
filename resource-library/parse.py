@@ -135,6 +135,22 @@ def parse(source, data):
                             yield line.attrib["n"], " ".join(reading(line).split())
                     else:
                         yield str(int(name[3:6])), "\n".join(" ".join(reading(line).split()) for line in lines)
+    elif kind == "coptic-thomas":
+        ns = {"t": "http://www.tei-c.org/ns/1.0"}
+        root = ET.fromstring(data)
+        divisions = root.findall("./t:text/t:body/t:div1", ns)
+        expected = [str(n) for n in range(115)] + ["subtitle"]
+        if [division.get("n") for division in divisions] != expected:
+            raise ValueError("Gospel of Thomas division sequence differs from the witness")
+        for division in divisions:
+            reflowed = []
+            for paragraph in division.findall("t:p", ns):
+                phrases = [
+                    "".join("".join("".join(word.itertext()).split()) for word in phrase.findall("t:w", ns))
+                    for phrase in paragraph.findall(".//t:phr", ns)
+                ]
+                reflowed.append(" ".join(filter(None, phrases)))
+            yield division.attrib["n"], "\n".join(filter(None, reflowed))
     elif kind == "archive-ocr":
         lines = data.decode("utf-8").splitlines(keepends=True)
         for start in range(0, len(lines), 140):
