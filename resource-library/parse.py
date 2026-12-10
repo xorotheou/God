@@ -1,0 +1,126 @@
+"""Edition-specific parsers. Locators are scoped to the pinned edition."""
+import io
+import json
+import re
+import tarfile
+import xml.etree.ElementTree as ET
+import zipfile
+
+
+def paragraphs(text, prefix="p"):
+    return [(f"{prefix}{i}", p.strip()) for i, p in enumerate(
+        re.split(r"\n[ \t]*\n+", text.strip()), 1) if p.strip()]
+
+
+def sections(text, pattern, end=None):
+    if end:
+        text = text.split(end, 1)[0]
+    matches = list(re.finditer(pattern, text, re.M))
+    for i, match in enumerate(matches):
+        stop = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        yield match[1], text[match.start():stop].strip()
+
+
+def gutenberg(data):
+    text = data.decode("utf-8-sig").replace("\r\n", "\n")
+    return re.split(r"^\*\*\* (?:START|END) OF THE PROJECT GUTENBERG EBOOK.*$",
+                    text, flags=re.M)[1].strip()
+
+
+def mormon(text):
+    text = text[text.index("THE FIRST BOOK OF NEPHI HIS REIGN AND MINISTRY (1 Nephi)"):]
+    books = (r"^ *(THE (?:FIRST BOOK OF NEPHI.*|SECOND BOOK OF NEPHI|"
+             r"BOOK OF (?:JACOB|ENOS|JAROM|OMNI|MOSIAH|ALMA|HELAMAN|MORMON|ETHER|MORONI)|"
+             r"WORDS OF MORMON)|THIRD BOOK OF NEPHI|FOURTH NEPHI) *$")
+    labels = ["1-nephi", "2-nephi", "jacob", "enos", "jarom", "omni", "words-of-mormon",
+              "mosiah", "alma", "helaman", "3-nephi", "4-nephi", "mormon", "ether", "moroni"]
+    for book, (_, body) in zip(labels, sections(text, books), strict=True):
+        verse = r"(?m)(?:(?<=^)|(?<= )|(?<=\n))(?:4 Nephi |3 Nephi |Alma |Helaman )?(\d+:\d+)\s+"
+        matches = list(re.finditer(verse, body))
+        for index, match in enumerate(matches):
+            end = matches[index + 1].start() if index + 1 < len(matches) else len(body)
+            fragment = body[match.end():end].strip()
+            yield f"{book}/{match[1]}", re.split(r"\n\s*\n", fragment, maxsplit=1)[0].strip()
+
+
+
+def parse(source, data):
+    kind = source["parser"]
+    if kind == "web":
+        text = data.decode("utf-8-sig")
+        for line in text.splitlines():
+            if line.strip():
+                book, verse, content = line.split(" ", 2)
+                yield f"{book}/{verse}", content
+    elif kind == "tanzil":
+        for line in data.decode("utf-8").splitlines():
+            if line and not line.startswith("#"):
+                sura, aya, content = line.split("|", 2)
+                yield f"{sura}:{aya}", content
+    elif kind == "oshb":
+        ns = {"o": "http://www.bibletechnologies.net/2003/OSIS/namespace"}
+        with tarfile.open(fileobj=io.BytesIO(data)) as archive:
+            for member in archive:
+                if not member.name.endswith(".xml") or member.name.endswith("VerseMap.xml"):
+                    continue
+                root = ET.fromstring(archive.extractfile(member).read())
+                for verse in root.findall(".//o:verse", ns):
+                    elements = [child for child in verse if child.tag != f"{{{ns['o']}}}note"]
+                    yield verse.attrib["osisID"], " ".join(
+                        "".join(element.itertext()) for element in elements)
+    elif kind == "bilara":
+        with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            for name in archive.namelist():
+                if name.endswith(".json"):
+                    yield from json.loads(archive.read(name)).items()
+    elif kind == "perseus-hymns":
+        ns = {"t": "http://www.tei-c.org/ns/1.0"}
+        tags = {f"{{{ns['t']}}}note", f"{{{ns['t']}}}stage"}
+
+        def reading(element):
+            text = element.text or ""
+            for child in element:
+                if child.tag not in tags:
+                    text += reading(child)
+                text += child.tail or ""
+            return text
+
+        with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            for name in sorted(archive.namelist()):
+                if name.endswith(".xml"):
+                    root = ET.fromstring(archive.read(name))
+                    lines = [" ".join(reading(line).split()) for line in root.findall(".//t:body//t:l", ns)]
+                    yield str(int(name[3:6])), "\n".join(lines)
+    elif kind == "selection":
+        for unit in json.loads(data):
+            yield unit["locator"], unit["text"]
+    else:
+        text = gutenberg(data)
+        if kind == "mormon":
+            yield from mormon(text)
+        elif kind == "dhammapada":
+            text = text[text.index("Chapter I. The Twin-Verses"):]
+            for _, paragraph in paragraphs(text):
+                match = re.match(r"(\d+(?:, \d+)?)\.\s+(.*)", paragraph, re.S)
+                if match:
+                    yield match[1].replace(", ", "-"), match[2]
+        elif kind == "gita":
+            yield from sections(text, r"^\s*CHAPTER ([IVXLCDM]+)[ \t]*$")
+        elif kind == "zhuangzi":
+            yield from sections(text, r"^CHAPTER ([IVXLCDM]+)\.$", "\n_INDEX_")
+        elif kind == "analects":
+            yield from sections(text, r"^BOOK ([IVXLCDM]+)\.")
+        elif kind == "homeric":
+            text = text.split("\nTHE HOMERIC HYMNS\n", 1)[1]
+            yield from sections(text, r"^([IVXLCDM]+)\. TO ", "\nHOMER’S EPIGRAMS")
+        elif kind == "upanishads":
+            pattern = r"^ *(Isa-Upanishad|Katha-Upanishad|KENA-UPANISHAD) *$"
+            works = {}
+            for name, body in sections(text, pattern):
+                works[name] = body
+            for name, body in works.items():
+                yield from paragraphs(body, name.lower() + "/p")
+        elif kind in {"tao", "edda", "egyptian", "rodwell"}:
+            yield from paragraphs(text)
+        else:
+            raise ValueError(f"Unknown parser {kind}")

@@ -1,0 +1,192 @@
+{
+  "name": "The Second Revelation",
+  "bookTitle": "The Letters of the Second Light",
+  "mode": "Epistles and published findings",
+  "theology": {
+    "sacred": "Divine presence is understood through the duties a community recognizes to its neighbors.",
+    "creation": "The first disclosure opened the door in the Margin. The second showed a courier keeping it open for others.",
+    "personhood": "Each person can petition and hear how their account informed a decision.",
+    "afterlife": "The dead are held in divine keeping, confessed as hope.",
+    "authority": "Revelation is interpreted through covenant, testimony and accountable service."
+  },
+  "ethics": [
+    "Act on requested help after confirming what would help.",
+    "Protect privacy and access to independent appeal.",
+    "Name who is responsible for a commitment and when it is due.",
+    "Invite criticism without treating it as disloyalty."
+  ],
+  "rituals": [
+    {
+      "name": "Double Reading",
+      "steps": [
+        "Read the petition with permission.",
+        "Invite the petitioner to name the action they seek.",
+        "Record a named bearer and review date or publish reasons for refusal."
+      ]
+    },
+    {
+      "name": "Returned Key",
+      "steps": [
+        "An outgoing officer presents an office token.",
+        "Read one completed and one pending commitment.",
+        "Transfer instructions and confirm the successor's contact details."
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "First full week in March",
+      "event": "Festival of the Second Light"
+    },
+    {
+      "when": "First gathering in July",
+      "event": "Letters of Return"
+    },
+    {
+      "when": "Last meeting of an officer's term",
+      "event": "Feast of the Returned Key"
+    }
+  ],
+  "prayer": "Hold those whose lamps have gone out. Teach us the name of the person waiting at this gate and give us the courage to hear their account.",
+  "hymn": {
+    "title": "Remember the Gate",
+    "meter": "8.8.8.8",
+    "lines": [
+      "Keep oil beneath the second light",
+      "And leave the crossing clear at night",
+      "We name the hands that hold the key",
+      "And hear the ones who wait to see"
+    ]
+  },
+  "symbol": {
+    "form": "Two overlapping loops with a gap at the base",
+    "meaning": "The shared work of delivery and custody with an open route of appeal."
+  },
+  "government": {
+    "structure": "Petitioner fellows propose duties, elected recorders administer them, and a separate review house can return decisions with written findings.",
+    "term": "Recorders serve eighteen months; reviewers serve two years appointed by a cross-house vote.",
+    "budget": "Recorders publish commitments and expenditures; reviewers audit award decisions.",
+    "appeal": "A claimant can appeal to reviewers, including from another local house if a reviewer has a conflict.",
+    "amendment": "Each house approves a public amendment separately by two-thirds vote.",
+    "exit": "Any person can leave by notice and retain access to their own petition files and any aid already committed."
+  },
+  "lineage": {
+    "parent": "unwritten",
+    "decisions": [
+      {
+        "parentId": "unwritten/witness",
+        "action": "inherit",
+        "reason": "Retain a right to question and careful treatment of testimony."
+      },
+      {
+        "parentId": "unwritten/margin",
+        "action": "modify",
+        "reason": "The second disclosure establishes a duty of hospitality in the shared origin myth."
+      },
+      {
+        "parentId": "unwritten/appeal",
+        "action": "modify",
+        "reason": "Give a separate review house authority over decisions concerning aid."
+      }
+    ]
+  },
+  "dictionary": {
+    "Second Light": "The disclosure of duties within an existing world.",
+    "Bearer": "A named keeper of an obligation.",
+    "Double reading": "Public wording followed by a petitioner's requested action.",
+    "Returned key": "A rite and record of succession."
+  },
+  "doctrines": [
+    {
+      "id": "second-revelation/light",
+      "body": "The second disclosure names a duty to keep a passage open.",
+      "chapterId": "second-revelation/chapter/1"
+    },
+    {
+      "id": "second-revelation/petition",
+      "body": "A petitioner can explain the action sought.",
+      "chapterId": "second-revelation/chapter/3"
+    },
+    {
+      "id": "second-revelation/review",
+      "body": "Care can proceed while an independent finding is prepared.",
+      "chapterId": "second-revelation/chapter/10"
+    },
+    {
+      "id": "second-revelation/keeping",
+      "body": "Divine keeping is a confession of hope for the dead.",
+      "chapterId": "second-revelation/chapter/4"
+    }
+  ],
+  "relations": [
+    {
+      "source": "second-revelation/light",
+      "relation": "supports",
+      "target": "second-revelation/petition"
+    },
+    {
+      "source": "second-revelation/petition",
+      "relation": "supports",
+      "target": "second-revelation/review"
+    },
+    {
+      "source": "second-revelation/keeping",
+      "relation": "interprets",
+      "target": "second-revelation/light"
+    }
+  ],
+  "id": "second-revelation",
+  "fictional": true,
+  "edition": "Library edition 1",
+  "chapters": [
+    {
+      "id": "second-revelation/chapter/1",
+      "title": "The Lantern and the Errand"
+    },
+    {
+      "id": "second-revelation/chapter/2",
+      "title": "The Letter Carried Back"
+    },
+    {
+      "id": "second-revelation/chapter/3",
+      "title": "The Double Reading"
+    },
+    {
+      "id": "second-revelation/chapter/4",
+      "title": "The Lamp in the Sickroom"
+    },
+    {
+      "id": "second-revelation/chapter/5",
+      "title": "The Grain Appeal"
+    },
+    {
+      "id": "second-revelation/chapter/6",
+      "title": "Three Houses under One Roof"
+    },
+    {
+      "id": "second-revelation/chapter/7",
+      "title": "The Feast of the Returned Key"
+    },
+    {
+      "id": "second-revelation/chapter/8",
+      "title": "Notes to the Parent House"
+    },
+    {
+      "id": "second-revelation/chapter/9",
+      "title": "The Letter with No Address"
+    },
+    {
+      "id": "second-revelation/chapter/10",
+      "title": "An Instruction to Reviewers"
+    },
+    {
+      "id": "second-revelation/chapter/11",
+      "title": "Litany at the Second Light"
+    },
+    {
+      "id": "second-revelation/chapter/12",
+      "title": "To the Next Couriers"
+    }
+  ],
+  "relationsFile": "doctrine.mmd"
+}

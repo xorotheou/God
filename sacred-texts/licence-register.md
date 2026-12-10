@@ -1,2 +1,14 @@
 # Edition clearance register
 No edition is cleared by this register alone. KJV: historical text, special UK Crown rights; consider World English Bible instead (publisher: https://worldenglish.bible/). Quran: Arabic historical text and modern digital editions/translations have distinct rights; consult https://tanzil.net/docs/text_license for its specific conditions. Book of Mormon: historical 1830 edition differs from modern church editions; verify scan/transcription rights and jurisdiction. Project Gutenberg editions: consult https://www.gutenberg.org/policy/license.html and local law. Record edition, translator, source, licence text, territory, checksum and reviewer before bundling. All entries pending live verification.
+## Bundled editions
+
+The per-edition release records in [editions.json](editions.json) give the sources, edition scopes, translators, digital contributors and controlling rights references. The candidate register above describes the pre-release state and editions that may differ from the current library.
+
+- World English Bible Classic is public domain per eBible.org. The name is its trademark. The bundle preserves the original verse-per-line text export and records the ZIP download hash.
+- Tanzil Uthmani 1.1 contains the full upstream notice dated 2007–2026. The JSONL uses the unaltered Arabic verse strings and reproduces the notice. Source credit and the Tanzil link must travel with copies. Follow the verbatim-copy terms and the included notice.
+- Open Scriptures acknowledges the underlying public-domain Westminster Leningrad Codex. The source archive includes the Open Scriptures licence. The derived text changes markup and token formatting, and credits the Open Scriptures contributors under CC BY 4.0.
+- The Project Gutenberg copies preserve their full source text and included licence. They are catalogued as public domain in the United States. The Gutenberg licence governs use of its name and electronic edition. Other territories may require their own rights review.
+- Sujato's SuttaCentral-supported Bilara translations are CC0. The archive retains the Bilara notice. Ancient Pali root text is separately identified.
+- Perseus Greek TEI carries CC BY-SA 4.0 in the file headers. The reformatted JSONL credits Perseus and follows those terms. Wikisource-derived transcriptions credit Wikimedia contributors by revision URL and follow CC BY-SA 4.0 for their contributions.
+- The Sanskrit Gita selection extracts ancient verses from the pinned Gita API source. It excludes upstream modern word meanings, transliterations and translations.
+- Guru Granth Sahib and the full Avesta have unavailable-for-bundling entries with source references and clearance reasons.

@@ -18,3 +18,14 @@ Android-first creative studio for building fictional religions and publishing or
 - [ 13_PUBLISHING_ENGINE ](prompts/13_PUBLISHING_ENGINE.md)
 - [ 14_INTERACTIVE_FEATURES ](prompts/14_INTERACTIVE_FEATURES.md)
 - [ 15_TESTING_DEPLOYMENT ](prompts/15_TESTING_DEPLOYMENT.md)
+## Production resource library
+
+- [Resource status and remaining gaps](documentation/RESOURCE_STATUS.md)
+- [Scripture editions and provenance](sacred-texts/editions.json)
+- [Comparative religion catalogue](religion-profiles/catalogue.json)
+- [Five fictional demonstrations](example-religions/)
+- [Editorial SVG collection](visual-assets/manifest.json)
+- [Offline ingestion, search, RAG and validation](resource-library/README.md)
+- [SHA-256 file manifest](resource-manifest.json) and [machine-readable completion report](resource-completion.json)
+
+Run `python resource-library/library.py ingest` to build the local SQLite database. Run `python resource-library/validate.py` from a Git checkout to audit the release. The status page records edition coverage and pending production work.

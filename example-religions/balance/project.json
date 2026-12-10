@@ -1,0 +1,176 @@
+{
+  "name": "The Order of Balance",
+  "bookTitle": "The Book of the Two Bowls",
+  "mode": "River-country folk narrative",
+  "theology": {
+    "sacred": "Reciprocal relations and the agency of those who bear their cost are sacred.",
+    "creation": "The spilled bowl opened a spring for two travelers and the many who would live downstream.",
+    "personhood": "Every person may set limits on the burdens they take on and join the making of decisions that affect them.",
+    "afterlife": "A person persists through remembrance and the consequences of deeds; other accounts remain open.",
+    "authority": "A ruling is judged with those it affects present and with future revision possible."
+  },
+  "ethics": [
+    "Repair injury in consultation with the injured.",
+    "Measure capacity alongside contributions.",
+    "Declare conflicts and pass decisions to independent hands.",
+    "Offer contingency support without imposing reciprocal debt."
+  ],
+  "rituals": [
+    {
+      "name": "Third Bowl Feast",
+      "steps": [
+        "Place an empty bowl at the common table.",
+        "Make a plan for late arrivals before opening the meal.",
+        "Invite each guest to name or decline one way to help."
+      ]
+    },
+    {
+      "name": "River Work",
+      "steps": [
+        "Walk a proposed worksite with upstream and downstream neighbors.",
+        "Agree voluntary tasks and limits beforehand.",
+        "Publish the resulting changes and a date for review."
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "First Saturday in March",
+      "event": "River Work opening"
+    },
+    {
+      "when": "First Saturday in June",
+      "event": "Third Bowl Feast"
+    },
+    {
+      "when": "First Saturday in October",
+      "event": "Autumn of Heavy Baskets"
+    },
+    {
+      "when": "Last Saturday in November",
+      "event": "Cairn Remembrance"
+    }
+  ],
+  "prayer": "May I see the thirsty traveler before I weigh the water. Give us strong backs for our share and a dry seat for the person who has had enough.",
+  "hymn": {
+    "title": "The Uneven Bridge",
+    "meter": "8.8.8.8",
+    "lines": [
+      "Two jars will shake across the bend",
+      "Slow where the weather lifts the end",
+      "The tools beside the mill are free",
+      "The crossing takes both you and me"
+    ]
+  },
+  "symbol": {
+    "form": "Two slightly uneven bowls linked by a horizontal line",
+    "meaning": "Care makes room for unequal capacity while preserving reciprocity."
+  },
+  "government": {
+    "structure": "A watershed compact with two elected stewards from different banks and an ad hoc jury selected by lot when disputes arise.",
+    "term": "One season. Elected alternates fill recusals and vacancies.",
+    "budget": "Stewards publish joint accounts and aggregate allocations after each season.",
+    "appeal": "A second jury from unaffected villages can review a challenge, including new evidence.",
+    "amendment": "A majority in each bank's assembly and a completed hearing for affected downstream villages.",
+    "exit": "Membership and service are voluntary; basic access to common emergency aid survives exit."
+  },
+  "dictionary": {
+    "Third bowl": "Capacity reserved for an unforeseen neighbor.",
+    "Downstream measure": "A check of consequences beyond the deciding village.",
+    "Seasonal steward": "An elected officer for one local season.",
+    "Cairn": "A memorial for work whose effects endure."
+  },
+  "doctrines": [
+    {
+      "id": "balance/bowls",
+      "body": "Fair distribution responds to actual capacity and need.",
+      "chapterId": "balance/chapter/1"
+    },
+    {
+      "id": "balance/third-bowl",
+      "body": "Communal plans reserve capacity for unanticipated need.",
+      "chapterId": "balance/chapter/2"
+    },
+    {
+      "id": "balance/downstream",
+      "body": "Decision-makers consult those likely to bear indirect costs.",
+      "chapterId": "balance/chapter/3"
+    },
+    {
+      "id": "balance/repair",
+      "body": "A repair addresses the needs of the injured person.",
+      "chapterId": "balance/chapter/5"
+    }
+  ],
+  "relations": [
+    {
+      "source": "balance/bowls",
+      "relation": "supports",
+      "target": "balance/third-bowl"
+    },
+    {
+      "source": "balance/downstream",
+      "relation": "constrains",
+      "target": "balance/repair"
+    },
+    {
+      "source": "balance/third-bowl",
+      "relation": "implements",
+      "target": "balance/bowls"
+    }
+  ],
+  "id": "balance",
+  "fictional": true,
+  "edition": "Library edition 1",
+  "chapters": [
+    {
+      "id": "balance/chapter/1",
+      "title": "The Two Bowls"
+    },
+    {
+      "id": "balance/chapter/2",
+      "title": "The Third Bowl"
+    },
+    {
+      "id": "balance/chapter/3",
+      "title": "How the Reed Bank Held"
+    },
+    {
+      "id": "balance/chapter/4",
+      "title": "The Person Who Could Say Enough"
+    },
+    {
+      "id": "balance/chapter/5",
+      "title": "Measure with the Injured Present"
+    },
+    {
+      "id": "balance/chapter/6",
+      "title": "Cairn of the Unpaid"
+    },
+    {
+      "id": "balance/chapter/7",
+      "title": "Autumn of Heavy Baskets"
+    },
+    {
+      "id": "balance/chapter/8",
+      "title": "The Seat Chosen at Dawn"
+    },
+    {
+      "id": "balance/chapter/9",
+      "title": "The Market of Promises"
+    },
+    {
+      "id": "balance/chapter/10",
+      "title": "Song for the Uneven Bridge"
+    },
+    {
+      "id": "balance/chapter/11",
+      "title": "The Pool of Verdicts"
+    },
+    {
+      "id": "balance/chapter/12",
+      "title": "Leave Something to Carry"
+    }
+  ],
+  "relationsFile": "doctrine.mmd"
+}

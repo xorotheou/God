@@ -1,0 +1,3863 @@
+{
+  "framework": {
+    "author": "Ninian Smart",
+    "title": "Dimensions of the Sacred: An Anatomy of the World’s Beliefs",
+    "publisher": "University of California Press",
+    "year": 1996,
+    "isbn": "9780520219601",
+    "dimensions": [
+      "doctrinal",
+      "narrative",
+      "ethical",
+      "ritual",
+      "experiential",
+      "social",
+      "material"
+    ],
+    "sourceUrl": "https://www.ucpress.edu/books/dimensions-of-the-sacred/paper"
+  },
+  "profiles": [
+    {
+      "id": "catholic",
+      "name": "Roman Catholic Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Trinitarian faith and the incarnation are expressed in the creeds. Creation is understood as God's work, and the resurrection of the dead and final judgment are affirmed.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          },
+          {
+            "text": "The Catechism organizes Catholic teaching under profession of faith, the sacraments, life in Christ and Christian prayer.",
+            "citations": [
+              "catholic-official"
+            ],
+            "perspective": "denominational self-description"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The church traces its origins to Jesus and the apostles. Scripture and apostolic tradition inform the church's teaching.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Catholic moral teaching treats conscience, the virtues and the commandments as related, and its social teaching emphasizes the common good.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "The Mass centers on the Eucharist. Baptism and Eucharist belong to a system of seven sacraments.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Contemplative prayer and diverse religious orders cultivate different forms of devotion.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The bishop of Rome and bishops in communion with him exercise teaching authority. The Eastern Catholic churches retain distinct rites, and the Reformations created enduring Western separations.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "The crucifix and images of saints are prominent in many churches, and altars are focal points for the Eucharist.",
+            "citations": [
+              "catholic"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "orthodox",
+      "name": "Eastern Orthodox Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Trinitarian and Christological teaching is articulated through ecumenical councils. Theosis describes participation in divine life, and the church confesses resurrection.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Orthodox churches trace themselves to the apostolic church. Scripture, the fathers and the councils form part of holy tradition.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ascetic discipline and love of neighbor are connected with the transformation of the person.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "The Divine Liturgy centers on Communion. Fasts, feasts and the liturgical year order communal worship.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Hesychast traditions use stillness and repetitive prayer, including the Jesus Prayer.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Autocephalous churches are governed synodally. The split between Eastern and Western churches developed over centuries and is conventionally associated with 1054.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Icons, iconostases and incense shape worship, and icons are venerated in Orthodox devotion.",
+            "citations": [
+              "orthodox"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "oriental",
+      "name": "Oriental Orthodox Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Oriental Orthodox churches reject the definition adopted at Chalcedon in 451 and confess the unity of the incarnate Christ.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "These churches trace their origins to early Christianity in Egypt, Syria, Armenia and other regions. They receive the Bible and early councils in their own traditions.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Fasting, prayer and charity are integral to piety in several of these churches.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Eucharistic liturgies vary among Coptic, Syriac, Armenian, Ethiopian and other rites.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Monasticism has a particularly long history in the Coptic tradition.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The communion comprises distinct churches with their own hierarchies. Separation from the Chalcedonian churches followed controversies of the fifth century.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Liturgical languages, crosses and locally developed sacred art vary across member churches.",
+            "citations": [
+              "oriental"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "lutheran",
+      "name": "Lutheran Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Lutheran confessions emphasize justification by grace through faith and maintain that Christ is present in Communion.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Martin Luther's disputes over indulgences and authority helped initiate the sixteenth-century Reformation. The Bible and Augsburg Confession are central texts.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Good works are understood as the fruit of faith, with vocation extending service into ordinary life.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Baptism and the Lord's Supper occupy central places in worship.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Hymn singing and preaching have long been important forms of Lutheran devotion.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Churches range from state-linked historical establishments to independent synods, with differing Christian ecumenical relationships.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Congregational hymnals and pulpits illustrate the importance of sung and preached words.",
+            "citations": [
+              "lutheran"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "reformed",
+      "name": "Reformed Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Reformed traditions emphasize divine sovereignty. Historical debates about predestination produced divergent formulations.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Zurich and Geneva were early centers associated with Huldrych Zwingli and John Calvin. Reformed communities produced several confessions and catechisms alongside their use of the Bible.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "The Christian life is understood in relation to God's calling and discipline, including responsibility in social life.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Baptism and the Lord's Supper are ordinarily recognized, with historic differences over eucharistic presence.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Preaching, Bible reading and forms of psalm singing have structured communal devotion.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Presbyterian and continental Reformed structures developed distinct forms of councils and church order.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Many historical Reformed churches gave the pulpit a prominent place and restricted devotional imagery.",
+            "citations": [
+              "reformed"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "anglican",
+      "name": "Anglican Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Anglican churches use historic Christian creeds, with considerable variation in theology and churchmanship.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The English Reformation produced a church independent of papal jurisdiction. The Bible, Book of Common Prayer and Thirty-nine Articles are historic sources.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Parish life has historically linked worship with pastoral and social responsibilities.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Common prayer, Baptism and Eucharist unite much of Anglican liturgical practice despite local variation.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Anglo-Catholic, evangelical and broad-church traditions express different spiritual emphases.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The worldwide communion comprises autonomous provinces; the archbishop of Canterbury has a role as a focus of communion.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          },
+          {
+            "text": "The Anglican Communion describes itself as a family of autonomous churches in communion with the See of Canterbury.",
+            "citations": [
+              "anglican-official"
+            ],
+            "perspective": "denominational self-description"
+          }
+        ],
+        "material": [
+          {
+            "text": "The prayer book, cathedral choir and parish church are important material expressions of Anglican worship.",
+            "citations": [
+              "anglican"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "baptist",
+      "name": "Baptist Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Most Baptists stress personal profession of faith and biblical authority, with differences on election and other doctrines.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Early English Baptist communities arose in the seventeenth century from Separatist settings. The Bible is the primary religious text.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Religious liberty and liberty of conscience have been prominent Baptist concerns.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Believers' baptism, usually by immersion, distinguishes Baptist practice. Churches also observe the Lord's Supper.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Conversion and testimony often have visible roles in congregational life.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Local church autonomy is typical. General and Particular Baptists developed different understandings of the extent of Christ's atonement.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "A baptistery allows immersion in many Baptist meetinghouses.",
+            "citations": [
+              "baptist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "methodist",
+      "name": "Methodist Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Methodist theology emphasizes grace, assurance and sanctification, with grace understood to precede a person's response.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "John and Charles Wesley helped lead an eighteenth-century revival within Anglicanism. Scripture, Wesley's sermons and hymns informed its development.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Methodist traditions link personal holiness with practical concern for others.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "The Lord's Supper, preaching and hymn singing are central in many Methodist congregations.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Small classes and societies historically supported spiritual accountability and testimony.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Conference-based connectional structures took distinct forms on either side of the Atlantic. Subsequent unions and separations produced multiple churches.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "The printed hymnals associated with Charles Wesley preserve a major part of Methodist devotional expression.",
+            "citations": [
+              "methodist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "pentecostal",
+      "name": "Pentecostal Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Pentecostals emphasize the activity of the Holy Spirit and spiritual gifts, with disagreement about doctrine among Trinitarian and Oneness bodies.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Early twentieth-century revivals included Azusa Street in Los Angeles, led by William Seymour. The Acts narrative provides key scriptural precedents.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Conversion is commonly expected to shape personal conduct, with practices varying by denomination and culture.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Worship often includes prayer for healing, testimony and speaking in tongues.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Baptism in the Holy Spirit names an experience interpreted in several ways among Pentecostal bodies.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Pentecostalism comprises numerous denominations and independent churches; charismatic renewal also spread within older denominations.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Testimony, music and the physical arrangement of meeting spaces frequently support participatory worship.",
+            "citations": [
+              "pentecostal"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "quaker",
+      "name": "Quakers",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Friends have used the language of the Inner Light, interpreted in different ways among evangelical, liberal and other branches.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "George Fox and other early Friends emerged in seventeenth-century England. The Bible was important to early Friends' language and arguments.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Peace, truthfulness and equality are prominent Quaker testimonies.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Unprogrammed meetings wait in silence with occasional spoken ministry; programmed worship also exists.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Direct inward experience is central to many accounts of Quaker spirituality.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Meetings for business seek a shared sense of the meeting. Nineteenth-century separations included the Hicksite and Orthodox division.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Simple meetinghouses and seating arranged to face inward are characteristic of some Friends' communities.",
+            "citations": [
+              "quaker"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "lds",
+      "name": "Latter-day Saint Christianity",
+      "family": "Restorationist Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Latter-day Saint teachings address premortal existence, resurrection and different degrees of glory.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          },
+          {
+            "text": "The church’s Gospel Topics presents earthly life as part of a plan that includes a premortal life and life after death.",
+            "citations": [
+              "lds-official"
+            ],
+            "perspective": "denominational self-description"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Joseph Smith organized the church in 1830. Its canon includes the Bible, Book of Mormon, Doctrine and Covenants, and Pearl of Great Price.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "The church teaches repentance and covenants, with family life important in its religious practice.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Baptism, weekly sacrament and temple ordinances have distinct purposes.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Personal testimony and prayer are important within the movement's religious life.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The largest church is led by a president and apostles. The succession after Smith's death produced several movements.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Temples and ordinary meetinghouses serve different purposes, with temple architecture giving visible expression to the tradition.",
+            "citations": [
+              "lds"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "adventist",
+      "name": "Seventh-day Advent Christianity",
+      "family": "Christianity",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Seventh-day Adventists emphasize Christ's return and understand the dead as awaiting resurrection.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          },
+          {
+            "text": "The statement of fundamental beliefs includes the Sabbath, Christ’s return, death and resurrection.",
+            "citations": [
+              "adventist-official"
+            ],
+            "perspective": "denominational self-description"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The denomination grew out of the Millerite movement. Ellen G. White was a formative figure, and the Bible is its doctrinal authority.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Health reform has been a significant part of Adventist religious practice.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Saturday is observed as Sabbath; the church practices baptism and Communion.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Expectancy of the Second Advent and prayer inform devotional life.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The denomination developed in the United States and organized formally in 1863, with a General Conference and global institutions.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Schools, hospitals and publishing institutions make education and health reform tangible.",
+            "citations": [
+              "adventist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "sunni",
+      "name": "Sunni Islam",
+      "family": "Islam",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Sunni traditions affirm one God, revelation to Muhammad and resurrection and judgment. Schools differ in theological method.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Quran and prophetic Sunnah are foundational. Sunni identity developed partly around disputes over succession to Muhammad.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Traditions of jurisprudence examine worship, transactions and obligations in everyday life.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "The profession of faith, prayer, almsgiving, Ramadan fasting and pilgrimage are core practices.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Sufi paths have historically shaped devotional life among many Sunnis as well as other Muslims.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The four major Sunni schools of law are Hanafi, Maliki, Shafi‘i and Hanbali. Religious authority is distributed among institutions and scholars.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Mosques orient prayer toward Mecca; calligraphy commonly displays Quranic verses.",
+            "citations": [
+              "sunni"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "shia",
+      "name": "Shia Islam",
+      "family": "Islam",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "The imamate is central, with Twelver, Isma‘ili and Zaydi traditions holding different accounts of legitimate succession.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Shia traditions trace rightful authority to Ali and the Prophet's family. The Quran and traditions transmitted through the imams are important sources.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Justice and loyalty to rightful guidance are recurring ethical themes.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Ashura commemorations especially recall Husayn's death at Karbala among Twelver communities.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Mourning, visitation and devotional poetry can make the memory of Karbala personally immediate.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Disputes over the succession of imams contributed to several Shia branches, with different ongoing structures of authority.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Shrines at Karbala and Najaf are important material centers of Twelver devotion.",
+            "citations": [
+              "shia"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "isma-ili",
+      "name": "Isma‘ili Islam",
+      "family": "Islam",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Isma‘ilis recognize an imam as a source of authoritative guidance, with esoteric interpretation developed in parts of the tradition.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The movement traces its succession through Isma‘il or his line after Ja‘far al-Sadiq. Fatimid history is central to its historical development.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Learning and obligations to the community have been emphasized in distinct Isma‘ili institutions.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Devotional practices vary across Nizari and Tayyibi communities.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Esoteric reading of revelation is a feature of several Isma‘ili intellectual traditions.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The succession dispute after the Fatimid caliph al-Mustansir divided Nizaris and Musta‘lis, whose institutions developed separately.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Fatimid Cairo and its mosques provide surviving material evidence of an Isma‘ili caliphate.",
+            "citations": [
+              "isma-ili"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "ibadi",
+      "name": "Ibadi Islam",
+      "family": "Islam",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Ibadi Islam developed distinctive theology and views of membership and legitimate religious authority.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The tradition took shape in early Islamic disputes and is named for Abd Allah ibn Ibad. Its history includes communities in Oman and North Africa.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "The standing of a leader depends on moral fitness rather than hereditary descent alone.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Ibadi Muslims observe the core Islamic duties while maintaining their own legal tradition.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Communal and individual piety are shaped through local scholarship and religious practice.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Historically, some Ibadi communities elected imams. Ibadi communities survive in Oman and parts of North Africa.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Oman and North African settlements preserve different local forms of Ibadi communal heritage.",
+            "citations": [
+              "ibadi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "judaism",
+      "name": "Rabbinic Judaism",
+      "family": "Judaism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Judaism grounds its theology in the one God and covenant. Views of resurrection, the world to come and messianic expectation vary.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Hebrew Bible narrates covenant and Exodus. Rabbinic Judaism developed traditions recorded in the Mishnah and Talmud.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Torah and halakha connect ethics to embodied obligations and communal life, with diverse interpretations.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Sabbath, Passover and prayer organize time within many Jewish communities.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Study, prayer and mystical traditions offer different modes of devotion.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Rabbis and institutions interpret tradition, with Orthodox, Conservative, Reform and other movements differing over authority.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "The Torah scroll, synagogue and menorah are recognizable material expressions.",
+            "citations": [
+              "judaism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "orthodox-jewish",
+      "name": "Orthodox Judaism",
+      "family": "Judaism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Orthodox Judaism understands written and oral Torah as authoritative and halakha as binding.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Its modern institutional identity formed partly in response to Reform and secularizing changes. Talmud and later legal authorities guide interpretation.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Jewish law governs ethical as well as dietary, familial and commercial conduct.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Sabbath observance and kashrut are major expressions of religious commitment.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Hasidic and non-Hasidic communities may emphasize different approaches to study and devotional life.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Modern Orthodox and Haredi communities vary in engagement with secular education and institutions.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Torah scrolls, ritual fringes and prayer shawls have roles in religious observance.",
+            "citations": [
+              "orthodox-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "reform-jewish",
+      "name": "Reform Judaism",
+      "family": "Judaism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Reform thought has reinterpreted revelation and tradition in light of historical change, with variation across communities and platforms.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The movement arose in nineteenth-century Europe. Biblical and rabbinic traditions continue as sources for reform and study.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ethical commitments and informed religious choice have been prominent within Reform discourse.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Reform worship historically changed liturgy and language, and later communities have reclaimed some older practices.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Prayer and study remain central in varied styles of congregational life.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Reform communities developed their own seminaries and rabbinic institutions; Liberal and Progressive movements vary internationally.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Changes in synagogue worship have included diverse uses of music, language and ritual objects.",
+            "citations": [
+              "reform-jewish"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "samaritan",
+      "name": "Samaritanism",
+      "family": "Israelite traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Samaritan tradition recognizes one God and identifies Mount Gerizim as the divinely chosen sanctuary.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Samaritans trace themselves to ancient Israel. Their form of the Pentateuch is their central scripture.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Torah observance includes rules of purity, food and Sabbath.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Passover sacrifice on Mount Gerizim is a distinctive communal observance.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Pilgrimage ties religious memory to Mount Gerizim.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "A hereditary priesthood continues, and the modern community lives principally on and near Gerizim and in Holon.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "The Samaritan Pentateuch has its own script tradition, and Mount Gerizim is the central sacred site.",
+            "citations": [
+              "samaritan"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "sikh",
+      "name": "Sikh tradition",
+      "family": "Sikhism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Sikh teachings affirm one divine reality and understand liberation in relation to divine remembrance and grace.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Guru Nanak inaugurated the line of ten human Gurus in Punjab. The Guru Granth Sahib became the continuing scriptural Guru.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Service, honest work and sharing express ethical responsibility.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Congregational singing and langar are central gurdwara practices; initiation into the Khalsa has its own discipline.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Reciting and singing divine names are important devotional practices.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Guru Gobind Singh instituted the Khalsa. Authority and identity have been debated among Sikh institutions and communities.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "The gurdwara, scripture enthroned for worship and the five Ks of Khalsa observance each have material significance.",
+            "citations": [
+              "sikh"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "jain",
+      "name": "Jain traditions",
+      "family": "Jainism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Jain teachings distinguish soul and non-soul and describe liberation from karmic bondage in an uncreated cosmos.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Mahavira is the twenty-fourth Tirthankara in this era of Jain tradition. Canonical collections differ by community.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ahimsa, truthfulness, nonstealing, chastity and nonpossession structure vows with different lay and monastic demands.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Fasting, pilgrimage and temple worship have varying roles, and some communities avoid image worship.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Meditation and restrained conduct can be understood as disciplines for attenuating karmic bondage.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Digambara and Shvetambara traditions differ over monastic practice, texts and other doctrines.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Images of meditating Tirthankaras and pilgrimage complexes express material devotion in image-worshipping communities.",
+            "citations": [
+              "jain"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "theravada",
+      "name": "Theravāda Buddhism",
+      "family": "Buddhism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Theravāda teaches dependent arising, rebirth and nirvana. Its traditions develop accounts of ethics, concentration and wisdom.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The movement traces its teachings to the Buddha and maintains a Pali canon, particularly important in Sri Lanka and Southeast Asia.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Lay precepts and the stricter Vinaya discipline of ordination address different responsibilities.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Giving to monastics, memorial observances and festivals such as Vesak have local forms.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Insight and concentration practices are cultivated in both lay and monastic settings.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "National and regional ordination lineages vary; relations between monastic communities and governments have changed historically.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Stupas, relics and Buddha images are common, with varied architectural conventions.",
+            "citations": [
+              "theravada"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "mahayana",
+      "name": "Mahāyāna Buddhism",
+      "family": "Buddhism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "The bodhisattva path and the aspiration to buddhahood are prominent. Emptiness and Buddha-nature are elaborated in different schools.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Mahāyāna developed in India and transmitted diverse sutras, including the Lotus and Perfection of Wisdom texts.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Compassion and wisdom are cultivated together, including through the bodhisattva perfections.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Rites include offerings, recitation and devotional or meditative practices varied by school.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Meditation, chanting and devotion to buddhas and bodhisattvas support different religious experiences.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Chan/Zen, Pure Land and other traditions developed distinctive institutions and lineages in East Asia.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Sculptures of bodhisattvas, sutra manuscripts and temple halls embody forms of devotion.",
+            "citations": [
+              "mahayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "zen",
+      "name": "Zen Buddhism",
+      "family": "Buddhism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Zen traditions emphasize direct realization and transmit Mahāyāna teachings through lineage, instruction and texts.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Chinese Chan developed within East Asian Buddhism. Bodhidharma has a foundational lineage role in traditional accounts.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Monastic precepts and disciplined everyday work are part of Zen practice.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Seated meditation and formal communal practice differ across schools; kōan practice is prominent in Rinzai traditions.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Teacher-student encounter and forms of meditation cultivate realization, described differently across lineages.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Sōtō and Rinzai developed as distinct institutional schools in Japan, with antecedents in Chinese Chan.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Meditation halls, calligraphy and portraiture of teachers are associated with Zen institutions.",
+            "citations": [
+              "zen"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "pure-land",
+      "name": "Pure Land Buddhism",
+      "family": "Buddhism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Pure Land traditions express aspiration for birth in Amitābha's land, where favorable conditions support awakening.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Pure Land sutras recount Amitābha's vows. Figures such as Hōnen and Shinran shaped distinct schools in Japan.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Reliance on Amitābha is interpreted in several ways, including emphases on gratitude and ethical life.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Recitation of Amitābha's name takes forms such as the Japanese nembutsu.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Faith, remembrance and settled trust are prominent in some Pure Land devotional accounts.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Pure Land practice is shared by multiple East Asian traditions and also organized in distinct Japanese denominations.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Images and paintings of Amitābha welcoming devotees give visual form to Pure Land hopes.",
+            "citations": [
+              "pure-land"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "vajrayana",
+      "name": "Vajrayāna Buddhism",
+      "family": "Buddhism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Tantric Buddhist practice develops ritual and contemplative methods in conjunction with commitments to buddhahood and compassion.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Vajrayāna arose in Indian Buddhism and spread through multiple transmissions. Tantras supplement sutra-based teachings.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ethical and ritual commitments accompany some initiations, with teachers and practitioners having defined obligations.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Initiation, mantra, visualization and mandala rites are practiced under specific lineage conditions.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Deity yoga and related contemplative disciplines are modes of training in some traditions.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Tibetan traditions include Nyingma, Kagyu, Sakya and Gelug, while other forms exist elsewhere, including Japanese esoteric Buddhism.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Mandalas and ritual implements such as vajra and bell carry symbolic and ritual functions.",
+            "citations": [
+              "vajrayana"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "vaishnava",
+      "name": "Vaiṣṇava Hindu traditions",
+      "family": "Hinduism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Vishnu and his manifestations, including Krishna and Rama, are worshipped as supreme or central. Schools differ over the relation between soul and God.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Mahabharata, Ramayana, Puranas and Bhagavad Gita transmit narratives and teachings important to different Vaishnava communities.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Devotion and service to God guide ethical life, with traditions differing over the role of grace and discipline.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Temple worship, offerings and festival processions vary by deity and community.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Singing and remembrance of divine names are prominent in bhakti traditions.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Sri Vaishnava, Madhva and Gaudiya traditions have different lineages and philosophical commitments.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Images of Vishnu or avatars, forehead marks and temple complexes distinguish several forms of devotion.",
+            "citations": [
+              "vaishnava"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "shaiva",
+      "name": "Śaiva Hindu traditions",
+      "family": "Hinduism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Shiva is central, and the relation between individual, cosmos and deity is understood differently in dualist and nondual traditions.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Myths of Shiva and teachings from Agamas or Tantras have distinct roles across communities.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ascetic discipline, devotion or household practice may carry different weight depending on the lineage.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Worship of Shiva through forms such as the linga is prominent, alongside festivals and pilgrimage.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Meditation, initiation and devotion provide diverse routes through which adherents understand liberation.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Shaiva Siddhanta, Kashmir Shaiva traditions and other lineages developed distinct teachings and institutions.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "The linga, trident and image of Shiva as Nataraja carry distinct ritual and iconographic meanings.",
+            "citations": [
+              "shaiva"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "shakta",
+      "name": "Śākta Hindu traditions",
+      "family": "Hinduism",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Shakti, divine power associated with the Goddess, is central; traditions may identify the Goddess as supreme.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Stories of the Goddess in texts such as the Devi Mahatmya inform worship of Durga and other forms.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Devotional commitment may be expressed through service, vows and preparation for ritual.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Goddess festivals such as Durga Puja and practices involving mantra or offerings have diverse regional forms.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Visualization and devotion can relate the practitioner to particular manifestations of the Goddess.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Shakta traditions cross temple, household and tantric institutions and lack a single governing body.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Durga images, regional shrines and symbolic diagrams such as the Sri Yantra are associated with different practices.",
+            "citations": [
+              "shakta"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "advaita",
+      "name": "Advaita Vedānta",
+      "family": "Hindu philosophy",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Advaita identifies ultimate reality as nondual Brahman and understands liberation through knowledge of the self's nature.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Shankara is a major exponent. Upanishads, the Brahma Sutra and Bhagavad Gita are principal textual authorities.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Discipline and detachment prepare a student for inquiry into liberation.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Renunciation, study and contemplation are important in Advaita's traditional pedagogy.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Hearing instruction, examination and sustained contemplation figure in accounts of realization.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Lineages and monastic institutions preserve different teaching traditions, and historical interpretations of Shankara vary.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Monastic seats and manuscripts of commentaries are important material witnesses.",
+            "citations": [
+              "advaita"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "daoist",
+      "name": "Daoism",
+      "family": "Chinese traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "The Dao is a central concept; ritual and philosophical traditions develop diverse cosmologies, deities and accounts of longevity or transcendence.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Daodejing and Zhuangzi are major classical texts. Organized movements such as the Celestial Masters arose later.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Wuwei, often understood as action without forceful contrivance, is a prominent classical ethical and political theme.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Daoist liturgies can involve ritual registers, offerings and communal renewal ceremonies.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Meditation, visualization and internal alchemy are associated with particular schools.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Celestial Master and Quanzhen traditions have different histories and models of clerical or monastic organization.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Altars, talismans, temples and sacred mountains are features of different Daoist traditions.",
+            "citations": [
+              "daoist"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "confucian",
+      "name": "Confucian traditions",
+      "family": "Chinese philosophy",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Early Confucian texts connect good order to human cultivation, noble conduct and Heaven, whose role is interpreted in different ways.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Analects collects sayings associated with Confucius and his followers. Later schools produced diverse readings of his teaching.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Humaneness, ritual propriety and obligations within relationships are prominent ethical concerns.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Ritual governs ordinary bearing and ceremonies, including respect for parents and ancestors.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Learning and self-cultivation proceed through reflection and habituated practice.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Confucius taught disciples; later traditions became associated with institutions of education and government in East Asia.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Ritual vessels and temples honoring Confucius or ancestors express respect in material form.",
+            "citations": [
+              "confucian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "shinto",
+      "name": "Shintō",
+      "family": "Japanese traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Kami are encountered through diverse traditions associated with places, ancestors and divine beings. There is no single systematized creed.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Kojiki and Nihon Shoki transmit early Japanese myth and imperial origin narratives.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ritual purity and right relations with kami and community matter in shrine practice.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Purification, offerings and seasonal matsuri are common shrine activities.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Participants may experience reverence through shrine visits, festivals and landscapes.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Shrine, sect and folk forms have varied histories. State Shinto was dismantled after the Second World War.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Torii gates mark shrine approaches and sacred spaces; some shrines enshrine a physical object associated with the kami.",
+            "citations": [
+              "shinto"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "zoroastrian",
+      "name": "Zoroastrianism",
+      "family": "Iranian traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Ahura Mazda, right order and the struggle against destructive forces are central themes. Later tradition includes judgment and renovation of creation.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Gathas are associated with Zarathustra and form part of the Avesta, alongside texts of different dates.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Moral choice and alignment with truth are prominent obligations.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Prayer, initiation and tending a consecrated fire have important ritual roles.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Daily prayers and purity observance shape the experience of many practicing communities.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Parsis and Iranian Zoroastrians preserve distinct historical communities and priestly practices.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Fire temples and symbols such as the faravahar are associated with Zoroastrian identity.",
+            "citations": [
+              "zoroastrian"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "bahai",
+      "name": "Bahá’í Faith",
+      "family": "Bahá’í",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Bahá’í teaching presents religion as progressive revelation and emphasizes human unity and the enduring spiritual life of the individual.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          },
+          {
+            "text": "The Bahá’í community presents the oneness of humanity and religion as central to its beliefs.",
+            "citations": [
+              "bahai-official"
+            ],
+            "perspective": "denominational self-description"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The Báb's movement preceded Bahá’u’lláh, whose writings are authoritative, including the Kitáb-i-Aqdas.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "The unity of humanity and elimination of prejudice are central ethical concerns.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Obligatory prayer, an annual fast and a nineteen-day community gathering structure religious life.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Personal prayer and study coexist with communal devotion and service.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Elected spiritual assemblies and the Universal House of Justice administer the community; no ordained clergy system exists.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Houses of Worship, the shrine at Haifa and the nineteen-month calendar give communal practice durable forms.",
+            "citations": [
+              "bahai"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "yazidi",
+      "name": "Yazidi tradition",
+      "family": "West Asian traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Yazidi belief includes one God and angelic beings headed by Tawûsê Melek, the Peacock Angel.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Yazidi traditions are historically connected with Sheikh Adi and Lalish; sacred hymns are transmitted orally.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Community-specific rules and inherited roles govern many traditional religious obligations.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Pilgrimage to Lalish and annual festivals are central communal observances.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Pilgrimage and hymn performance connect kinship, memory and devotional life.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "A hereditary leadership and differentiated religious groups have historically structured the community, with variation in diaspora.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Lalish's shrine architecture and the Peacock Angel are prominent religious reference points.",
+            "citations": [
+              "yazidi"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "candomble",
+      "name": "Candomblé",
+      "family": "Afro-Brazilian traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Different nations honor deities known by names such as orixás or voduns, depending on their inherited traditions.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Candomblé developed among Afro-Brazilian communities in the context of enslavement and its aftermath. Oral transmission remains important.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Initiatory obligations and care for sacred relations are learned within communities.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Drumming, dance, offerings and initiation take place within distinct ceremonial cycles.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Spirit possession is a recognized religious experience within appropriate ceremonial settings.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Terreiros are organized through priestly lineages, with several ritual nations and regional histories.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Sacred vessels, deity-associated colors, instruments and terreiro buildings have roles determined by particular lineages.",
+            "citations": [
+              "candomble"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "vodou",
+      "name": "Haitian Vodou",
+      "family": "Afro-Caribbean traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Vodou communities honor lwa, with relationships to a creator and to ancestors understood in varied ways.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Haitian Vodou took shape through African and Caribbean histories, including enslavement. Songs and ritual stories carry knowledge.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Service to the spirits and reciprocal obligations to one's community shape ethical practice.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Ceremonies may include drumming, dance, offerings and initiation, varying by house and lineage.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Spirit possession is interpreted within community ritual and expertise.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Religious houses are commonly led by initiated ritual specialists; there is no centralized church governing all Vodou.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Vèvè diagrams and ritual drums have uses specific to ceremonies and spirits.",
+            "citations": [
+              "vodou"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "rastafari",
+      "name": "Rastafari",
+      "family": "Afro-Caribbean traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Rastafari traditions attach spiritual significance to Haile Selassie I, with differing interpretations of his status.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "The movement arose in 1930s Jamaica. Biblical readings, African redemption and Marcus Garvey's influence shaped its development.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Separation from oppressive Babylon and natural living are expressed through diverse practices.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Reasoning gatherings, chanting and forms of communal music are important in many communities.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Collective reasoning and spiritual interpretation of emancipation are central for many adherents.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Mansions such as Nyahbinghi, Bobo Ashanti and Twelve Tribes have distinct practices and organization.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Dreadlocks and red, gold and green are recognizable expressions, with varied observance and interpretation.",
+            "citations": [
+              "rastafari"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "greek-ancient",
+      "name": "Ancient Greek religion",
+      "family": "Ancient Mediterranean traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Greek communities worshipped many gods, and accounts of the dead and the underworld varied across cults and texts.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Homeric and Hesiodic poetry transmit influential myths, though there was no single founding figure or canon.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Honoring gods and observing obligations to family, community and guests were recurring religious concerns.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Sacrifice, festivals, processions and consultation of oracles were practiced in different settings.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Initiates in some mystery cults sought religious experiences and benefits associated with secrecy.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Cult organization often centered on a polis or sanctuary. Local cults and panhellenic institutions could overlap.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Temples, altars, cult statues and sanctuaries such as Delphi shaped religious life.",
+            "citations": [
+              "greek-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "roman-ancient",
+      "name": "Ancient Roman religion",
+      "family": "Ancient Mediterranean traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Roman religion honored many gods and included domestic powers as well as public cult, with changing beliefs in the imperial era.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Roman legendary narratives link cults with early kings and the founding of the city. Religious knowledge was also preserved in priestly traditions.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Pietas involved proper obligations to gods, family and community.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Public sacrifice, augury and household worship were important practices.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Individuals could participate in vows and forms of devotion beyond the civic cult.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Priestly colleges and magistrates supervised public rites, while imperial expansion added new cults and institutions.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Altars, temples, household shrines and votive objects expressed varied forms of worship.",
+            "citations": [
+              "roman-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "egyptian-ancient",
+      "name": "Ancient Egyptian religion",
+      "family": "Ancient African traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Local creator gods and diverse cosmologies coexisted. Funerary traditions addressed passage to and existence in the afterlife.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Pyramid Texts, Coffin Texts and Books of the Dead record changing mortuary traditions across periods.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Ma'at connected cosmic order to truth, justice and proper kingship.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Daily temple service and funerary rituals involved specialists, with festivals extending participation to wider communities.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Personal devotion and hopes for postmortem continuity appear in prayers and funerary materials.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Temple institutions and priesthoods changed over time, including the exceptional religious transformation under Akhenaten.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Statues, tombs, temples and amulets served different protective and ritual functions.",
+            "citations": [
+              "egyptian-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "norse-ancient",
+      "name": "Pre-Christian Norse religion",
+      "family": "Ancient European traditions",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Norse myths name multiple gods and describe cosmic destruction and renewal. Valhalla is one of several postmortem destinations in the sources.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Eddic literature was preserved in later Christian-era records, and archaeological and written sources provide different evidence.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Oaths, social commitments and hospitality appear in literary material, which cannot by itself establish universal practice.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Sacrifice and feasting are attested, with variable regional and historical evidence.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Accounts of seiðr and visionary knowledge are mediated by literary sources and need contextual interpretation.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Religious and political authority could overlap in local and elite settings before gradual Christianization.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Amulets, burials and sacred sites give archaeological evidence interpreted alongside texts.",
+            "citations": [
+              "norse-ancient"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "stoicism",
+      "name": "Stoicism",
+      "family": "Hellenistic philosophy",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Ancient Stoics understood the cosmos as ordered by divine reason; views about cosmic recurrence and aspects of physics varied.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Zeno of Citium founded the school in Athens. Much early writing is lost; surviving witnesses include later Romans such as Seneca and Epictetus.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Virtue is the only good in the strict sense, and life according to nature organizes duty and practical judgment.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Philosophical exercises examine impressions, decisions and the quality of one's deliberation.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "The ideal sage is free from disordered passions while capable of appropriate rational affect.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Early, middle and Roman Stoicism differ in surviving evidence and emphasis. It was a philosophical school with teachers and students.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Teaching was associated with Athens' Painted Stoa; transmission now depends largely on manuscripts and quotations.",
+            "citations": [
+              "stoicism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "epicurean",
+      "name": "Epicureanism",
+      "family": "Hellenistic philosophy",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Epicurus explained nature through atoms and void, and held that death ends sensation and need not be feared.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Epicurus founded the Garden at Athens. Letters, maxims and later works such as Lucretius preserve the tradition.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Prudent selection of pleasures aims at freedom from bodily pain and mental disturbance. Friendship and justice matter for secure living.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Memory, discussion and the study of nature serve as recurring philosophical practices.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Understanding death and the gods is intended to relieve fear and contribute to tranquility.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "The Garden gathered followers of Epicurus. Later communities transmitted his teaching into Roman intellectual life.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Papyri and inscriptions such as the Epicurean text of Diogenes of Oenoanda materially preserve the tradition.",
+            "citations": [
+              "epicurean"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    },
+    {
+      "id": "neoplatonism",
+      "name": "Neoplatonism",
+      "family": "Late Antique philosophy",
+      "dimensions": {
+        "doctrinal": [
+          {
+            "text": "Plotinus describes the One, Intellect and Soul in an ordered metaphysics. Later Platonists developed more elaborate schemes.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "narrative": [
+          {
+            "text": "Plotinus is a foundational figure in the modern classification, and Porphyry arranged his writings as the Enneads.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ethical": [
+          {
+            "text": "Purification and philosophical virtue are understood in relation to the soul's return to its source.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "ritual": [
+          {
+            "text": "Some later Platonists, notably Iamblichus, developed the importance of theurgy alongside philosophical practices.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "experiential": [
+          {
+            "text": "Contemplation and ascent are described in terms ranging from intellectual vision to union.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "social": [
+          {
+            "text": "Schools and lines of teaching emerged in Rome, Athens, Alexandria and elsewhere, with significant doctrinal differences.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ],
+        "material": [
+          {
+            "text": "Texts and commentaries, rather than a single shared sanctuary, are major surviving material witnesses.",
+            "citations": [
+              "neoplatonism"
+            ],
+            "perspective": "secondary synthesis"
+          }
+        ]
+      },
+      "claimReview": "source_link_checked; independent statement-level verification pending"
+    }
+  ],
+  "citations": {
+    "catholic": {
+      "title": "Roman Catholicism | Definition, Beliefs, Practices, Christianity, Founded, History, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Roman-Catholicism",
+      "resolvedUrl": "https://www.britannica.com/topic/Roman-Catholicism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "catholic-official": {
+      "title": "Catechism of the Catholic Church",
+      "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+      "resolvedUrl": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+      "sourceType": "denominational self-description",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Catechism of the Catholic Church"
+    },
+    "orthodox": {
+      "title": "Eastern Orthodoxy | Definition, Origin, History, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Eastern-Orthodoxy",
+      "resolvedUrl": "https://www.britannica.com/topic/Eastern-Orthodoxy",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "oriental": {
+      "title": "Christianity | Definition, Origin, History, Beliefs, Symbols, Types, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Christianity/Oriental-Orthodoxy",
+      "resolvedUrl": "https://www.britannica.com/topic/Christianity",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "lutheran": {
+      "title": "Lutheranism | Protestantism, Beliefs, Sacraments, History, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Lutheranism",
+      "resolvedUrl": "https://www.britannica.com/topic/Lutheranism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "reformed": {
+      "title": "Calvinism | Description & History | Britannica",
+      "url": "https://www.britannica.com/topic/Calvinism",
+      "resolvedUrl": "https://www.britannica.com/topic/Calvinism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "anglican": {
+      "title": "Anglican Communion | History, Map, Beliefs, Churches, Structure, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Anglican-Communion",
+      "resolvedUrl": "https://www.britannica.com/topic/Anglican-Communion",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "anglican-official": {
+      "title": "About us - The Anglican Communion Office",
+      "url": "https://www.anglicancommunion.org/about-us/",
+      "resolvedUrl": "https://www.anglicancommunion.org/about-us/",
+      "sourceType": "denominational self-description",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "What is the Anglican Communion?"
+    },
+    "baptist": {
+      "title": "Baptist | Christianity, History, Beliefs, Denominations, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Baptist",
+      "resolvedUrl": "https://www.britannica.com/topic/Baptist",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "methodist": {
+      "title": "Methodism | History, Beliefs, & Organization | Britannica",
+      "url": "https://www.britannica.com/topic/Methodism",
+      "resolvedUrl": "https://www.britannica.com/topic/Methodism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "pentecostal": {
+      "title": "Pentecostalism | Definition, History, Beliefs, Speaking in Tongues, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Pentecostalism",
+      "resolvedUrl": "https://www.britannica.com/topic/Pentecostalism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "quaker": {
+      "title": "Society of Friends | Definition, Religion, History, Beliefs, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Society-of-Friends",
+      "resolvedUrl": "https://www.britannica.com/topic/Society-of-Friends",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "lds": {
+      "title": "Church of Jesus Christ of Latter-day Saints (LDS) | Description, History, & Beliefs | Britannica",
+      "url": "https://www.britannica.com/topic/Church-of-Jesus-Christ-of-Latter-day-Saints",
+      "resolvedUrl": "https://www.britannica.com/topic/Church-of-Jesus-Christ-of-Latter-day-Saints",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "lds-official": {
+      "title": "Plan of Salvation",
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/plan-of-salvation?lang=eng",
+      "resolvedUrl": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/plan-of-salvation?lang=eng",
+      "sourceType": "denominational self-description",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Plan of Salvation"
+    },
+    "adventist": {
+      "title": "Adventist | Meaning, History, & Beliefs | Britannica",
+      "url": "https://www.britannica.com/topic/Adventism",
+      "resolvedUrl": "https://www.britannica.com/topic/Adventism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "adventist-official": {
+      "title": "What We Believe | Adventist.org",
+      "url": "https://adventist.org/beliefs/",
+      "resolvedUrl": "https://adventist.org/beliefs",
+      "sourceType": "denominational self-description",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Adventist Fundamental Beliefs"
+    },
+    "sunni": {
+      "title": "Sunni | Definition, Beliefs, & Practices | Britannica",
+      "url": "https://www.britannica.com/topic/Sunni",
+      "resolvedUrl": "https://www.britannica.com/topic/Sunni",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "shia": {
+      "title": "Shi’i | History & Beliefs | Britannica",
+      "url": "https://www.britannica.com/topic/Shii",
+      "resolvedUrl": "https://www.britannica.com/topic/Shii",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "isma-ili": {
+      "title": "Isma’iliyyah | History, Movements, Theology, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Ismailite",
+      "resolvedUrl": "https://www.britannica.com/topic/Ismailite",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "ibadi": {
+      "title": "Kharijite | History, Definition, & Meaning | Britannica",
+      "url": "https://www.britannica.com/topic/Kharijite",
+      "resolvedUrl": "https://www.britannica.com/topic/Kharijite",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "judaism": {
+      "title": "Judaism | Definition, Origin, History, Beliefs, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Judaism",
+      "resolvedUrl": "https://www.britannica.com/topic/Judaism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "orthodox-jewish": {
+      "title": "Orthodox Judaism | Halakha, Torah, Talmud | Britannica",
+      "url": "https://www.britannica.com/topic/Orthodox-Judaism",
+      "resolvedUrl": "https://www.britannica.com/topic/Orthodox-Judaism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "reform-jewish": {
+      "title": "Reform Judaism | History, Beliefs & Practices | Britannica",
+      "url": "https://www.britannica.com/topic/Reform-Judaism",
+      "resolvedUrl": "https://www.britannica.com/topic/Reform-Judaism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "samaritan": {
+      "title": "Samaritan | Definition, Religion, & Bible | Britannica",
+      "url": "https://www.britannica.com/topic/Samaritan",
+      "resolvedUrl": "https://www.britannica.com/topic/Samaritan",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "sikh": {
+      "title": "Sikhism | History, Doctrines, Practice, & Literature | Britannica",
+      "url": "https://www.britannica.com/topic/Sikhism",
+      "resolvedUrl": "https://www.britannica.com/topic/Sikhism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "jain": {
+      "title": "Jainism | Definition, Beliefs, History, Literature, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Jainism",
+      "resolvedUrl": "https://www.britannica.com/topic/Jainism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "theravada": {
+      "title": "Theravada | Monasticism, Meditation & Philosophy | Britannica",
+      "url": "https://www.britannica.com/topic/Theravada",
+      "resolvedUrl": "https://www.britannica.com/topic/Theravada",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "mahayana": {
+      "title": "Mahayana | Origins, Beliefs, Practices & Schools | Britannica",
+      "url": "https://www.britannica.com/topic/Mahayana",
+      "resolvedUrl": "https://www.britannica.com/topic/Mahayana",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "zen": {
+      "title": "Zen | History, Doctrines, Practices, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Zen",
+      "resolvedUrl": "https://www.britannica.com/topic/Zen",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "pure-land": {
+      "title": "Pure Land Buddhism | Definition, Scriptures, History, Sects, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Pure-Land-Buddhism",
+      "resolvedUrl": "https://www.britannica.com/topic/Pure-Land-Buddhism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "vajrayana": {
+      "title": "Vajrayana | Tantric Rituals, Mantras & Mudras | Britannica",
+      "url": "https://www.britannica.com/topic/Vajrayana",
+      "resolvedUrl": "https://www.britannica.com/topic/Vajrayana",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "vaishnava": {
+      "title": "Vaishnavism | Hinduism’s Most Popular Sect | Britannica",
+      "url": "https://www.britannica.com/topic/Vaishnavism",
+      "resolvedUrl": "https://www.britannica.com/topic/Vaishnavism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "shaiva": {
+      "title": "Shaivism | God Shiva, Tantric Traditions, Vedic Rituals | Britannica",
+      "url": "https://www.britannica.com/topic/Shaivism",
+      "resolvedUrl": "https://www.britannica.com/topic/Shaivism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "shakta": {
+      "title": "Shaktism | Goddess Worship, Tantra & Rituals | Britannica",
+      "url": "https://www.britannica.com/topic/Shaktism",
+      "resolvedUrl": "https://www.britannica.com/topic/Shaktism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "advaita": {
+      "title": "Śaṅkara (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/shankara/",
+      "resolvedUrl": "https://plato.stanford.edu/entries/shankara/",
+      "sourceType": "scholarly reference",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "daoist": {
+      "title": "Taoism | Definition, Origin, Philosophy, Beliefs, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Daoism",
+      "resolvedUrl": "https://www.britannica.com/topic/Taoism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "confucian": {
+      "title": "Confucius (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/confucius/",
+      "resolvedUrl": "https://plato.stanford.edu/entries/confucius/",
+      "sourceType": "scholarly reference",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "shinto": {
+      "title": "Shinto | Beliefs, Gods, Origins, Symbols, Rituals, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Shinto",
+      "resolvedUrl": "https://www.britannica.com/topic/Shinto",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "zoroastrian": {
+      "title": "Zoroastrianism | Definition, Beliefs, Founder, Holy Book, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Zoroastrianism",
+      "resolvedUrl": "https://www.britannica.com/topic/Zoroastrianism",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "bahai": {
+      "title": "Baha’i Faith | History, Practices, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Bahai-Faith",
+      "resolvedUrl": "https://www.britannica.com/topic/Bahai-Faith",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "bahai-official": {
+      "title": "What Bahá’ís Believe",
+      "url": "https://www.bahai.org/beliefs/",
+      "resolvedUrl": "https://www.bahai.org/beliefs",
+      "sourceType": "denominational self-description",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "What Bahá’ís Believe"
+    },
+    "yazidi": {
+      "title": "Yazidi | History, Culture, Kurds, & Religion | Britannica",
+      "url": "https://www.britannica.com/topic/Yazidi",
+      "resolvedUrl": "https://www.britannica.com/topic/Yazidi",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "candomble": {
+      "title": "Candomblé | Brazilian cult | Britannica",
+      "url": "https://www.britannica.com/topic/Candomble",
+      "resolvedUrl": "https://www.britannica.com/topic/Candomble",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "vodou": {
+      "title": "Vodou | Definition, History, West African Vodun, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Vodou",
+      "resolvedUrl": "https://www.britannica.com/topic/Vodou",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "rastafari": {
+      "title": "Rastafari | History, Beliefs, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Rastafari",
+      "resolvedUrl": "https://www.britannica.com/topic/Rastafari",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "greek-ancient": {
+      "title": "Greek religion | Beliefs, History, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Greek-religion",
+      "resolvedUrl": "https://www.britannica.com/topic/Greek-religion",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "roman-ancient": {
+      "title": "Roman religion | History, Gods, Beliefs, Practices, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Roman-religion",
+      "resolvedUrl": "https://www.britannica.com/topic/Roman-religion",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "egyptian-ancient": {
+      "title": "Ancient Egyptian religion | History, Rituals, Gods, Beliefs, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/ancient-Egyptian-religion",
+      "resolvedUrl": "https://www.britannica.com/topic/ancient-Egyptian-religion",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "norse-ancient": {
+      "title": "Germanic religion and mythology | Gods, Norse, Map, Polytheism, & Christianity | Britannica",
+      "url": "https://www.britannica.com/topic/Germanic-religion-and-mythology",
+      "resolvedUrl": "https://www.britannica.com/topic/Germanic-religion-and-mythology",
+      "sourceType": "reference encyclopedia",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "stoicism": {
+      "title": "Stoicism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "resolvedUrl": "https://plato.stanford.edu/entries/stoicism/",
+      "sourceType": "scholarly reference",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "epicurean": {
+      "title": "Epicurus (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "resolvedUrl": "https://plato.stanford.edu/entries/epicurus/",
+      "sourceType": "scholarly reference",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    },
+    "neoplatonism": {
+      "title": "Neoplatonism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/neoplatonism/",
+      "resolvedUrl": "https://plato.stanford.edu/entries/neoplatonism/",
+      "sourceType": "scholarly reference",
+      "linkCheck": "reachable",
+      "reviewedDate": "2026-12-10",
+      "locator": "Entry and linked sections"
+    }
+  }
+}

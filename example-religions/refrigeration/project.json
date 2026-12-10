@@ -1,0 +1,172 @@
+{
+  "name": "Church of Eternal Refrigeration",
+  "bookTitle": "Instructions for the Common Shelf",
+  "mode": "Satirical equipment manual",
+  "theology": {
+    "sacred": "The cosmic refrigerator is a satirical image of preservation and hospitality.",
+    "creation": "The first night made space for soup to be saved for an expected visitor.",
+    "personhood": "Each guest is entitled to information about a shared meal and may decline without explanation.",
+    "afterlife": "The lit lamp stands for attention from the living. Memorials keep recipes and recollections.",
+    "authority": "A practical rule is assessed by its effects on safety, access and waste."
+  },
+  "ethics": [
+    "Label shared food and get consent to share.",
+    "Plan portions to reduce waste and discard unsafe food responsibly.",
+    "Pay and credit maintenance work.",
+    "Serve guests without requiring membership."
+  ],
+  "rituals": [
+    {
+      "name": "Annual Defrost",
+      "steps": [
+        "Make paper doors away from the working kitchen.",
+        "Name a deferred maintenance task or recycle the card.",
+        "Hold a shared meal with labeled ingredients and a quiet table."
+      ]
+    },
+    {
+      "name": "Inventory Supper",
+      "steps": [
+        "Review only communal inventory.",
+        "Plan shareable portions within safe storage limits.",
+        "Offer volunteers specific tasks and a way to decline."
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Second Saturday of February",
+      "event": "Annual Defrost"
+    },
+    {
+      "when": "First full week in September",
+      "event": "Month of Small Repairs opening audit"
+    },
+    {
+      "when": "First Thursday each month",
+      "event": "Inventory Supper"
+    }
+  ],
+  "prayer": "May the next hand find a clear label, a clean bowl and enough room. Bless the one who repaired the hinge and the one arriving late.",
+  "hymn": {
+    "title": "The Hymn of the Coil",
+    "meter": "8.8.8.8",
+    "lines": [
+      "The lamp awakes beside the door",
+      "The supper waits for one guest more",
+      "The spoon rings softly on the glass",
+      "We check the fuse and hear time pass"
+    ]
+  },
+  "symbol": {
+    "form": "An open cupboard with a four-point lamp",
+    "meaning": "Prepared space and attention to the person who opens it."
+  },
+  "government": {
+    "structure": "A cooperative guild of autonomous kitchens. Each kitchen elects one voting delegate; a clerk appointed by delegates has no independent vote.",
+    "term": "Two years, staggered by kitchen.",
+    "budget": "Quarterly invoices and grants are public. Recipient meal records stay local and private.",
+    "appeal": "An uninvolved kitchen hears complaints first; delegates without conflicts can review its published reasons.",
+    "amendment": "Two-thirds of delegates and majority ratification by the affected kitchens.",
+    "exit": "Kitchens may leave after settling shared accounts, and individuals may leave immediately. Community meals remain open."
+  },
+  "dictionary": {
+    "Gasket": "The boundary that preserves a communal resource.",
+    "Clear container": "The label and permission that make sharing intelligible.",
+    "Defrost": "A festive opportunity to name a repair.",
+    "Shelf space": "The capacity to receive a donation responsibly."
+  },
+  "doctrines": [
+    {
+      "id": "refrigeration/lamp",
+      "body": "Attention keeps a place for a guest.",
+      "chapterId": "refrigeration/chapter/1"
+    },
+    {
+      "id": "refrigeration/label",
+      "body": "A shared portion requires intelligible labeling and consent.",
+      "chapterId": "refrigeration/chapter/3"
+    },
+    {
+      "id": "refrigeration/stewardship",
+      "body": "The guild accounts for materials and labor.",
+      "chapterId": "refrigeration/chapter/8"
+    },
+    {
+      "id": "refrigeration/alarm",
+      "body": "Faults warrant practical inspection.",
+      "chapterId": "refrigeration/chapter/7"
+    }
+  ],
+  "relations": [
+    {
+      "source": "refrigeration/lamp",
+      "relation": "supports",
+      "target": "refrigeration/label"
+    },
+    {
+      "source": "refrigeration/alarm",
+      "relation": "supports",
+      "target": "refrigeration/stewardship"
+    },
+    {
+      "source": "refrigeration/stewardship",
+      "relation": "implements",
+      "target": "refrigeration/lamp"
+    }
+  ],
+  "id": "refrigeration",
+  "fictional": true,
+  "edition": "Library edition 1",
+  "chapters": [
+    {
+      "id": "refrigeration/chapter/1",
+      "title": "An Inventory of the First Darkness"
+    },
+    {
+      "id": "refrigeration/chapter/2",
+      "title": "The Thermostat Hearing"
+    },
+    {
+      "id": "refrigeration/chapter/3",
+      "title": "The Clear Container"
+    },
+    {
+      "id": "refrigeration/chapter/4",
+      "title": "The Feast of Door Ajar"
+    },
+    {
+      "id": "refrigeration/chapter/5",
+      "title": "The Keeper of Leftovers"
+    },
+    {
+      "id": "refrigeration/chapter/6",
+      "title": "The Doctrine of Refrigerated Time"
+    },
+    {
+      "id": "refrigeration/chapter/7",
+      "title": "The Alarm Warrants Attention"
+    },
+    {
+      "id": "refrigeration/chapter/8",
+      "title": "The Guild of Spare Keys"
+    },
+    {
+      "id": "refrigeration/chapter/9",
+      "title": "The Audit of the Ice Tray"
+    },
+    {
+      "id": "refrigeration/chapter/10",
+      "title": "The Hymn of the Coil"
+    },
+    {
+      "id": "refrigeration/chapter/11",
+      "title": "The Day the Fridge Went Quiet"
+    },
+    {
+      "id": "refrigeration/chapter/12",
+      "title": "Closing Procedure"
+    }
+  ],
+  "relationsFile": "doctrine.mmd"
+}

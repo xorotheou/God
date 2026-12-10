@@ -1,0 +1,1083 @@
+{
+  "integrity": "pass",
+  "productionComplete": false,
+  "errors": [],
+  "openItems": [
+    {
+      "resource": "guru-granth-sahib",
+      "reason": "Upstream MIT licence expressly excludes its scripture data; Gurmukhi transcription and modern translations need independent clearance."
+    },
+    {
+      "resource": "avesta-full",
+      "reason": "A complete cleared digital edition of the intended scope was not acquired. Online collections combine historical translations and modern editorial additions."
+    },
+    {
+      "resource": "comparative claims",
+      "reason": "Independent statement-level corroboration and topic-by-topic completeness review remain pending. A reachable source is insufficient proof of every attached statement."
+    },
+    {
+      "resource": "Upanishads",
+      "reason": "The bundled historical English edition is a complete three-work selection. Broader coverage and Sanskrit sources are pending."
+    },
+    {
+      "resource": "Vedas",
+      "reason": "The selection contains ten complete Griffith Rigveda hymns. Original Sanskrit and selections from the other Vedas remain pending."
+    },
+    {
+      "resource": "Buddhist sutras",
+      "reason": "The bundle contains 15 early discourses, leaving other canonical collections and Mahayana materials outside its scope."
+    },
+    {
+      "resource": "Book of the Dead hieroglyphic search",
+      "reason": "The illustrated edition preserves hieroglyphic figures, but the figures have no indexed transcription. The Pyramid and Coffin Texts are outside the bundled selection."
+    },
+    {
+      "resource": "Ancient Greek religious texts beyond Homeric Hymns",
+      "reason": "The project bundled the 33 Greek hymns and an English edition. Other collections were not obtained."
+    },
+    {
+      "resource": "Complete Prose Edda and original Old Norse",
+      "reason": "The Norrœna historical English edition has selected Prose Edda material. Rights and scope of a modern edited Old Norse candidate remain unverified."
+    },
+    {
+      "resource": "Original UI example images",
+      "reason": "The base commit contained descriptive UI README content, but its six referenced PNGs were absent."
+    },
+    {
+      "resource": "Full multilingual similarity evaluation",
+      "reason": "English ONNX and Classical Chinese ONNX smoke tests passed. Cross-language ranking did not place the target Daodejing passage in the top eight for the tested English phrase. Whole-corpus embedding weights and indexes are generated locally."
+    },
+    {
+      "resource": "Live generation provider",
+      "reason": "RAG calls an injected completion provider. This release executed a deterministic contract test, including rejection of an invented citation. No live model provider was configured."
+    }
+  ],
+  "scripture": [
+    {
+      "id": "web-classic",
+      "status": "bundled",
+      "passages": 38058,
+      "upstreamNumberingGaps": {
+        "ESG/4": [
+          6
+        ],
+        "ESG/9": [
+          5,
+          30
+        ],
+        "SIR/11": [
+          16
+        ],
+        "SIR/16": [
+          16
+        ],
+        "SIR/19": [
+          19
+        ],
+        "SIR/22": [
+          10
+        ],
+        "SIR/26": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      "blankSourceSegments": 29
+    },
+    {
+      "id": "tischendorf-grc",
+      "status": "bundled",
+      "passages": 7939,
+      "upstreamNumberingGaps": {
+        "MAT/17": [
+          21
+        ],
+        "MAT/18": [
+          11
+        ],
+        "MAT/21": [
+          44
+        ],
+        "MAT/23": [
+          14
+        ],
+        "MAR/7": [
+          16
+        ],
+        "MAR/9": [
+          44,
+          46
+        ],
+        "MAR/11": [
+          26
+        ],
+        "MAR/15": [
+          28
+        ],
+        "LUK/17": [
+          36
+        ],
+        "LUK/23": [
+          17
+        ],
+        "LUK/24": [
+          12,
+          40
+        ],
+        "JOH/5": [
+          4
+        ],
+        "ACT/8": [
+          37
+        ],
+        "ACT/15": [
+          34
+        ],
+        "ACT/24": [
+          7
+        ],
+        "ACT/28": [
+          29
+        ],
+        "ROM/16": [
+          24
+        ]
+      },
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "tanzil-uthmani",
+      "status": "bundled",
+      "passages": 6236,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "oshb-wlc",
+      "status": "bundled",
+      "passages": 23213,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "mormon-pg17",
+      "status": "bundled",
+      "passages": 6604,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "gita-arnold",
+      "status": "bundled",
+      "passages": 18,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "upanishads-paramananda",
+      "status": "bundled",
+      "passages": 476,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "dhammapada-muller",
+      "status": "bundled",
+      "passages": 414,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "tao-legge",
+      "status": "bundled",
+      "passages": 292,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "zhuangzi-giles",
+      "status": "bundled",
+      "passages": 33,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "analects-legge",
+      "status": "bundled",
+      "passages": 20,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "egyptian-renouf",
+      "status": "bundled",
+      "passages": 5094,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "homeric-evelyn-white",
+      "status": "bundled",
+      "passages": 33,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "eddas-thorpe-blackwell",
+      "status": "bundled",
+      "passages": 3149,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "quran-rodwell",
+      "status": "bundled",
+      "passages": 8052,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "bilara-pli",
+      "status": "bundled",
+      "passages": 5701,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "bilara-en",
+      "status": "bundled",
+      "passages": 5701,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 692
+    },
+    {
+      "id": "rigveda-griffith",
+      "status": "bundled",
+      "passages": 10,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "avesta-vendidad-darmesteter",
+      "status": "bundled",
+      "passages": 3,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "dhammapada-bilara-pli",
+      "status": "bundled",
+      "passages": 2234,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "dhammapada-bilara-en",
+      "status": "bundled",
+      "passages": 2234,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 381
+    },
+    {
+      "id": "homeric-perseus-grc",
+      "status": "bundled",
+      "passages": 33,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "tao-fu-yi",
+      "status": "bundled",
+      "passages": 81,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "analects-wikisource-zh",
+      "status": "bundled",
+      "passages": 20,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "zhuangzi-wikisource-zh",
+      "status": "bundled",
+      "passages": 33,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "gita-sanskrit",
+      "status": "bundled",
+      "passages": 701,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "guru-granth-sahib",
+      "status": "unavailable_for_bundling"
+    },
+    {
+      "id": "avesta-full",
+      "status": "unavailable_for_bundling"
+    }
+  ],
+  "comparative": {
+    "profiles": 47,
+    "statements": 334,
+    "sources": 52,
+    "statementLevelAudit": "pending",
+    "sourceLinkAudit": "recorded"
+  },
+  "fictional": [
+    {
+      "id": "unwritten",
+      "chapters": 12,
+      "pdfPages": 15
+    },
+    {
+      "id": "refrigeration",
+      "chapters": 12,
+      "pdfPages": 15
+    },
+    {
+      "id": "continuum",
+      "chapters": 12,
+      "pdfPages": 15
+    },
+    {
+      "id": "second-revelation",
+      "chapters": 12,
+      "pdfPages": 15
+    },
+    {
+      "id": "balance",
+      "chapters": 12,
+      "pdfPages": 15
+    }
+  ],
+  "visualAssets": {
+    "icons": 64,
+    "geometry": 30,
+    "landscapes": 20,
+    "sanctuaries": 20,
+    "objects": 20,
+    "covers": 15,
+    "banners": 12,
+    "ornaments": 10
+  },
+  "fileCount": 325,
+  "linkChecks": [
+    {
+      "url": "https://adventist.org/beliefs/",
+      "status": 200,
+      "resolved": "https://adventist.org/beliefs"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": 200,
+      "resolved": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "url": "https://ebible.org/eng-web/",
+      "status": 200,
+      "resolved": "https://ebible.org/eng-web/"
+    },
+    {
+      "url": "https://ebible.org/eng-web/copyright.htm",
+      "status": 200,
+      "resolved": "https://ebible.org/eng-web/copyright.htm"
+    },
+    {
+      "url": "https://ebible.org/grc-tisch/",
+      "status": 200,
+      "resolved": "https://ebible.org/grc-tisch/"
+    },
+    {
+      "url": "https://ebible.org/grc-tisch/copyright.htm",
+      "status": 200,
+      "resolved": "https://ebible.org/grc-tisch/copyright.htm"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=11272604",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=11272604"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=11371881",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=11371881"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14396730",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14396730"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14396867",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14396867"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14396878",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14396878"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14396889",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14396889"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14396900",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14396900"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14396911",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14396911"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14400993",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14400993"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14400994",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14400994"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14400995",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14400995"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14400996",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14400996"
+    },
+    {
+      "url": "https://en.wikisource.org/w/index.php?oldid=14726805",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/w/index.php?oldid=14726805"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_4",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_4"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda",
+      "status": 200,
+      "resolved": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda"
+    },
+    {
+      "url": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0013",
+      "status": 200,
+      "resolved": "https://github.com/PerseusDL/canonical-greekLit/tree/8eaad8b8140c96ff6dbbb3aa750af81b88e46807/data/tlg0013"
+    },
+    {
+      "url": "https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE",
+      "status": 200,
+      "resolved": "https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE"
+    },
+    {
+      "url": "https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json",
+      "status": 200,
+      "resolved": "https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json"
+    },
+    {
+      "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+      "status": 200,
+      "resolved": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md"
+    },
+    {
+      "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "status": 200,
+      "resolved": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    {
+      "url": "https://github.com/shabados/database#gurbani-and-panthic-compositions",
+      "status": 200,
+      "resolved": "https://github.com/shabados/database#gurbani-and-panthic-compositions"
+    },
+    {
+      "url": "https://github.com/suttacentral/bilara-data/blob/c84d7b9b0de8a55d52e7695f9bb8112253e80974/LICENSE.md",
+      "status": 200,
+      "resolved": "https://github.com/suttacentral/bilara-data/blob/c84d7b9b0de8a55d52e7695f9bb8112253e80974/LICENSE.md"
+    },
+    {
+      "url": "https://github.com/suttacentral/bilara-data/tree/c84d7b9b0de8a55d52e7695f9bb8112253e80974",
+      "status": 200,
+      "resolved": "https://github.com/suttacentral/bilara-data/tree/c84d7b9b0de8a55d52e7695f9bb8112253e80974"
+    },
+    {
+      "url": "https://github.com/suttacentral/bilara-data/tree/c84d7b9b0de8a55d52e7695f9bb8112253e80974/root/pli/ms/sutta/kn/dhp",
+      "status": 200,
+      "resolved": "https://github.com/suttacentral/bilara-data/tree/c84d7b9b0de8a55d52e7695f9bb8112253e80974/root/pli/ms/sutta/kn/dhp"
+    },
+    {
+      "url": "https://github.com/suttacentral/bilara-data/tree/c84d7b9b0de8a55d52e7695f9bb8112253e80974/translation/en/sujato/sutta/kn/dhp",
+      "status": 200,
+      "resolved": "https://github.com/suttacentral/bilara-data/tree/c84d7b9b0de8a55d52e7695f9bb8112253e80974/translation/en/sujato/sutta/kn/dhp"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/confucius/",
+      "status": 200,
+      "resolved": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "status": 200,
+      "resolved": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/neoplatonism/",
+      "status": 200,
+      "resolved": "https://plato.stanford.edu/entries/neoplatonism/"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/shankara/",
+      "status": 200,
+      "resolved": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "status": 200,
+      "resolved": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "url": "https://suttacentral.net/licensing",
+      "status": 200,
+      "resolved": "https://suttacentral.net/licensing"
+    },
+    {
+      "url": "https://tanzil.net/",
+      "status": 200,
+      "resolved": "https://tanzil.net/"
+    },
+    {
+      "url": "https://tanzil.net/docs/text_license",
+      "status": 200,
+      "resolved": "https://tanzil.net/docs/text_license"
+    },
+    {
+      "url": "https://www.anglicancommunion.org/about-us/",
+      "status": 200,
+      "resolved": "https://www.anglicancommunion.org/about-us/"
+    },
+    {
+      "url": "https://www.avesta.org/avesta.html",
+      "status": 200,
+      "resolved": "https://www.avesta.org/avesta.html"
+    },
+    {
+      "url": "https://www.bahai.org/beliefs/",
+      "status": 200,
+      "resolved": "https://www.bahai.org/beliefs"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Adventism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Adventism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Anglican-Communion",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Anglican-Communion"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Bahai-Faith",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Bahai-Faith"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Baptist",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Baptist"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Calvinism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Calvinism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Candomble",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Candomble"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Christianity/Oriental-Orthodoxy",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Christianity"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Church-of-Jesus-Christ-of-Latter-day-Saints",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Church-of-Jesus-Christ-of-Latter-day-Saints"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Daoism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Taoism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Eastern-Orthodoxy",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Eastern-Orthodoxy"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Germanic-religion-and-mythology",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Germanic-religion-and-mythology"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Greek-religion",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Greek-religion"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Ismailite",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Ismailite"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Jainism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Jainism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Judaism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Judaism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Kharijite",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Kharijite"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Lutheranism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Lutheranism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Mahayana",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Mahayana"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Methodism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Methodism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Orthodox-Judaism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Orthodox-Judaism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Pentecostalism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Pentecostalism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Pure-Land-Buddhism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Pure-Land-Buddhism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Rastafari",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Rastafari"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Reform-Judaism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Reform-Judaism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Roman-Catholicism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Roman-Catholicism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Roman-religion",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Roman-religion"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Samaritan",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Samaritan"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Shaivism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Shaivism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Shaktism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Shaktism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Shii",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Shii"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Shinto",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Shinto"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Sikhism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Sikhism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Society-of-Friends",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Society-of-Friends"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Sunni",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Sunni"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Theravada",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Theravada"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Vaishnavism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Vaishnavism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Vajrayana",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Vajrayana"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Vodou",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Vodou"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Yazidi",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Yazidi"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Zen",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Zen"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Zoroastrianism",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/Zoroastrianism"
+    },
+    {
+      "url": "https://www.britannica.com/topic/ancient-Egyptian-religion",
+      "status": 200,
+      "resolved": "https://www.britannica.com/topic/ancient-Egyptian-religion"
+    },
+    {
+      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/plan-of-salvation?lang=eng",
+      "status": 200,
+      "resolved": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/plan-of-salvation?lang=eng"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-h.zip",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/cache/epub/69566/pg69566-h.zip"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/14726",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/14726"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/17",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/17"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/2017",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/2017"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/216",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/216"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/2388",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/2388"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/2800",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/2800"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/3283",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/3283"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/348",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/348"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4094",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/4094"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/59709",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/59709"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/69566",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/ebooks/69566"
+    },
+    {
+      "url": "https://www.gutenberg.org/policy/license.html",
+      "status": 200,
+      "resolved": "https://www.gutenberg.org/policy/license.html"
+    },
+    {
+      "url": "https://www.ucpress.edu/books/dimensions-of-the-sacred/paper",
+      "status": 200,
+      "resolved": "https://www.ucpress.edu/books/dimensions-of-the-sacred/paper"
+    },
+    {
+      "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+      "status": 200,
+      "resolved": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1082965",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=1082965"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117685",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117685"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117686",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117686"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117688",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117688"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117689",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117689"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117690",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117690"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117691",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117691"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117692",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117692"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117696",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117696"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117697",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117697"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117698",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117698"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117699",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117699"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117700",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117700"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117701",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117701"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117702",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117702"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117703",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117703"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117704",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117704"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117705",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117705"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117707",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117707"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117709",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117709"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117710",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117710"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117711",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117711"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117712",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117712"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117713",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117713"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117714",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117714"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117715",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117715"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117716",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117716"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117717",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117717"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117718",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117718"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117719",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117719"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117720",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117720"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11117721",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11117721"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11135762",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=11135762"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=12873855",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=12873855"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/index.php?oldid=12969977",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/w/index.php?oldid=12969977"
+    },
+    {
+      "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90",
+      "status": 200,
+      "resolved": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90"
+    }
+  ],
+  "auditDate": "2026-12-10",
+  "pipeline": {
+    "offlineIngest": "pass",
+    "unchangedIncrement": "pass",
+    "records": 116776,
+    "keywordSearch": "pass",
+    "citationRetrieval": "pass",
+    "comparativeQuery": "pass",
+    "fictionalSearch": "pass",
+    "supervisedGenerationInterface": "fixture pass",
+    "branching": "pass",
+    "contradictionDetection": "pass",
+    "semanticSearch": "pass",
+    "testedVectorCount": 90,
+    "multilingualSemanticSearch": "pass",
+    "testedMultilingualVectorCount": 81
+  },
+  "summary": {
+    "bundledEditions": 26,
+    "scripturePassages": 116382,
+    "categoriesWithBundledEditions": 16,
+    "visuals": 191,
+    "verifiedExternalLinks": 136,
+    "baseline": "3f93a3ae49ce7abca44e28d4a938c7e8a7311004"
+  }
+}

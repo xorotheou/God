@@ -1,0 +1,172 @@
+{
+  "name": "The Continuum",
+  "bookTitle": "Observations at the Unfinished Curve",
+  "mode": "Field notebooks and observation reports",
+  "theology": {
+    "sacred": "The ongoing work of inquiry is sacred. The Continuum is an image of the reach of questions.",
+    "creation": "The spark and field are rival foundation allegories without a prescribed physical account.",
+    "personhood": "Conscious experience is a live question; a participant's consent binds observers regardless of their theory of consciousness.",
+    "afterlife": "Recordings and memories preserve information. Whether conscious experience survives death remains open.",
+    "authority": "Claims stand in proportion to evidence, and revision records travel with them."
+  },
+  "ethics": [
+    "Ask consent and honor withdrawal.",
+    "Document uncertainties, apparatus and conflicts.",
+    "Credit technicians and local knowledge.",
+    "Make negative results discoverable."
+  ],
+  "rituals": [
+    {
+      "name": "Night of Observation",
+      "steps": [
+        "State the procedure and permission conditions.",
+        "Observe together or review an old question within stated limits.",
+        "Publish observations, interruptions, and the next step."
+      ]
+    },
+    {
+      "name": "Replication Exchange",
+      "steps": [
+        "Two stations trade instructions and calibrated tools.",
+        "Each records results independently.",
+        "Compare methods before voting on a shared description."
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "First Friday each month",
+      "event": "Night of Observation"
+    },
+    {
+      "when": "First weekend of October",
+      "event": "Controlled Error reading"
+    },
+    {
+      "when": "First weekend of January",
+      "event": "Replication Exchange"
+    }
+  ],
+  "prayer": "May our instruments be clear and our notes kind to the next reader. Let us preserve a question through a season without an answer.",
+  "hymn": {
+    "title": "A Second Measure",
+    "meter": "8.8.8.8",
+    "lines": [
+      "The glass receives a little light",
+      "The watcher writes the hour of night",
+      "A second hand will turn the wheel",
+      "And tell us what the first could feel"
+    ]
+  },
+  "symbol": {
+    "form": "An interrupted curve with a small point at each end",
+    "meaning": "Observed values border an unmeasured interval."
+  },
+  "government": {
+    "structure": "Three elected chambers oversee design, replication and public stewardship. A participant may serve in one chamber at a time.",
+    "term": "One year for design and replication; two staggered years for stewardship.",
+    "budget": "Stewardship publishes costs; another chamber reviews project-specific spending conflicts.",
+    "appeal": "A panel drawn from unaffiliated stations hears methodological and consent appeals.",
+    "amendment": "Majority approval separately in all three chambers after an open comment period.",
+    "exit": "Participants leave by notice and retain the withdrawal rights promised in consent agreements."
+  },
+  "dictionary": {
+    "Dark register": "A list of questions with proposed detection conditions.",
+    "Calibration note": "A recorded account of how an instrument was checked.",
+    "Stewardship": "Public oversight of costs and consent.",
+    "Anomaly": "An observation requiring clarification or replication."
+  },
+  "doctrines": [
+    {
+      "id": "continuum/spark",
+      "body": "Origin myths motivate reflection while empirical models require evidence.",
+      "chapterId": "continuum/chapter/1"
+    },
+    {
+      "id": "continuum/consent",
+      "body": "Consent controls whether and how a person is observed.",
+      "chapterId": "continuum/chapter/5"
+    },
+    {
+      "id": "continuum/replication",
+      "body": "Independent confirmation requires comparable methods.",
+      "chapterId": "continuum/chapter/9"
+    },
+    {
+      "id": "continuum/witness",
+      "body": "Participants and instruments enter the record with their contributions.",
+      "chapterId": "continuum/chapter/6"
+    }
+  ],
+  "relations": [
+    {
+      "source": "continuum/spark",
+      "relation": "supports",
+      "target": "continuum/replication"
+    },
+    {
+      "source": "continuum/consent",
+      "relation": "constrains",
+      "target": "continuum/witness"
+    },
+    {
+      "source": "continuum/witness",
+      "relation": "supports",
+      "target": "continuum/replication"
+    }
+  ],
+  "id": "continuum",
+  "fictional": true,
+  "edition": "Library edition 1",
+  "chapters": [
+    {
+      "id": "continuum/chapter/1",
+      "title": "Observation 01: A Spark"
+    },
+    {
+      "id": "continuum/chapter/2",
+      "title": "Observation 02: The Arc above the Basin"
+    },
+    {
+      "id": "continuum/chapter/3",
+      "title": "Observation 03: The Duplicate Bell"
+    },
+    {
+      "id": "continuum/chapter/4",
+      "title": "Observation 04: Passage of a Body"
+    },
+    {
+      "id": "continuum/chapter/5",
+      "title": "Observation 05: The Rule of Consent"
+    },
+    {
+      "id": "continuum/chapter/6",
+      "title": "Observation 06: Instrument Makers"
+    },
+    {
+      "id": "continuum/chapter/7",
+      "title": "Observation 07: A Controlled Error"
+    },
+    {
+      "id": "continuum/chapter/8",
+      "title": "Observation 08: The Dark Register"
+    },
+    {
+      "id": "continuum/chapter/9",
+      "title": "Observation 09: Replication across the Estuary"
+    },
+    {
+      "id": "continuum/chapter/10",
+      "title": "Observation 10: Three Seats at the Table"
+    },
+    {
+      "id": "continuum/chapter/11",
+      "title": "Observation 11: The Forty-Minute Sky"
+    },
+    {
+      "id": "continuum/chapter/12",
+      "title": "Observation 12: Where the Curve Continues"
+    }
+  ],
+  "relationsFile": "doctrine.mmd"
+}
