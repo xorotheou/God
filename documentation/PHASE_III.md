@@ -26,3 +26,9 @@ Search and graph exploration use the existing Python index. Regional sources can
 ## Remaining scope
 
 The proposed counts are expansion targets. This release adds focused profiles and archaeological records, with most requested traditions and subtopics still requiring independent research. The release does not add complete modern Akkadian or Sumerian corpora, a licensed Baal Cycle, Indigenous oral collections, or the requested body of Egyptian-language texts. Further original-language editions, non-Greco-Roman folklore expansion, myth and pantheon coverage, institutional studies, timelines and artwork remain open. Obtain community authorization before adding restricted site or narrative details. Claim-level editorial review, live generative workflows and native Android testing remain pending.
+
+## Original-language expansion
+
+The second Phase III release adds pinned Universal Dependencies treebanks for pre-Coptic Egyptian, Akkadian and Hittite. The Egyptian license covers the text as well as the annotations. Its 3,764 records include 3,714 tagged with a Pyramid Text spell, with monarch, section, genre and transcription metadata where supplied. The remaining records represent other Egyptian texts, including several stages of the language. The two Akkadian datasets add 1,975 royal-inscription sentences, and the Hittite sample adds 136 records. See the [edition catalogue](../sacred-texts/editions.json) for exact coverage and licences.
+
+The release also adds 15 public archaeological site records and four inscription records that point to exact passages in these editions. These extend coverage in Anatolia, the Levant, Arabian and Nubian historical contexts, Cyprus, Mesoamerica, South America, Europe, Southeast and East Asia, Central Asia, and Micronesia. Regional sources continue to distinguish archaeological evidence from retrospective interpretation.

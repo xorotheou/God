@@ -76,6 +76,13 @@ def execute(packs):
                  "Community access policy missing in retrieval")
             must(library.context(db,"Ikhnaton",source="egypt-breasted-1906-2"),
                  "Historical Amarna witness not indexed")
+            pyramid = library.citation(db,"egyptian-pc-ud/PT_Sethe_13_9b_Neferkare")
+            must(pyramid["metadata"]["passageMetadata"]["spell"] == "13"
+                 and "egy_pc-ud-dev.conllu" in pyramid["url"],"Pyramid Text provenance lost")
+            hittite = library.citation(db,"hittite-hittb-ud/5.7")
+            must(hittite["metadata"]["passageMetadata"]["source"].startswith("KBo 6.2"),
+                 "Hittite tablet locator lost")
+            must(library.context(db,"GIBIL",source="akkadian-pisandub-ud"),"Akkadian witness search failed")
             graph=knowledge.validate()
             must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)

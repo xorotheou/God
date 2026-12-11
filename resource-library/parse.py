@@ -84,6 +84,24 @@ def apocrypha(text):
             yield f"{book}/{verse}", paragraph.split(" ", 1)[1].strip()
 
 
+def ud_treebank_records(data):
+    """Extract indexed witness sentences and their published annotations from CoNLL-U."""
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        for name in sorted(archive.namelist()):
+            if not name.endswith(".conllu"):
+                continue
+            content = archive.read(name).decode("utf-8").strip()
+            for block in re.split(r"\n[ \t]*\n+", content):
+                comments = dict(line[1:].strip().split(" = ", 1) for line in block.splitlines()
+                                if line.startswith("#") and " = " in line)
+                try:
+                    locator = comments.pop("sent_id")
+                    text = comments.pop("text")
+                except KeyError as error:
+                    raise ValueError(f"Missing sentence ID or text in {name}") from error
+                yield locator, text, name, comments
+
+
 def parse(source, data):
     kind = source["parser"]
     if kind == "web":
@@ -151,6 +169,9 @@ def parse(source, data):
                 ]
                 reflowed.append(" ".join(filter(None, phrases)))
             yield division.attrib["n"], "\n".join(filter(None, reflowed))
+    elif kind == "ud-treebank":
+        for locator, text, _, _ in ud_treebank_records(data):
+            yield locator, text
     elif kind == "avestan-ud":
         field = "translation" if source["language"] == "en" else "text"
         for block in data.decode("utf-8").strip().split("\n\n"):

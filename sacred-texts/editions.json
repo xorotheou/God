@@ -3838,5 +3838,125 @@
     "retrievedDate": "2026-12-11",
     "passages": 229,
     "expectedPassages": 229
+  },
+  {
+    "id": "egyptian-pc-ud",
+    "category": "Ancient Egyptian religious texts",
+    "title": "Egyptian Pre-Coptic treebank",
+    "translator": "Díaz Hernández, Roberto Antonio; Guillaume, Bruno; Zeman, Daniel; Anselmi, Valentina; Harel, Haleli; Schmitt, Johannes Nikolaus Heinrich",
+    "edition": "Universal Dependencies UD_Egyptian-PC, commit 1d3ac884bb91fbd227858e701b4225d5c62c534d",
+    "language": "egy",
+    "sourceUrl": "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/README.md",
+    "rights": "CC BY-SA 4.0 applies to the treebank including the text per the pinned project metadata. Credit Universal Dependencies and Díaz Hernández, Roberto Antonio; Guillaume, Bruno; Zeman, Daniel; Anselmi, Valentina; Harel, Haleli; Schmitt, Johannes Nikolaus Heinrich. Search records extract the published sentence and metadata fields. Raw CoNLL-U, source README and licence are bundled.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "status": "bundled",
+    "parser": "ud-treebank",
+    "sourceFile": "sacred-texts/corpus/egyptian-pc-ud.zip",
+    "sourceFormat": "zip",
+    "sourceSha256": "85df8efe7b04d00d44b700c6f538de3dd78acacf87de4086be7e525016e3d4a5",
+    "datasetFile": "sacred-texts/corpus/egyptian-pc-ud.jsonl.gz",
+    "retrievedDate": "2026-12-11",
+    "passages": 3764,
+    "expectedPassages": 3764,
+    "scope": "Egyptian transcription in the Tübingen system, including 3,714 records carrying a Pyramid Text spell and 50 other Egyptian records. Published spell, section, royal witness, stage of language, and genre metadata are retained where supplied. Covers annotated witnesses, not the complete Pyramid Text corpus.",
+    "sourceFiles": {
+      "egy_pc-ud-dev.conllu": "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/egy_pc-ud-dev.conllu",
+      "egy_pc-ud-test.conllu": "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/egy_pc-ud-test.conllu",
+      "egy_pc-ud-train.conllu": "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/egy_pc-ud-train.conllu"
+    },
+    "primarySources": [
+      "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/README.md",
+      "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/LICENSE.txt",
+      "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/egy_pc-ud-dev.conllu",
+      "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/egy_pc-ud-test.conllu",
+      "https://github.com/UniversalDependencies/UD_Egyptian-PC/blob/1d3ac884bb91fbd227858e701b4225d5c62c534d/egy_pc-ud-train.conllu"
+    ]
+  },
+  {
+    "id": "akkadian-riao-ud",
+    "category": "Mesopotamian religious literature",
+    "title": "Neo-Assyrian royal inscriptions treebank",
+    "translator": "Luukko, Mikko; Sahala, Aleksi; Hardwick, Sam; Lindén, Krister",
+    "edition": "Universal Dependencies UD_Akkadian-RIAO, commit e430fa2af76c53adc495951db1219fe489671420",
+    "language": "akk",
+    "sourceUrl": "https://github.com/UniversalDependencies/UD_Akkadian-RIAO/blob/e430fa2af76c53adc495951db1219fe489671420/README.md",
+    "rights": "CC BY-SA 3.0 applies to the treebank including the text per the pinned project metadata. Credit Universal Dependencies and Luukko, Mikko; Sahala, Aleksi; Hardwick, Sam; Lindén, Krister. Search records extract the published sentence and metadata fields. Raw CoNLL-U, source README and licence are bundled.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "status": "bundled",
+    "parser": "ud-treebank",
+    "sourceFile": "sacred-texts/corpus/akkadian-riao-ud.zip",
+    "sourceFormat": "zip",
+    "sourceSha256": "c002a8b33ec788f1d91916af00eb6a75d65dd736250268f8443fbe8af6bbf376",
+    "datasetFile": "sacred-texts/corpus/akkadian-riao-ud.jsonl.gz",
+    "retrievedDate": "2026-12-11",
+    "passages": 1874,
+    "expectedPassages": 1874,
+    "scope": "Selected early Neo-Assyrian royal inscription sentences in normalized Akkadian. Source sentence identifiers record the original witness. The exact bundled snapshot is counted directly; the upstream introduction describes an earlier corpus count. Corpus includes non-religious royal records.",
+    "sourceFiles": {
+      "akk_riao-ud-test.conllu": "https://github.com/UniversalDependencies/UD_Akkadian-RIAO/blob/e430fa2af76c53adc495951db1219fe489671420/akk_riao-ud-test.conllu"
+    },
+    "primarySources": [
+      "https://github.com/UniversalDependencies/UD_Akkadian-RIAO/blob/e430fa2af76c53adc495951db1219fe489671420/README.md",
+      "https://github.com/UniversalDependencies/UD_Akkadian-RIAO/blob/e430fa2af76c53adc495951db1219fe489671420/LICENSE.txt",
+      "https://github.com/UniversalDependencies/UD_Akkadian-RIAO/blob/e430fa2af76c53adc495951db1219fe489671420/akk_riao-ud-test.conllu"
+    ]
+  },
+  {
+    "id": "akkadian-pisandub-ud",
+    "category": "Mesopotamian religious literature",
+    "title": "Babylonian royal inscriptions treebank",
+    "translator": "Kopacewicz, Kamil",
+    "edition": "Universal Dependencies UD_Akkadian-PISANDUB, commit 316522e1c1f2ec551df613111a82e00d3eeae3e0",
+    "language": "akk",
+    "sourceUrl": "https://github.com/UniversalDependencies/UD_Akkadian-PISANDUB/blob/316522e1c1f2ec551df613111a82e00d3eeae3e0/README.md",
+    "rights": "CC BY-SA 4.0 applies to the treebank including the text per the pinned project metadata. Credit Universal Dependencies and Kopacewicz, Kamil. Search records extract the published sentence and metadata fields. Raw CoNLL-U, source README and licence are bundled.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "status": "bundled",
+    "parser": "ud-treebank",
+    "sourceFile": "sacred-texts/corpus/akkadian-pisandub-ud.zip",
+    "sourceFormat": "zip",
+    "sourceSha256": "fd3e386de482675e23ced0be5f47291dfdc03d082e51a762e4dcb82f0f5a8319",
+    "datasetFile": "sacred-texts/corpus/akkadian-pisandub-ud.jsonl.gz",
+    "retrievedDate": "2026-12-11",
+    "passages": 101,
+    "expectedPassages": 101,
+    "scope": "Selected Babylonian royal inscription sentences in published sign transliteration. Some records describe temple construction and patronage. Upstream English glosses are retained when provided.",
+    "sourceFiles": {
+      "akk_pisandub-ud-test.conllu": "https://github.com/UniversalDependencies/UD_Akkadian-PISANDUB/blob/316522e1c1f2ec551df613111a82e00d3eeae3e0/akk_pisandub-ud-test.conllu"
+    },
+    "primarySources": [
+      "https://github.com/UniversalDependencies/UD_Akkadian-PISANDUB/blob/316522e1c1f2ec551df613111a82e00d3eeae3e0/README.md",
+      "https://github.com/UniversalDependencies/UD_Akkadian-PISANDUB/blob/316522e1c1f2ec551df613111a82e00d3eeae3e0/LICENSE.txt",
+      "https://github.com/UniversalDependencies/UD_Akkadian-PISANDUB/blob/316522e1c1f2ec551df613111a82e00d3eeae3e0/akk_pisandub-ud-test.conllu"
+    ]
+  },
+  {
+    "id": "hittite-hittb-ud",
+    "category": "Anatolian historical literature",
+    "title": "Hittite text samples treebank",
+    "translator": "Andersen, Erik; Rozonoyer, Ben",
+    "edition": "Universal Dependencies UD_Hittite-HitTB, commit 791d281316d83c1755900446ad5b1e512ecd73ac",
+    "language": "hit",
+    "sourceUrl": "https://github.com/UniversalDependencies/UD_Hittite-HitTB/blob/791d281316d83c1755900446ad5b1e512ecd73ac/README.md",
+    "rights": "CC BY-SA 4.0 applies to the treebank including the text per the pinned project metadata. Credit Universal Dependencies and Andersen, Erik; Rozonoyer, Ben. Search records extract the published sentence and metadata fields. Raw CoNLL-U, source README and licence are bundled.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "status": "bundled",
+    "parser": "ud-treebank",
+    "sourceFile": "sacred-texts/corpus/hittite-hittb-ud.zip",
+    "sourceFormat": "zip",
+    "sourceSha256": "c6293f20e6064963a00656c9bc70de988d9631e368a1e508ddb7788801a43ba1",
+    "datasetFile": "sacred-texts/corpus/hittite-hittb-ud.jsonl.gz",
+    "retrievedDate": "2026-12-11",
+    "passages": 136,
+    "expectedPassages": 136,
+    "scope": "Published Hittite tutorial selections spanning multiple historical periods, with editorial source references and English translations where supplied. The corpus includes legal and other material alongside historical and ritual contexts. It is not a full text-critical edition of Hittite mythology.",
+    "sourceFiles": {
+      "hit_hittb-ud-test.conllu": "https://github.com/UniversalDependencies/UD_Hittite-HitTB/blob/791d281316d83c1755900446ad5b1e512ecd73ac/hit_hittb-ud-test.conllu"
+    },
+    "primarySources": [
+      "https://github.com/UniversalDependencies/UD_Hittite-HitTB/blob/791d281316d83c1755900446ad5b1e512ecd73ac/README.md",
+      "https://github.com/UniversalDependencies/UD_Hittite-HitTB/blob/791d281316d83c1755900446ad5b1e512ecd73ac/LICENSE.txt",
+      "https://github.com/UniversalDependencies/UD_Hittite-HitTB/blob/791d281316d83c1755900446ad5b1e512ecd73ac/hit_hittb-ud-test.conllu"
+    ]
   }
 ]

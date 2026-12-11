@@ -8,7 +8,7 @@ from pathlib import Path
 import tempfile
 
 from library import EDITIONS, ROOT, read_json
-from parse import parse
+from parse import parse, ud_treebank_records
 
 
 def source_bytes(edition):
@@ -20,18 +20,27 @@ def source_bytes(edition):
     return data
 
 
-def passages(edition, data):
-    key = edition["id"]
+def numbered_source(edition, data):
+    if edition["parser"] == "ud-treebank":
+        for locator, text, filename, metadata in ud_treebank_records(data):
+            yield locator, text, edition["sourceFiles"][filename], {"upstreamFile": filename, **metadata}
+        return
     selection = ({row["locator"]: row for row in json.loads(data)}
                  if edition["parser"] == "selection" else {})
-    seen = set()
     for locator, text in parse(edition, data):
+        selected = selection.get(locator, {})
+        yield locator, text, selected.get("sourceUrl", edition["sourceUrl"]), selected.get("passageMetadata")
+
+
+def passages(edition, data):
+    key = edition["id"]
+    seen = set()
+    for locator, text, url, metadata in numbered_source(edition, data):
         if locator in seen:
             raise ValueError(f"Duplicate passage: {key}/{locator}")
         row = dict(id=f"{key}/{locator}", sourceId=key, locator=locator, text=text,
                    language=edition["language"], rights=edition["rights"],
-                   sourceUrl=selection.get(locator, {}).get("sourceUrl", edition["sourceUrl"]))
-        metadata = selection.get(locator, {}).get("passageMetadata")
+                   sourceUrl=url)
         if metadata is not None:
             row["passageMetadata"] = metadata
         if not seen and edition.get("notice"):

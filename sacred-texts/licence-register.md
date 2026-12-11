@@ -58,3 +58,7 @@ Pal’s 1884 collection and Har Narayana’s 1895 Māṇḍūkya are historical 
 ## Phase III Egyptian inscriptions
 
 The four 1906 Breasted volumes use public-domain historical printed editions in the United States. Their bundled OCR retains the original scan provenance and editorial scope. Compare historical English readings with the linked scan and modern scholarship. The ETCSL and museum references in the regional datasets are citations to external publications; their original digital texts and photographs are not bundled. [Edition catalogue](editions.json)
+
+## Phase III Egyptian, Akkadian and Hittite treebanks
+
+The pinned Universal Dependencies metadata explicitly states that the licences include the text. Egyptian-PC, Akkadian-PISANDUB and Hittite-HitTB use CC BY-SA 4.0. Akkadian-RIAO uses CC BY-SA 3.0. Each bundled source ZIP contains the project's unchanged CoNLL-U, source README and licence. The JSONL projections preserve the published wording, original sentence IDs and annotations in the metadata, and cite the pinned source file. Each corpus retains its own licence. [Edition catalogue](editions.json)
