@@ -7,3 +7,9 @@ Use `python resource-library/knowledge.py --help` for validation and neighborhoo
 ## Phase III
 
 Regional datasets use `p3:` IDs and cite stable source IDs. Relationships point to indexed entities and retain their evidence class. `shares-motif-with` identifies conceptual similarity. `appears-in` identifies the textual witness for a figure. `documented-at`, `documented-during` and `archaeologically-associated-with` carry the stated archaeological or textual scope. Community metadata retains access restrictions in search and retrieval. [Phase III scope](../documentation/PHASE_III.md)
+
+## Timeline research
+
+After indexing, use `python resource-library/knowledge.py --db god-knowledge.sqlite timeline --from-year -1400 --to-year -1300`. Add dataset, region, evidence or visibility filters as needed. Date ranges use signed historical year numbers, with negative values for BCE. Results include any documented date window overlapping the inclusive query bounds. The source citation, access policy and precision accompany each record. Date windows describe the selected evidence and leave sites or traditions undated when appropriate.
+
+The same command supports `--installed-pack` against the `library.sqlite` in an installed pack. For that mode, the optional dataset filter uses the pack ID. The chronology pack ID is `belief-religious-timelines`.

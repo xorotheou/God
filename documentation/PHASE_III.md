@@ -40,3 +40,7 @@ The third release focuses on additional ancient script and literature alongside 
 Langdon’s 1915 Sumerian publication adds a preserved scan and historical OCR. Its title reflects an early interpretation of the composition now studied as *Enki and Ninḫursaĝa*. The Oxford edition is cited separately. Neither the title nor the OCR is used to infer a historical Sumerian doctrine of the fall of humanity.
 
 The new knowledge entries cover Elam, Urartu, Lycia, Phrygia, Thracian and Scythian evidence, Mitla and Moche, Zhou, Ājīvika and Donatist movements, living Samaritan, Druze and Yazidi communities, Kongo and Fon, and public history for Puʻukoholā Heiau. Community-focused entries have metadata-only access. The larger coverage, community permissions and technical gaps listed above remain open.
+
+## Chronology and evidence queries
+
+Fifteen dated research records connect existing records to approximate evidence windows, including Sumerian city traditions, Aten reform, Shang royal divination, Classic Maya, Inca, Ryūkyū and public Hawaiian history. A date window is scoped to the described evidence. It does not set the beginning or end of a culture. The chronology preserves evidence classification, provenance, uncertainty, geographic context and access policy. The timeline CLI can query either the local knowledge graph or an installed pack database using date overlap, dataset, region, evidence and visibility. Community metadata omits coordinates.

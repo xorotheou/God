@@ -90,6 +90,15 @@ def execute(packs):
             graph=knowledge.validate()
             must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)
+            timeline = knowledge.timeline(db, from_year=-1350, to_year=-1340,
+                                          dataset="religious-timelines", region="Middle and Upper Egypt",
+                                          evidence="inscription", visibility="public")
+            must([row["id"] for row in timeline] == ["p3:period-aten-reform"],
+                 "Timeline date overlap or evidence filter is incorrect")
+            protected = knowledge.timeline(db, from_year=1790, to_year=1800, visibility="metadata-only")
+            must(any(row["id"] == "p3:period-hawaiian-heiau" and "coordinates" not in row for row in protected),
+                 "Timeline omitted public context or exposed restricted locations")
+
             must(knowledge.neighbors(db,"p3:divine-combat","shares-motif-with","conceptual-similarity"),
                  "Phase III motif relationships missing")
             must(db.execute("PRAGMA foreign_key_check").fetchall()==[],"SQLite graph foreign keys")

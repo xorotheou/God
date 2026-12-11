@@ -3329,7 +3329,7 @@
   },
   "phaseIII": {
     "status": "in-progress",
-    "knowledgeRecordsAdded": 103,
+    "knowledgeRecordsAdded": 118,
     "recordTypesAdded": {
       "site": 24,
       "tradition": 39,
@@ -3337,28 +3337,28 @@
       "motif": 3,
       "deity": 14,
       "religious-institution": 1,
-      "period": 1,
+      "period": 16,
       "inscription": 5,
       "myth": 7,
       "practice": 1
     },
-    "metadataOnlyRecordsAdded": 17,
+    "metadataOnlyRecordsAdded": 18,
     "regionalDatasetCount": 17,
     "thematicDatasetCount": 8,
     "newPrimaryEditionCount": 12,
     "newPrimaryEditionPassages": 7147,
     "originalDiagrams": 3,
-    "regionalAndThematicRelationshipsAdded": 44,
+    "regionalAndThematicRelationshipsAdded": 59,
     "newEditionProvenanceRelationshipsAdded": 12,
     "phaseIIIJsonSchemaValidation": {
-      "validated": 103,
+      "validated": 118,
       "errors": 0
     },
     "validatedPipeline": {
       "ingestion": "pass",
       "unchangedImport": "pass",
-      "indexedRecords": 216538,
-      "sqliteWithFtsAndGraphBytes": 424554496,
+      "indexedRecords": 216553,
+      "sqliteWithFtsAndGraphBytes": 424615936,
       "keywordRetrieval": "pass",
       "passageAndAng": "pass",
       "ragContextLabeling": "pass",
@@ -3390,7 +3390,7 @@
           "comparative-cosmology": 3,
           "comparative-pantheons": 14,
           "historical-religious-institutions": 1,
-          "religious-timelines": 1,
+          "religious-timelines": 16,
           "sacred-geography": 1,
           "archaeological-evidence": 1,
           "ancient-religions/cyprus": 2,
@@ -3411,9 +3411,9 @@
           "regional-religions/south-asia": 2,
           "regional-religions/southeast-asia": 2
         },
-        "entries": 4300,
-        "nodes": 4806,
-        "edges": 4203,
+        "entries": 4315,
+        "nodes": 4821,
+        "edges": 4218,
         "sources": 506
       }
     },
@@ -3437,11 +3437,11 @@
     },
     "android": {
       "format": 1,
-      "compressedBytes": 28521266,
-      "expandedBytes": 35864069,
-      "decodedDatasetBytes": 181995076,
-      "commit": "e374421e3c3867d5cf0d70a55e42c4622295be44",
-      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/e374421e3c3867d5cf0d70a55e42c4622295be44/index.json",
+      "compressedBytes": 28525709,
+      "expandedBytes": 35894135,
+      "decodedDatasetBytes": 182025139,
+      "commit": "a770d26667a015f62d9f27193f8799cbbcdee8b8",
+      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/a770d26667a015f62d9f27193f8799cbbcdee8b8/index.json",
       "verifiedPublicDownloads": 73,
       "installer": {
         "publicInstalls": 3,
@@ -3462,6 +3462,12 @@
         "installedBytes": 8785762
       }
     },
-    "scopeAndBlockers": "documentation/PHASE_III.md"
+    "scopeAndBlockers": "documentation/PHASE_III.md",
+    "timeline": {
+      "datedRecords": 16,
+      "localGraphOverlapEvidenceAndRegion": "pass",
+      "installedPackOverlapAndVisibility": "pass",
+      "installedBytes": 99105
+    }
   }
 }

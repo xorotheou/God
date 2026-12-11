@@ -195,6 +195,39 @@ def neighbors(db, node, relation=None, classification=None):
     return [json.loads(row[0]) for row in rows]
 
 
+def timeline(db, *, dataset=None, region=None, from_year=None, to_year=None,
+             evidence=None, visibility=None, limit=100, installed_pack=False):
+    """Return research records whose documented date ranges overlap the query."""
+    if from_year is not None and to_year is not None and from_year > to_year:
+        raise ValueError("Timeline start year must be on or before its end year")
+    if not 1 <= limit <= 1000:
+        raise ValueError("Timeline limit must be between 1 and 1000")
+    records = ("SELECT id, json_extract(installed.metadata, '$.id') AS dataset, payload "
+               "FROM records CROSS JOIN installed" if installed_pack
+               else "SELECT id, dataset, payload FROM belief_nodes")
+    rows = db.execute(f"""
+        WITH catalog AS ({records}), dated AS (
+            SELECT id, dataset, payload,
+                   json_extract(payload, '$.timeRange.startYear') AS start_year,
+                   json_extract(payload, '$.timeRange.endYear') AS end_year
+            FROM catalog
+            WHERE json_type(payload, '$.timeRange.startYear') = 'integer'
+              AND json_type(payload, '$.timeRange.endYear') = 'integer'
+        )
+        SELECT payload FROM dated
+        WHERE (:dataset IS NULL OR dataset = :dataset)
+          AND (:region IS NULL OR json_extract(payload, '$.region') = :region COLLATE NOCASE)
+          AND (:evidence IS NULL OR json_extract(payload, '$.evidence') = :evidence)
+          AND (:visibility IS NULL OR json_extract(payload, '$.access.visibility') = :visibility)
+          AND (:from_year IS NULL OR end_year >= :from_year)
+          AND (:to_year IS NULL OR start_year <= :to_year)
+        ORDER BY start_year, end_year, id
+        LIMIT :limit
+    """, {"dataset": dataset, "region": region, "evidence": evidence, "visibility": visibility,
+          "from_year": from_year, "to_year": to_year, "limit": limit})
+    return [json.loads(row[0]) for row in rows]
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", default="god-knowledge.sqlite")
@@ -205,6 +238,15 @@ def main():
     query.add_argument("id")
     query.add_argument("--relation", choices=sorted(RELATIONS))
     query.add_argument("--classification", choices=sorted(EDGE_CLASSES))
+    chronological = commands.add_parser("timeline", help="Filter dated research records")
+    chronological.add_argument("--dataset")
+    chronological.add_argument("--region")
+    chronological.add_argument("--from-year", type=int)
+    chronological.add_argument("--to-year", type=int)
+    chronological.add_argument("--evidence", choices=sorted(CONTEXT))
+    chronological.add_argument("--visibility", choices=("public", "metadata-only"))
+    chronological.add_argument("--limit", type=int, default=100)
+    chronological.add_argument("--installed-pack", action="store_true", help="Query an installed pack database")
     args=parser.parse_args()
     if args.action=="validate":
         result=validate()
@@ -215,6 +257,13 @@ def main():
                 index(db)
                 result={"nodes":db.execute("SELECT COUNT(*) FROM belief_nodes").fetchone()[0],
                         "edges":db.execute("SELECT COUNT(*) FROM belief_edges").fetchone()[0]}
+            elif args.action == "timeline":
+                try:
+                    result = timeline(db, dataset=args.dataset, region=args.region, from_year=args.from_year,
+                                      to_year=args.to_year, evidence=args.evidence,
+                                      visibility=args.visibility, limit=args.limit, installed_pack=args.installed_pack)
+                except ValueError as error:
+                    parser.error(str(error))
             else:
                 result=neighbors(db,args.id,args.relation,args.classification)
         finally:

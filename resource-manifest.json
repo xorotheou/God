@@ -113,13 +113,13 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 29863,
-      "sha256": "366758d373d39d4d495e41e6c4ea06e9e3fca1649317c624672ed0e19d35ca88"
+      "bytes": 29865,
+      "sha256": "c39738ed8f5bdd085c72cb7b7f6e35c499ec0a748f2c4f91927f5cd0a2827c3a"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
       "bytes": 3056,
-      "sha256": "3e6b0eb94a9e7f41ee4bc75998039d9a3fd2039fe7b8e067fdefc5d48e4f0fa1"
+      "sha256": "f462f3b2eb649a57e9bc10b1e0ce601eed23abaf3e4b93b3842fb442fbdb8b8c"
     },
     {
       "path": "documentation/PHASE_II.md",
@@ -128,13 +128,13 @@
     },
     {
       "path": "documentation/PHASE_III.md",
-      "bytes": 6479,
-      "sha256": "349bad8f3f86844838559fe9b674a2088593039a69e2201c4798d28e19cf5521"
+      "bytes": 7141,
+      "sha256": "f8d5ab1f335bd76769cea6a3c2f171f9b81b7bbb975981c6dcdd4458c2bc7601"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 8109,
-      "sha256": "e230d692f7c36c4cc2ab6e3a2307256390bf8eed4116ff0be79ce206c504dee1"
+      "sha256": "cbcae9a3e64d54b2a7b65c916b043e5f48ae53f73050b092c1a865db8ce7b7dd"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -313,13 +313,13 @@
     },
     {
       "path": "knowledge-graph/README.md",
-      "bytes": 1284,
-      "sha256": "cee84f301c83a23363e700d3a6696b0e43f295c8782f346f2741185951448b19"
+      "bytes": 2046,
+      "sha256": "8c51a5493b1e93653a2a79bd99f6a60bbb3994d9ca4734a5ff93de8ee96ba99c"
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1618506,
-      "sha256": "fe5226a7ec026e6b3a7f27d5f770a64d2809e555ce3a9a533d2b983cd522e2d2"
+      "bytes": 1624762,
+      "sha256": "55262b4def59f7d7e0901790d09e7803feb45ee1e425c47b64dc9ffa2a1f1b42"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -498,8 +498,8 @@
     },
     {
       "path": "religious-timelines/entries.jsonl",
-      "bytes": 988,
-      "sha256": "cbd1927e70ae6dd400b481949838dbb44fac729d03d83fb61539acff17b51c9f"
+      "bytes": 16667,
+      "sha256": "1905cac8e42da7d97ea6017a40bcc95b5f6db0e9f703d4f9710bbb8eccc192ac"
     },
     {
       "path": "resource-library/README.md",
@@ -528,8 +528,8 @@
     },
     {
       "path": "resource-library/knowledge.py",
-      "bytes": 12916,
-      "sha256": "20ef53c377b0c978c178dcc1702f3f7f957e4488cb48d3d46d0e1f5ac8d5dc96"
+      "bytes": 15950,
+      "sha256": "6e6c2d4ed1c4f607c1a11228e6e9ceb67c13bffbc19a28bba68930cd977f04e8"
     },
     {
       "path": "resource-library/library.py",
@@ -583,8 +583,8 @@
     },
     {
       "path": "resource-library/verify_phase2.py",
-      "bytes": 9358,
-      "sha256": "0fd21073f907451abca3015d2e6eb86e5af51788d682b4db55e8d3fe39ed891b"
+      "bytes": 10085,
+      "sha256": "ca4aa34dd59c59f11aaabce31c2002d622aa13f491ab46fc2dbaec04d4d3fe18"
     },
     {
       "path": "resource-library/verify_pipeline.py",
