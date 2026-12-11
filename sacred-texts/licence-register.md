@@ -48,3 +48,9 @@ The Geldner Avesta scan preserves the historical original-script edition and its
 ## Oxyrhynchus Gospel of Thomas parallels
 
 Grenfell and Hunt’s 1897 and 1904 printed editions are historical works in the United States public domain. The unmodified scans retain the Greek and English readings, editorial marks, and critical discussion. The accompanying OCR is indexed by source line range. These fragmentary Greek witnesses have their own reading history and are separate from the Coptic Scriptorium edition. [Edition catalogue](editions.json)
+
+## Old Avestan linguistic witness and historical Upanishad scans
+
+The pinned Universal Dependencies Avestan-Old revision declares CC BY-SA 4.0 for the treebank and explicitly includes the text. The common raw CoNLL-U is bundled with Peter Dirix and Corpus Avesticum Berolinense credited. The two search datasets expose the Avestan and English fields under the original sentence identifiers.
+
+Pal’s 1884 collection and Har Narayana’s 1895 Māṇḍūkya are historical editions in the United States public domain. The unmodified scans preserve the original script and historical commentary. Their OCR is an aid for locating material; consult the scans for quotation. [Edition catalogue](editions.json)

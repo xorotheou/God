@@ -88,5 +88,17 @@
     "status": "reference",
     "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1",
     "reason": "The external reader provides full-Ang navigation. Redistribution rights for the relevant English and transliteration files were not verified. Macauliffe’s historical selections and the complete original Gurmukhi are bundled, and the repository supports private import for authorized copies."
+  },
+  {
+    "resource": "Structured Sanskrit Māṇḍūkya via GRETIL",
+    "status": "reference",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml",
+    "reason": "The exact TEI file specifies CC BY-NC-SA 4.0. Use the external edition under its terms. Unrestricted redistribution for the production library would need separate permission. Historical scans are bundled."
+  },
+  {
+    "resource": "Structured Sanskrit Praśna via GRETIL",
+    "status": "reference",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml",
+    "reason": "The exact TEI file specifies CC BY-NC-SA 4.0. Use the external edition under its terms. Unrestricted redistribution for the production library would need separate permission. Historical scans are bundled."
   }
 ]

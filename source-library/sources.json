@@ -5052,5 +5052,53 @@
     "retrieved": "2026-12-10",
     "classification": "Bundled textual witness",
     "editionId": "thomas-oxyrhynchus-654-655"
+  },
+  "source:mandukya-har-narayana-1895": {
+    "title": "The Vedic Philosophy: Māṇḍūkya Upanishad",
+    "author": "Har Narayana",
+    "edition": "Calcutta, 1895",
+    "url": "https://archive.org/details/dli.csl.3900",
+    "rights": "Historical printed edition in the United States public domain. Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-11",
+    "classification": "Bundled textual witness",
+    "editionId": "mandukya-har-narayana-1895"
+  },
+  "source:upanishads-pal-1884": {
+    "title": "Praśna, Māṇḍūkya and Muṇḍaka Upanishads",
+    "author": "Mahesh Chandra Pal, compiler",
+    "edition": "Calcutta, 1884",
+    "url": "https://archive.org/details/in.ernet.dli.2015.477630",
+    "rights": "Historical printed edition in the United States public domain. Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-11",
+    "classification": "Bundled textual witness",
+    "editionId": "upanishads-pal-1884"
+  },
+  "source:avesta-ud-gathas-ae": {
+    "title": "Avestan treebank: Latin-script Old Avestan",
+    "author": "Peter Dirix; Universal Dependencies; base text credited to Corpus Avesticum Berolinense",
+    "edition": "UD Avestan-Old pinned revision 1032fc10bc8a545b4e485f579e3228e562d0eec2",
+    "url": "https://github.com/UniversalDependencies/UD_Avestan-Old/blob/1032fc10bc8a545b4e485f579e3228e562d0eec2/ae_old-ud-test.conllu",
+    "rights": "The treebank project expressly applies CC BY-SA 4.0 to the dataset including the text. Attribution retained. The search edition extracts the sentence text or translation field without alteration.",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-11",
+    "classification": "Bundled textual witness",
+    "editionId": "avesta-ud-gathas-ae"
+  },
+  "source:avesta-ud-gathas-en": {
+    "title": "Avestan treebank: English sentence translations",
+    "author": "Peter Dirix; Universal Dependencies; base text credited to Corpus Avesticum Berolinense",
+    "edition": "UD Avestan-Old pinned revision 1032fc10bc8a545b4e485f579e3228e562d0eec2",
+    "url": "https://github.com/UniversalDependencies/UD_Avestan-Old/blob/1032fc10bc8a545b4e485f579e3228e562d0eec2/ae_old-ud-test.conllu",
+    "rights": "The treebank project expressly applies CC BY-SA 4.0 to the dataset including the text. Attribution retained. The search edition extracts the sentence text or translation field without alteration.",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-11",
+    "classification": "Bundled textual witness",
+    "editionId": "avesta-ud-gathas-en"
   }
 }

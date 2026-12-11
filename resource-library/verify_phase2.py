@@ -53,6 +53,12 @@ def execute(packs):
                  "Final Coptic saying missing")
             must(library.context(db,"Nanak",source="sikh-religion-macauliffe-1"),
                  "Historical Sikh literature not searchable")
+            gatha = library.citation(db,"avesta-ud-gathas-ae/GY28.0.0")
+            aligned = library.citation(db,"avesta-ud-gathas-en/GY28.0.0")
+            must(gatha["text"].startswith("yānīm. manō.") and
+                 aligned["text"].startswith("The thought to request"),"Aligned Avestan sentence changed")
+            must(library.context(db,"Narayana",source="mandukya-har-narayana-1895"),
+                 "Historical bilingual Upanishad OCR not indexed")
             source=library.citation(db,"sggs-shabados-gurmukhi/ang-0001/0NVY")
             must(source["text"].startswith("ੴ ਸਤਿ ਨਾਮੁ") and source["metadata"]["passageMetadata"]["ang"]==1,
                  "SGGS exact first line and Ang")

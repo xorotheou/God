@@ -151,6 +151,15 @@ def parse(source, data):
                 ]
                 reflowed.append(" ".join(filter(None, phrases)))
             yield division.attrib["n"], "\n".join(filter(None, reflowed))
+    elif kind == "avestan-ud":
+        field = "translation" if source["language"] == "en" else "text"
+        for block in data.decode("utf-8").strip().split("\n\n"):
+            metadata = dict(line[2:].split(" = ", 1) for line in block.splitlines()
+                            if line.startswith("# ") and " = " in line)
+            if metadata.get("sent_id") and metadata.get(field):
+                yield metadata["sent_id"], metadata[field]
+            else:
+                raise ValueError(f"Missing Avestan treebank sentence ID or {field}")
     elif kind == "archive-ocr":
         lines = data.decode("utf-8").splitlines(keepends=True)
         for start in range(0, len(lines), 140):
