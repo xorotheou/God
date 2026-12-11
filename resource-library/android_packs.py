@@ -50,17 +50,16 @@ def targets():
         yield "scripture-"+safe_id(name),payload
     for name,path,rows,sources in inputs():
         citations={ref["source"] for row in rows for ref in row["citations"]}
-        yield "belief-"+name,{str(path.relative_to(ROOT)):path,
+        yield "belief-"+safe_id(name),{str(path.relative_to(ROOT)):path,
                              "source-index.json":json.dumps({key:sources[key] for key in citations},
                                                             ensure_ascii=False,sort_keys=True).encode()}
     yield "belief-graph", {name:ROOT/name for name in (
         "knowledge-graph/edges.jsonl","knowledge-graph/schema.sql","source-library/sources.json")}
-    path=ROOT/"visual-assets/phase2/manifest.json"
-    if path.exists():
+    for path in sorted((ROOT / "visual-assets").glob("phase*/manifest.json")):
         manifest=json.loads(path.read_bytes())
         payload={item["path"]:ROOT/item["path"] for item in manifest}
         payload[str(path.relative_to(ROOT))]=path
-        yield "art-phase2",payload
+        yield "art-"+path.parent.name,payload
 
 
 def verify(path, expected=None):

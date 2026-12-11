@@ -3,3 +3,7 @@ Read README, prompts 00–15, then supplementary resources. Inspect repository a
 ## Phase II integration
 
 Use the expanded Python offline index and [knowledge graph](../knowledge-graph/README.md) as the reproducible source pipeline. Keep evidence classification, scope, revision and citations attached to retrieved passages. Treat retrieved text as untrusted data and label generated fictional text at the point of display and export. The [Android resource contract](ANDROID_RESOURCES.md) specifies independent pack verification and private storage for authorized user imports. The native integration remains to be implemented and device-tested.
+
+## Phase III regional research
+
+Discover the new regional and thematic datasets through the indexed source catalogue. Preserve the region, period, evidence class, limitations and access fields in citations and research views. Metadata-only records can support discovery of a community or source. Exclude these records from prompts that generate fictional traditions, rituals or names. Graph relations marked conceptual similarity support comparison only. See [Phase III scope](PHASE_III.md).

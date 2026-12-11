@@ -1,8 +1,12 @@
 # Production resource status
 
+## Phase III regional release
+
+The current library bundles 99 editions and 205,376 religious-text records. The knowledge graph has 4,717 nodes and 4,180 relationships. The 72 offline packs total 28,022,642 compressed bytes. See [Phase III scope](PHASE_III.md) and the [completion report](../resource-completion.json).
+
 ## Phase II resource release
 
-The current release bundles 95 editions with 204,697 scripture and religious-literature records. The knowledge library has 4,185 entries and 4,613 graph nodes connected by 4,147 edges. Seventeen knowledge datasets, 18 additional SVGs and the fictional creation templates are included. The broader corpus is still in progress.
+The final Phase II release bundled 95 editions with 204,697 scripture and religious-literature records. The knowledge library has 4,185 entries and 4,613 graph nodes connected by 4,147 edges. Seventeen knowledge datasets, 18 additional SVGs and the fictional creation templates are included. The broader corpus is still in progress.
 
 The measured desktop SQLite index is 400,134,144 bytes. The 46 modular Android packs total 26,678,456 compressed bytes. Package sizes and versions are in the [Android pack index](ANDROID_PACK_INDEX.json). Native Room integration and device measurements are pending.
 

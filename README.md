@@ -36,3 +36,7 @@ Run `python resource-library/library.py ingest` to build the local SQLite databa
 - [Knowledge graph](knowledge-graph/)
 - [Android resource packs](documentation/ANDROID_RESOURCES.md)
 - [External source and permissions register](source-library/availability.json)
+
+## Phase III regional knowledge
+
+[Regional coverage, permissions and remaining scope](documentation/PHASE_III.md)

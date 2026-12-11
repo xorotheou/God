@@ -69,9 +69,18 @@ def execute(packs):
             ad = db.execute("SELECT id FROM records WHERE id = ?",
                             ("mythological-concept:ellis/the-speaker-series",)).fetchone()
             must(ad is None,"Publisher advertisement returned as mythology")
+            regional = library.context(db,"Hattusha",source="belief:ancient-religions/near-east")
+            must(regional and regional[0]["region"] == "Central Anatolia","Regional search lost geography")
+            community = library.context(db,"Haudenosaunee",source="belief:indigenous-religions/north-america")
+            must(community and community[0]["access"]["visibility"] == "metadata-only",
+                 "Community access policy missing in retrieval")
+            must(library.context(db,"Ikhnaton",source="egypt-breasted-1906-2"),
+                 "Historical Amarna witness not indexed")
             graph=knowledge.validate()
             must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)
+            must(knowledge.neighbors(db,"p3:divine-combat","shares-motif-with","conceptual-similarity"),
+                 "Phase III motif relationships missing")
             must(db.execute("PRAGMA foreign_key_check").fetchall()==[],"SQLite graph foreign keys")
             must(knowledge.neighbors(db,"myth:enoch-watchers","shares-motif-with","conceptual-similarity"),
                  "documented cross-cultural motif comparison")

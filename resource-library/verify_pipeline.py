@@ -87,6 +87,13 @@ def run(db, model, multilingual):
         matches = library.context(db, "acting without attachment", limit=3, source="gita-arnold", encoder=encoder)
         require(any("attachment" in row["excerpt"] for row in matches), "real ONNX semantic retrieval")
         output.update(semanticSearch="pass", testedVectorCount=generated)
+        regional_source = "belief:ancient-religions/mesopotamia"
+        regional_vectors = library.embed(db, encoder, source=regional_source)
+        regional = library.context(db, "descent through underworld gates",
+                                   source=regional_source, encoder=encoder, limit=3)
+        require(regional_vectors >= 8 and any(row["id"] == "p3:inanna-descent" for row in regional),
+                "regional semantic retrieval")
+        output.update(regionalSemanticSearch="pass", testedRegionalVectorCount=regional_vectors)
     if multilingual:
         encoder = library.Encoder(multilingual)
         generated = library.embed(db, encoder, source="tao-fu-yi")

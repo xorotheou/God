@@ -54,3 +54,7 @@ Grenfell and Hunt’s 1897 and 1904 printed editions are historical works in the
 The pinned Universal Dependencies Avestan-Old revision declares CC BY-SA 4.0 for the treebank and explicitly includes the text. The common raw CoNLL-U is bundled with Peter Dirix and Corpus Avesticum Berolinense credited. The two search datasets expose the Avestan and English fields under the original sentence identifiers.
 
 Pal’s 1884 collection and Har Narayana’s 1895 Māṇḍūkya are historical editions in the United States public domain. The unmodified scans preserve the original script and historical commentary. Their OCR is an aid for locating material; consult the scans for quotation. [Edition catalogue](editions.json)
+
+## Phase III Egyptian inscriptions
+
+The four 1906 Breasted volumes use public-domain historical printed editions in the United States. Their bundled OCR retains the original scan provenance and editorial scope. Compare historical English readings with the linked scan and modern scholarship. The ETCSL and museum references in the regional datasets are citations to external publications; their original digital texts and photographs are not bundled. [Edition catalogue](editions.json)

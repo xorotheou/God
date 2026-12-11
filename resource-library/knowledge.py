@@ -11,19 +11,38 @@ SOURCE = ROOT / "source-library/sources.json"
 ENTITY_TYPES = set("""religion denomination scripture passage deity myth legend superstition
 ritual symbol sacred-place historical-person philosophical-concept supernatural-entity
 religious-institution calendar festival sacred-object language source architecture
-sociological-concept psychological-concept legal-concept esoteric-tradition mythological-concept""".split())
+sociological-concept psychological-concept legal-concept esoteric-tradition mythological-concept civilization community tradition period site inscription artifact motif practice landscape oral-tradition script specialist political-institution""".split())
 RELATIONS = {"originated-from", "influenced-by", "associated-with", "appears-in",
              "interpreted-as", "symbolizes", "contradicts", "derived-from", "shares-motif-with",
              "historically-preceded", "belongs-to", "practised-by", "celebrated-on",
-             "located-in", "alternative-interpretation-of"}
+             "located-in", "alternative-interpretation-of", "worshipped-by", "documented-at", "documented-during",
+             "interacted-with", "syncretized-with", "reconstructed-from", "archaeologically-associated-with", "succeeded"}
 CONTEXT = {"primary-narrative", "historical-attestation", "scholarly-interpretation",
-           "community-description", "comparative-analysis", "documented-folklore"}
+           "community-description", "comparative-analysis", "documented-folklore", "archaeology",
+           "inscription", "primary-text", "oral-tradition", "colonial-account", "later-account",
+           "disputed-interpretation", "speculative-hypothesis", "modern-reconstruction"}
 EDGE_CLASSES = {"explicit-in-source", "documented-historical-influence", "conceptual-similarity",
                 "speculative-comparison", "scholarly-interpretation"}
 DATASETS = """mythology folklore superstition supernatural-entities sacred-symbolism
 ritual-anthropology sacred-places religious-architecture religious-calendars religious-philosophy
 sociology-of-religion psychology-of-religion modern-religious-movements sacred-languages
 esoteric-traditions religious-law source-library""".split()
+
+
+REGIONAL_ROOTS = ("ancient-religions", "indigenous-religions", "regional-religions")
+PHASE_III_DATASETS = ("prehistoric-religion", "historical-religious-movements",
+                      "comparative-cosmology", "comparative-pantheons", "historical-religious-institutions",
+                      "religious-timelines", "sacred-geography", "archaeological-evidence")
+
+
+def dataset_paths():
+    for name in (*DATASETS, *PHASE_III_DATASETS):
+        path = ROOT / name / "entries.jsonl"
+        if path.is_file():
+            yield name, path
+    for root in REGIONAL_ROOTS:
+        for path in sorted((ROOT / root).glob("*/entries.jsonl")):
+            yield path.parent.relative_to(ROOT).as_posix(), path
 
 
 def read_lines(path):
@@ -33,10 +52,8 @@ def read_lines(path):
 
 def inputs():
     sources = json.loads(SOURCE.read_bytes())
-    for name in DATASETS:
-        path = ROOT / name / "entries.jsonl"
-        if path.exists():
-            yield name, path, read_lines(path), sources
+    for name, path in dataset_paths():
+        yield name, path, read_lines(path), sources
 
 
 def validate():
@@ -63,8 +80,7 @@ def validate():
     edition_passages = {}
     catalogue_assets = json.loads((ROOT/"visual-assets/manifest.json").read_bytes())
     assets = {asset["id"] for asset in catalogue_assets["assets"]}
-    supplemental = ROOT/"visual-assets/phase2/manifest.json"
-    if supplemental.exists():
+    for supplemental in sorted((ROOT / "visual-assets").glob("phase*/manifest.json")):
         from hashlib import file_digest
         import xml.etree.ElementTree as ET
         added = json.loads(supplemental.read_bytes())
@@ -112,6 +128,22 @@ def validate():
                 raise ValueError(f"Missing factual/fictional label or data revision: {key}")
             if set(entry.get("assets", [])) - assets:
                 raise ValueError(f"Broken asset link: {key}")
+            if dataset not in DATASETS:
+                policy = entry.get("access", {})
+                if (policy.get("visibility") not in {"public", "metadata-only"}
+                    or not all(policy.get(k) for k in ("reuse", "seasonality", "siteSensitivity"))
+                    or not all(entry.get(k) for k in ("region", "traditionStatus", "limitations"))
+                    or entry.get("confidence") not in {"high", "moderate", "low"}):
+                    raise ValueError(f"Missing Phase III evidence or access classification: {key}")
+                if entry["traditionStatus"] not in {"historical", "living", "extinct", "reconstructed"}:
+                    raise ValueError(f"Unknown tradition status: {key}")
+                if "timeRange" in entry:
+                    dates = entry["timeRange"]
+                    if (type(dates.get("startYear")) is not int or type(dates.get("endYear")) is not int
+                        or dates["startYear"] > dates["endYear"] or not dates.get("precision")):
+                        raise ValueError(f"Invalid historical date range: {key}")
+                if policy["visibility"] == "metadata-only" and any(k in entry for k in ("coordinates", "narrative")):
+                    raise ValueError(f"Sensitive material in metadata-only entry: {key}")
             references(entry.get("citations"), key)
             nodes.add(key)
             totals[dataset] += 1
@@ -123,7 +155,7 @@ def validate():
             raise ValueError(f"Duplicate ID or broken edge: {key}")
         if edge["relation"] not in RELATIONS or edge["classification"] not in EDGE_CLASSES:
             raise ValueError(f"Invalid relationship: {key}")
-        if edge["relation"] in {"influenced-by", "originated-from", "historically-preceded"} and edge["classification"] in {"conceptual-similarity", "speculative-comparison"}:
+        if edge["relation"] in {"influenced-by", "originated-from", "historically-preceded", "interacted-with", "syncretized-with", "succeeded"} and edge["classification"] in {"conceptual-similarity", "speculative-comparison"}:
             raise ValueError(f"Historical predicate given speculative support: {key}")
         if edge["relation"] == "shares-motif-with" and edge["classification"] != "conceptual-similarity":
             raise ValueError(f"Motif comparison must identify conceptual similarity: {key}")

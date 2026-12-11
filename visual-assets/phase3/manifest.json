@@ -1,0 +1,38 @@
+[
+  {
+    "id": "phase3/terraced-temple",
+    "path": "visual-assets/phase3/terraced-temple.svg",
+    "alt": "A schematic stepped temple platform with a central stair, drawn in ivory and gold.",
+    "width": 640,
+    "height": 360,
+    "licence": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "provenance": "Original GOD Phase III editorial diagram",
+    "usage": "Schematic editorial illustration; not a measured site reconstruction.",
+    "sha256": "a545306d86a1528dd6afc39da51ba77a5435b25a5bca708aa9aa90260d634381"
+  },
+  {
+    "id": "phase3/river-temple-axis",
+    "path": "visual-assets/phase3/river-temple-axis.svg",
+    "alt": "A schematic approach to a temple, from a river landing through courts to a sanctuary.",
+    "width": 640,
+    "height": 360,
+    "licence": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "provenance": "Original GOD Phase III editorial diagram",
+    "usage": "Schematic editorial illustration; not a measured site reconstruction.",
+    "sha256": "4aaadf5c976df4714351aa81273dd31db7c01f5e955130f3ea22666e50fc9433"
+  },
+  {
+    "id": "phase3/stone-enclosure",
+    "path": "visual-assets/phase3/stone-enclosure.svg",
+    "alt": "A schematic oval of early Neolithic pillars with two larger pillars in the middle.",
+    "width": 640,
+    "height": 360,
+    "licence": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "provenance": "Original GOD Phase III editorial diagram",
+    "usage": "Schematic editorial illustration; not a measured site reconstruction.",
+    "sha256": "3f7cf9fdba9cb46af7d6c54a0bdef1e359a32c7660b4dcd4efe7b0beb1ecee35"
+  }
+]
