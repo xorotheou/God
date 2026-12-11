@@ -503,13 +503,13 @@
     },
     {
       "id": "belief-religious-timelines",
-      "version": "0956f493f26882b339b86b338ef458c76c614f7c488bf51ceb3ffca970878565",
-      "sha256": "480a3bbf998086210e1cc70f8048ffa069031e1534df45f292a6380026883b3d",
-      "bytes": 1453,
-      "expandedBytes": 1953,
-      "decodedDatasetBytes": 1568,
+      "version": "36cc7805b7c0f4262aa3d6491b7be5307d0e8abe77964746d9000f9021551116",
+      "sha256": "e03a55d595a5cf0f77f3aa7e34b42f2233fc7f5e8ecc8603e5302510aaf9187b",
+      "bytes": 4897,
+      "expandedBytes": 25763,
+      "decodedDatasetBytes": 25375,
       "payloadFiles": 2,
-      "file": "belief-religious-timelines-0956f493f26882b3.zip"
+      "file": "belief-religious-timelines-36cc7805b7c0f426.zip"
     },
     {
       "id": "belief-sacred-geography",
@@ -703,13 +703,13 @@
     },
     {
       "id": "belief-graph",
-      "version": "54093cfce0ff6488839edb390155b467408967ef2c4445ff93f7e90c2c04be2f",
-      "sha256": "919dfd793e1a70bf2915e0ba29c81a2dd4a0da1d0761b5a3b76fdb36a33198e9",
-      "bytes": 100654,
-      "expandedBytes": 1921930,
-      "decodedDatasetBytes": 1921424,
+      "version": "0bd755e1d1da204fa6dab9d0632828401f48bf74286bcfe9a7cc4119e06390a9",
+      "sha256": "a0367c65600f74f0fc46ae3e6bd86d89f8e26c7db288325fe839cdc889bbf1a5",
+      "bytes": 101653,
+      "expandedBytes": 1928186,
+      "decodedDatasetBytes": 1927680,
       "payloadFiles": 3,
-      "file": "belief-graph-54093cfce0ff6488.zip"
+      "file": "belief-graph-0bd755e1d1da204f.zip"
     },
     {
       "id": "art-phase2",
@@ -732,7 +732,7 @@
       "file": "art-phase3-63af8e25838a4a6d.zip"
     }
   ],
-  "compressedBytes": 28521266,
-  "expandedBytes": 35864069,
-  "decodedDatasetBytes": 181995076
+  "compressedBytes": 28525709,
+  "expandedBytes": 35894135,
+  "decodedDatasetBytes": 182025139
 }
