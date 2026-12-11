@@ -473,13 +473,13 @@
     },
     {
       "id": "belief-comparative-cosmology",
-      "version": "ca6793ce9ce81e19718302d5dcd6d0182200c8243b95016dfca0ab6282936e2b",
-      "sha256": "0e2fa348d41359d71a3d9dd6ef4963bf7fa2d306358ec50684342578121a1219",
-      "bytes": 2008,
-      "expandedBytes": 4895,
-      "decodedDatasetBytes": 4504,
+      "version": "98822c126ab1f239cfe974eefb61b7504b2130ef80448de0a55ff4f7edda0402",
+      "sha256": "d80f0fed927abea988078bd6b4c07305df3a92a3a445431b289d38b18adbc4fd",
+      "bytes": 3774,
+      "expandedBytes": 10768,
+      "decodedDatasetBytes": 10377,
       "payloadFiles": 2,
-      "file": "belief-comparative-cosmology-ca6793ce9ce81e19.zip"
+      "file": "belief-comparative-cosmology-98822c126ab1f239.zip"
     },
     {
       "id": "belief-comparative-pantheons",
@@ -553,13 +553,13 @@
     },
     {
       "id": "belief-ancient-religions-europe",
-      "version": "6f593012aa87de70de2752b736bf43190f82b82150d1c9150e56b72e8616550c",
-      "sha256": "49479f492a8c2872dc3469b4d50f351e1109c9d0de99d6346f07df7c3fa8f3ca",
-      "bytes": 2397,
-      "expandedBytes": 7518,
-      "decodedDatasetBytes": 7121,
+      "version": "ecb0ed7418691b76c2c6e6a004598fb4bd165991da61b429fb9eaf2f65bbb534",
+      "sha256": "65bdb2d72372ea64ef013649dd1b63f1303ce201af1be275d80f183c37d4c154",
+      "bytes": 2951,
+      "expandedBytes": 9116,
+      "decodedDatasetBytes": 8719,
       "payloadFiles": 2,
-      "file": "belief-ancient-religions-europe-6f593012aa87de70.zip"
+      "file": "belief-ancient-religions-europe-ecb0ed7418691b76.zip"
     },
     {
       "id": "belief-ancient-religions-mesoamerica",
@@ -583,13 +583,13 @@
     },
     {
       "id": "belief-ancient-religions-near-east",
-      "version": "571b863748806353cda762c652495e888cdd3c6422db9197c7125526e2c7fca4",
-      "sha256": "71432851d0fbc6c6425e1f40adc3c616513d4c731807e4355a7d79fde3386a28",
-      "bytes": 4250,
-      "expandedBytes": 16717,
-      "decodedDatasetBytes": 16313,
+      "version": "ca4b4c0d419ab48f5db1cbb68ffa3e1e1480bd3bcaf689d6b18e34a812201298",
+      "sha256": "06c72e325b39be09b070064634b2edf2ef916a0f910be05ea02a36f6b0e92094",
+      "bytes": 4722,
+      "expandedBytes": 18465,
+      "decodedDatasetBytes": 18061,
       "payloadFiles": 2,
-      "file": "belief-ancient-religions-near-east-571b863748806353.zip"
+      "file": "belief-ancient-religions-near-east-ca4b4c0d419ab48f.zip"
     },
     {
       "id": "belief-ancient-religions-south-america",
@@ -663,13 +663,13 @@
     },
     {
       "id": "belief-regional-religions-east-asia",
-      "version": "d2ab1b0d83664efd00ac8a8299e906903b0f9d613631c81dbb036b1341c8c051",
-      "sha256": "2400fb65a096b3c05f4e61bb761c856bf719f2d38cc00082279ab5271deff65a",
-      "bytes": 2105,
-      "expandedBytes": 4848,
-      "decodedDatasetBytes": 4443,
+      "version": "f167f9fb33d0e838968bb3eb62fb3f69d1cd866dc4a47ff0e0280af866d2551d",
+      "sha256": "2e39acb4a7c1af1de8734c9e4c9c2aa45dc025cb56a9554bbbe0ebb2842853c3",
+      "bytes": 2718,
+      "expandedBytes": 6534,
+      "decodedDatasetBytes": 6129,
       "payloadFiles": 2,
-      "file": "belief-regional-religions-east-asia-d2ab1b0d83664efd.zip"
+      "file": "belief-regional-religions-east-asia-f167f9fb33d0e838.zip"
     },
     {
       "id": "belief-regional-religions-siberia",
@@ -703,13 +703,13 @@
     },
     {
       "id": "belief-graph",
-      "version": "0bd755e1d1da204fa6dab9d0632828401f48bf74286bcfe9a7cc4119e06390a9",
-      "sha256": "a0367c65600f74f0fc46ae3e6bd86d89f8e26c7db288325fe839cdc889bbf1a5",
-      "bytes": 101653,
-      "expandedBytes": 1928186,
-      "decodedDatasetBytes": 1927680,
+      "version": "b5a461b4767d1b7c6d4616f2f204d21f03ff79e7754bbd69a226f9eedce57072",
+      "sha256": "d1297ef544ab57e954b1fc44c52fd62a3b4b9ec6a8f877c666d53d54d66f50e1",
+      "bytes": 102182,
+      "expandedBytes": 1930964,
+      "decodedDatasetBytes": 1930458,
       "payloadFiles": 3,
-      "file": "belief-graph-0bd755e1d1da204f.zip"
+      "file": "belief-graph-b5a461b4767d1b7c.zip"
     },
     {
       "id": "art-phase2",
@@ -732,7 +732,7 @@
       "file": "art-phase3-63af8e25838a4a6d.zip"
     }
   ],
-  "compressedBytes": 28525709,
-  "expandedBytes": 35894135,
-  "decodedDatasetBytes": 182025139
+  "compressedBytes": 28529643,
+  "expandedBytes": 35907818,
+  "decodedDatasetBytes": 182038822
 }

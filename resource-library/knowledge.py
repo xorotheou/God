@@ -195,6 +195,50 @@ def neighbors(db, node, relation=None, classification=None):
     return [json.loads(row[0]) for row in rows]
 
 
+def compare_motifs(db, first, second):
+    """Return motif nodes independently linked to both witnesses, with cited evidence."""
+    if first == second:
+        raise ValueError("Choose two distinct witness IDs")
+    witnesses = db.execute("SELECT id, payload FROM belief_nodes WHERE id IN (?, ?)", (first, second))
+    by_id = {key: json.loads(payload) for key, payload in witnesses}
+    if set(by_id) != {first, second}:
+        raise ValueError("One or both witness IDs are absent from this index")
+    rows = db.execute("""
+        WITH links AS (
+            SELECT subject AS witness, object AS motif, payload FROM belief_edges
+            WHERE relation = 'shares-motif-with' AND classification = 'conceptual-similarity'
+            UNION ALL
+            SELECT object AS witness, subject AS motif, payload FROM belief_edges
+            WHERE relation = 'shares-motif-with' AND classification = 'conceptual-similarity'
+        )
+        SELECT nodes.payload, a.payload, b.payload
+        FROM links a
+        JOIN links b ON a.motif = b.motif
+        JOIN belief_nodes nodes ON nodes.id = a.motif AND nodes.type = 'motif'
+        WHERE a.witness = ? AND b.witness = ?
+        ORDER BY nodes.id, a.payload, b.payload
+    """, (first, second))
+    matches = {}
+    for motif_text, first_edge, second_edge in rows:
+        motif = json.loads(motif_text)
+        match = matches.setdefault(motif["id"], {"motif": motif, "witnessLinks": {first: {}, second: {}}})
+        for key, raw in ((first, first_edge), (second, second_edge)):
+            edge = json.loads(raw)
+            match["witnessLinks"][key][edge["id"]] = edge
+    for match in matches.values():
+        match["witnessLinks"] = {key: list(edges.values()) for key, edges in match["witnessLinks"].items()}
+    sources = {}
+    for entry in [*by_id.values(), *(m["motif"] for m in matches.values()),
+                  *(edge for match in matches.values() for edges in match["witnessLinks"].values() for edge in edges)]:
+        for citation in entry.get("citations", ()):
+            key = citation["source"]
+            if key not in sources:
+                found = db.execute("SELECT payload FROM belief_nodes WHERE id = ? AND type = 'source'", (key,)).fetchone()
+                if found:
+                    sources[key] = json.loads(found[0])
+    return {"witnesses": [by_id[first], by_id[second]], "sharedMotifs": list(matches.values()), "sources": sources}
+
+
 def timeline(db, *, dataset=None, region=None, from_year=None, to_year=None,
              evidence=None, visibility=None, limit=100, installed_pack=False):
     """Return research records whose documented date ranges overlap the query."""
@@ -238,6 +282,9 @@ def main():
     query.add_argument("id")
     query.add_argument("--relation", choices=sorted(RELATIONS))
     query.add_argument("--classification", choices=sorted(EDGE_CLASSES))
+    compare = commands.add_parser("compare-motifs", help="Compare two witnesses using shared motif links")
+    compare.add_argument("first")
+    compare.add_argument("second")
     chronological = commands.add_parser("timeline", help="Filter dated research records")
     chronological.add_argument("--dataset")
     chronological.add_argument("--region")
@@ -257,6 +304,11 @@ def main():
                 index(db)
                 result={"nodes":db.execute("SELECT COUNT(*) FROM belief_nodes").fetchone()[0],
                         "edges":db.execute("SELECT COUNT(*) FROM belief_edges").fetchone()[0]}
+            elif args.action == "compare-motifs":
+                try:
+                    result = compare_motifs(db, args.first, args.second)
+                except ValueError as error:
+                    parser.error(str(error))
             elif args.action == "timeline":
                 try:
                     result = timeline(db, dataset=args.dataset, region=args.region, from_year=args.from_year,

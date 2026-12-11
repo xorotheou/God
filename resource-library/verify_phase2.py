@@ -90,6 +90,16 @@ def execute(packs):
             graph=knowledge.validate()
             must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)
+            flood = knowledge.compare_motifs(db,"p3:eridu-flood","p3:genesis-flood")
+            must([match["motif"]["id"] for match in flood["sharedMotifs"]] == ["p3:flood-motif"]
+                 and flood["sources"]["source:web-classic"]["url"].startswith("https://"),
+                 "Flood comparison lacks a shared motif or resolved source")
+            gates = knowledge.compare_motifs(db,"p3:kojiki-yomi","p3:inanna-descent")
+            must([match["motif"]["id"] for match in gates["sharedMotifs"]] == ["p3:realm-boundary"],
+                 "Underworld comparison failed")
+            must(not knowledge.compare_motifs(db,"p3:kojiki-yomi","p3:ymir-body")["sharedMotifs"],
+                 "Independent witnesses returned a false shared motif")
+
             timeline = knowledge.timeline(db, from_year=-1350, to_year=-1340,
                                           dataset="religious-timelines", region="Middle and Upper Egypt",
                                           evidence="inscription", visibility="public")

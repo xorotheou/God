@@ -3329,17 +3329,17 @@
   },
   "phaseIII": {
     "status": "in-progress",
-    "knowledgeRecordsAdded": 118,
+    "knowledgeRecordsAdded": 123,
     "recordTypesAdded": {
       "site": 24,
       "tradition": 39,
       "community": 8,
-      "motif": 3,
+      "motif": 5,
       "deity": 14,
       "religious-institution": 1,
       "period": 16,
       "inscription": 5,
-      "myth": 7,
+      "myth": 10,
       "practice": 1
     },
     "metadataOnlyRecordsAdded": 18,
@@ -3348,17 +3348,17 @@
     "newPrimaryEditionCount": 12,
     "newPrimaryEditionPassages": 7147,
     "originalDiagrams": 3,
-    "regionalAndThematicRelationshipsAdded": 59,
+    "regionalAndThematicRelationshipsAdded": 65,
     "newEditionProvenanceRelationshipsAdded": 12,
     "phaseIIIJsonSchemaValidation": {
-      "validated": 118,
+      "validated": 123,
       "errors": 0
     },
     "validatedPipeline": {
       "ingestion": "pass",
       "unchangedImport": "pass",
-      "indexedRecords": 216553,
-      "sqliteWithFtsAndGraphBytes": 424615936,
+      "indexedRecords": 216558,
+      "sqliteWithFtsAndGraphBytes": 424648704,
       "keywordRetrieval": "pass",
       "passageAndAng": "pass",
       "ragContextLabeling": "pass",
@@ -3387,7 +3387,7 @@
           "source-library": 113,
           "prehistoric-religion": 4,
           "historical-religious-movements": 6,
-          "comparative-cosmology": 3,
+          "comparative-cosmology": 5,
           "comparative-pantheons": 14,
           "historical-religious-institutions": 1,
           "religious-timelines": 16,
@@ -3395,10 +3395,10 @@
           "archaeological-evidence": 1,
           "ancient-religions/cyprus": 2,
           "ancient-religions/egypt": 7,
-          "ancient-religions/europe": 5,
+          "ancient-religions/europe": 6,
           "ancient-religions/mesoamerica": 5,
           "ancient-religions/mesopotamia": 14,
-          "ancient-religions/near-east": 11,
+          "ancient-religions/near-east": 12,
           "ancient-religions/south-america": 6,
           "indigenous-religions/africa": 5,
           "indigenous-religions/caribbean": 1,
@@ -3406,14 +3406,14 @@
           "indigenous-religions/oceania": 4,
           "indigenous-religions/south-america": 1,
           "regional-religions/central-asia": 2,
-          "regional-religions/east-asia": 3,
+          "regional-religions/east-asia": 4,
           "regional-religions/siberia": 1,
           "regional-religions/south-asia": 2,
           "regional-religions/southeast-asia": 2
         },
-        "entries": 4315,
-        "nodes": 4821,
-        "edges": 4218,
+        "entries": 4320,
+        "nodes": 4826,
+        "edges": 4224,
         "sources": 506
       }
     },
@@ -3437,11 +3437,11 @@
     },
     "android": {
       "format": 1,
-      "compressedBytes": 28525709,
-      "expandedBytes": 35894135,
-      "decodedDatasetBytes": 182025139,
-      "commit": "a770d26667a015f62d9f27193f8799cbbcdee8b8",
-      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/a770d26667a015f62d9f27193f8799cbbcdee8b8/index.json",
+      "compressedBytes": 28529643,
+      "expandedBytes": 35907818,
+      "decodedDatasetBytes": 182038822,
+      "commit": "cddd60dc8ff92eb6588ab3d830c71c51a2eca147",
+      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/cddd60dc8ff92eb6588ab3d830c71c51a2eca147/index.json",
       "verifiedPublicDownloads": 73,
       "installer": {
         "publicInstalls": 3,
@@ -3468,6 +3468,11 @@
       "localGraphOverlapEvidenceAndRegion": "pass",
       "installedPackOverlapAndVisibility": "pass",
       "installedBytes": 99105
+    },
+    "motifComparison": {
+      "witnessPairQueries": "pass",
+      "citationResolution": "pass",
+      "unrelatedPairReturnsEmpty": "pass"
     }
   }
 }

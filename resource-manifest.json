@@ -43,8 +43,8 @@
     },
     {
       "path": "ancient-religions/europe/entries.jsonl",
-      "bytes": 4655,
-      "sha256": "d3739499a89dbc9865ba19ed953e05e7218aca6ddff8a4b77c434ef32d78ea52"
+      "bytes": 5693,
+      "sha256": "948282e694f7cb6af2366904ac95a4c03868b965d70de968a6448d66e70eec25"
     },
     {
       "path": "ancient-religions/mesoamerica/entries.jsonl",
@@ -58,8 +58,8 @@
     },
     {
       "path": "ancient-religions/near-east/entries.jsonl",
-      "bytes": 10536,
-      "sha256": "fb5c7cdb4b2829b832970a8a9e73d05338e7e23b56ed95cc49aed0b478ebf349"
+      "bytes": 11800,
+      "sha256": "f6ecb3150c682cb8d584a6c2a0a58b13365f6ebf7c51b4b0847a78e8bf8bc94d"
     },
     {
       "path": "ancient-religions/south-america/entries.jsonl",
@@ -73,8 +73,8 @@
     },
     {
       "path": "comparative-cosmology/entries.jsonl",
-      "bytes": 2803,
-      "sha256": "9ce19fadb020af15c462508c00347e740d4557803fa7935d696dcfa1942c7d10"
+      "bytes": 5592,
+      "sha256": "672fb42ee7e6b28171690adcfa1226afb472a234b5492359369517323e984bd2"
     },
     {
       "path": "comparative-pantheons/entries.jsonl",
@@ -113,13 +113,13 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 29865,
-      "sha256": "c39738ed8f5bdd085c72cb7b7f6e35c499ec0a748f2c4f91927f5cd0a2827c3a"
+      "bytes": 29867,
+      "sha256": "58354a1426571e5bc683937ee08a830ba866e63aa182709fbc484e14370d8745"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
       "bytes": 3056,
-      "sha256": "f462f3b2eb649a57e9bc10b1e0ce601eed23abaf3e4b93b3842fb442fbdb8b8c"
+      "sha256": "dd8e80883ed613225d3eb98b339a5a0828c86a8ad036ecf770f37d51f7a2bfc0"
     },
     {
       "path": "documentation/PHASE_II.md",
@@ -128,13 +128,13 @@
     },
     {
       "path": "documentation/PHASE_III.md",
-      "bytes": 7141,
-      "sha256": "f8d5ab1f335bd76769cea6a3c2f171f9b81b7bbb975981c6dcdd4458c2bc7601"
+      "bytes": 7700,
+      "sha256": "21ff01193da347f501d66a1438cefeb217a6633b5e73313aecc8ba68e061dad7"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 8109,
-      "sha256": "cbcae9a3e64d54b2a7b65c916b043e5f48ae53f73050b092c1a865db8ce7b7dd"
+      "sha256": "a5e3b11f3f05de72c034c42c539a885d93ccacd2236d69b8dbfd82867d5848ab"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -313,13 +313,13 @@
     },
     {
       "path": "knowledge-graph/README.md",
-      "bytes": 2046,
-      "sha256": "8c51a5493b1e93653a2a79bd99f6a60bbb3994d9ca4734a5ff93de8ee96ba99c"
+      "bytes": 2602,
+      "sha256": "f40a3a2fccdc9480566eb97efdc2070f348586d07f138f75b3bc085bc5160cec"
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1624762,
-      "sha256": "55262b4def59f7d7e0901790d09e7803feb45ee1e425c47b64dc9ffa2a1f1b42"
+      "bytes": 1627540,
+      "sha256": "f70058ac9165f6f873dc5778478fb80644a88be56857d149ec62c3446efdb392"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -443,8 +443,8 @@
     },
     {
       "path": "regional-religions/east-asia/entries.jsonl",
-      "bytes": 2953,
-      "sha256": "2966f13bfc4f4d8d753e5b9ef94025a94b544fa36657b6923fd66aa821f99df0"
+      "bytes": 4018,
+      "sha256": "aff6d8bdc37227dec849c46aec411b3c4946023c856b033e634582233e0959c9"
     },
     {
       "path": "regional-religions/siberia/entries.jsonl",
@@ -528,8 +528,8 @@
     },
     {
       "path": "resource-library/knowledge.py",
-      "bytes": 15950,
-      "sha256": "6e6c2d4ed1c4f607c1a11228e6e9ceb67c13bffbc19a28bba68930cd977f04e8"
+      "bytes": 18790,
+      "sha256": "025787a9f059231a175d95ea47a62d42f44295f3245ea4609d1f3265b8ebc5fc"
     },
     {
       "path": "resource-library/library.py",
@@ -583,8 +583,8 @@
     },
     {
       "path": "resource-library/verify_phase2.py",
-      "bytes": 10085,
-      "sha256": "ca4aa34dd59c59f11aaabce31c2002d622aa13f491ab46fc2dbaec04d4d3fe18"
+      "bytes": 10843,
+      "sha256": "fa63e5cd0bc7b5955a308adf0613e931620aa0130ac21f4bb949fa60602916df"
     },
     {
       "path": "resource-library/verify_pipeline.py",

@@ -44,3 +44,7 @@ The new knowledge entries cover Elam, Urartu, Lycia, Phrygia, Thracian and Scyth
 ## Chronology and evidence queries
 
 Fifteen dated research records connect existing records to approximate evidence windows, including Sumerian city traditions, Aten reform, Shang royal divination, Classic Maya, Inca, Ryūkyū and public Hawaiian history. A date window is scoped to the described evidence. It does not set the beginning or end of a culture. The chronology preserves evidence classification, provenance, uncertainty, geographic context and access policy. The timeline CLI can query either the local knowledge graph or an installed pack database using date overlap, dataset, region, evidence and visibility. Community metadata omits coordinates.
+
+## Comparative motif queries
+
+Three paired examples now have documented motif links and a reproducible query. Flood survival connects the Eridu and Genesis witnesses with a separately cited Deucalion and Pyrrha comparison. Passage between the living and the dead links the Sumerian descent and the Kojiki Yomi episode. The body and cosmos comparison links the Rigvedic Puruṣa hymn and the Norse verse about Ymir. The query returns the witness-specific evidence and source citations. These links support literary comparison without asserting common origin.

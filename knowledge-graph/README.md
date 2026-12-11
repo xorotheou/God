@@ -13,3 +13,7 @@ Regional datasets use `p3:` IDs and cite stable source IDs. Relationships point 
 After indexing, use `python resource-library/knowledge.py --db god-knowledge.sqlite timeline --from-year -1400 --to-year -1300`. Add dataset, region, evidence or visibility filters as needed. Date ranges use signed historical year numbers, with negative values for BCE. Results include any documented date window overlapping the inclusive query bounds. The source citation, access policy and precision accompany each record. Date windows describe the selected evidence and leave sites or traditions undated when appropriate.
 
 The same command supports `--installed-pack` against the `library.sqlite` in an installed pack. For that mode, the optional dataset filter uses the pack ID. The chronology pack ID is `belief-religious-timelines`.
+
+## Compare two textual witnesses
+
+Run `python resource-library/knowledge.py --db god-knowledge.sqlite compare-motifs p3:eridu-flood p3:genesis-flood` after indexing. The command returns each witness, their explicitly shared motif nodes, separately cited relationships for each witness, and the matching source records. Empty results mean no shared motif is currently recorded for that pair. The query draws only on `shares-motif-with` relationships classified as conceptual similarity. It does not infer a line of transmission or a historical connection.
