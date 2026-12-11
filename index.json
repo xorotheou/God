@@ -242,6 +242,16 @@
       "file": "scripture-sikh-historical-literature-dda8a964c5f63742.zip"
     },
     {
+      "id": "scripture-southeast-asian-epigraphic-literature",
+      "version": "a64146934e54a661dd6cdb33992893d0ac6b329d8b8bd9dc07f981e440cd7a1d",
+      "sha256": "c688d67684eb2f5b76d299d93f31cb948053577646ee40828c326e0530baa7ba",
+      "bytes": 1266496,
+      "expandedBytes": 1268462,
+      "decodedDatasetBytes": 5006272,
+      "payloadFiles": 3,
+      "file": "scripture-southeast-asian-epigraphic-literature-a64146934e54a661.zip"
+    },
+    {
       "id": "scripture-tao-te-ching",
       "version": "3acad928502c2d848a7b5319933af43ca21a62cf91562fecd8e8f044e82d7c7e",
       "sha256": "0d13c17e815d07402dd9f30aabe80b18663ab60ba7b4c8018094fcbd1b605ed0",
@@ -443,23 +453,23 @@
     },
     {
       "id": "belief-source-library",
-      "version": "567bd9a3a3bcb9607cbae3473a1ac1a770764b3149ba4c6daaf89ef145c6cc0b",
-      "sha256": "499ba64487d9b7fa0e9f0d04e791a5f324fef98536deed0751607ffca7174aaa",
-      "bytes": 22695,
-      "expandedBytes": 142329,
-      "decodedDatasetBytes": 141950,
+      "version": "632da3d4e1ee7cd63ba9148af10bb3d001e1aec2d1939bab1821270e7c126e97",
+      "sha256": "18220d675a192134b3cce93a31c0bcd53c22f9f2ff19c708a939eb87bbd2b38e",
+      "bytes": 23407,
+      "expandedBytes": 145899,
+      "decodedDatasetBytes": 145520,
       "payloadFiles": 2,
-      "file": "belief-source-library-567bd9a3a3bcb960.zip"
+      "file": "belief-source-library-632da3d4e1ee7cd6.zip"
     },
     {
       "id": "belief-prehistoric-religion",
-      "version": "0fa432f42efacc57bce5bf290e0e15cbec011d0553a73184961c7cec41c29cee",
-      "sha256": "735482dea3bb9a3dc5c0ca3501b1db79b44e647e6da04ea9055294a40a721a4c",
-      "bytes": 2054,
-      "expandedBytes": 6158,
-      "decodedDatasetBytes": 5769,
+      "version": "aa52bde45ba6c3330e78ec4678df06aaaea14cb6d858d7dac89348b5b6853394",
+      "sha256": "234148c7937e105afed87bcfd7632ef3022a902dbe05a16eb26a3bbde6a534d4",
+      "bytes": 2369,
+      "expandedBytes": 7294,
+      "decodedDatasetBytes": 6905,
       "payloadFiles": 2,
-      "file": "belief-prehistoric-religion-0fa432f42efacc57.zip"
+      "file": "belief-prehistoric-religion-aa52bde45ba6c333.zip"
     },
     {
       "id": "belief-historical-religious-movements",
@@ -523,23 +533,23 @@
     },
     {
       "id": "belief-archaeological-evidence",
-      "version": "1319548a4c8da5f31070847734d3d14355046d561ba89bd299cd7f1ec9df1ea5",
-      "sha256": "1cb719531c409b6a77c554556bd54f5e4eac5dbbd7c74363614693ba414cebd0",
-      "bytes": 1439,
-      "expandedBytes": 1814,
-      "decodedDatasetBytes": 1421,
+      "version": "1d737580f61833eaad90e8bef100d353533a7dc25e9832d705d99c2f2c7d6d98",
+      "sha256": "7ae709276d3b21e0e8787a1be143afda3b5c9f3874da1d2b639ba9aad443bb6a",
+      "bytes": 8531,
+      "expandedBytes": 64806,
+      "decodedDatasetBytes": 64409,
       "payloadFiles": 2,
-      "file": "belief-archaeological-evidence-1319548a4c8da5f3.zip"
+      "file": "belief-archaeological-evidence-1d737580f61833ea.zip"
     },
     {
       "id": "belief-ancient-religions-cyprus",
-      "version": "78d436eb6b7e804ea80b06d64ecdd6d4bf8b903f1c681aa3a6c6469332bf583f",
-      "sha256": "65fac3e00d6039054a043c1b2dae0663993d79a6fbe3ffbc00c3c5e5fa0bf8ae",
-      "bytes": 1688,
-      "expandedBytes": 3220,
-      "decodedDatasetBytes": 2824,
+      "version": "04a46ce0ceef71c812117833118cb28b761828345225d84d777e994191f8fd9b",
+      "sha256": "11d8d528adf2c1d3dca14bafd8f1c6941d66bbb1f6a7d7bea054b4aa46990ee4",
+      "bytes": 1959,
+      "expandedBytes": 4082,
+      "decodedDatasetBytes": 3685,
       "payloadFiles": 2,
-      "file": "belief-ancient-religions-cyprus-78d436eb6b7e804e.zip"
+      "file": "belief-ancient-religions-cyprus-04a46ce0ceef71c8.zip"
     },
     {
       "id": "belief-ancient-religions-egypt",
@@ -563,13 +573,13 @@
     },
     {
       "id": "belief-ancient-religions-mesoamerica",
-      "version": "89e74e71e6ba2199fef5e04ce48ee1561cd8ff5317d43763b9e4c9dc6b6bd71c",
-      "sha256": "9618a7642e85ef894aa34f56948c235a8950e8f137e5adae5489a299a61fd39d",
-      "bytes": 2584,
-      "expandedBytes": 7837,
-      "decodedDatasetBytes": 7430,
+      "version": "7b7cb7948ed6edbbf2c77e0987f7f7193c1e5eca10d89d91f023b29e26dfbbed",
+      "sha256": "cd762756b9663b19ecfb317430e141fc13289fcc5833dc2fa340b6c52cef183c",
+      "bytes": 2856,
+      "expandedBytes": 8699,
+      "decodedDatasetBytes": 8292,
       "payloadFiles": 2,
-      "file": "belief-ancient-religions-mesoamerica-89e74e71e6ba2199.zip"
+      "file": "belief-ancient-religions-mesoamerica-7b7cb7948ed6edbb.zip"
     },
     {
       "id": "belief-ancient-religions-mesopotamia",
@@ -583,23 +593,23 @@
     },
     {
       "id": "belief-ancient-religions-near-east",
-      "version": "ca4b4c0d419ab48f5db1cbb68ffa3e1e1480bd3bcaf689d6b18e34a812201298",
-      "sha256": "06c72e325b39be09b070064634b2edf2ef916a0f910be05ea02a36f6b0e92094",
-      "bytes": 4722,
-      "expandedBytes": 18465,
-      "decodedDatasetBytes": 18061,
+      "version": "cc3adc5e14cfd535798a565dd4bd39da42ae403915e2c8ded51331d71a8578e4",
+      "sha256": "48194ebbdfe2e4e1c0dbe2a2651c1e04c605c601db75208a3c33a69b551f8918",
+      "bytes": 5002,
+      "expandedBytes": 19599,
+      "decodedDatasetBytes": 19195,
       "payloadFiles": 2,
-      "file": "belief-ancient-religions-near-east-ca4b4c0d419ab48f.zip"
+      "file": "belief-ancient-religions-near-east-cc3adc5e14cfd535.zip"
     },
     {
       "id": "belief-ancient-religions-south-america",
-      "version": "7aa09c9b0550257cda36e01940647e263e0bf4003241f756054976edc4cf8cfc",
-      "sha256": "3797fb2186dbf0334563ce73081172aae28e2995e0f7687ffa6eb5b35394ffc7",
-      "bytes": 2821,
-      "expandedBytes": 9228,
-      "decodedDatasetBytes": 8817,
+      "version": "408510b7964e3e7a558a0eb03eaa13ea600a0988ec5d8d8cb8d7e9b21583131d",
+      "sha256": "6b171b19a88841c3fa981c6df2e17f84b9a3a7957bd73b2b320d300f35c5aa62",
+      "bytes": 3129,
+      "expandedBytes": 10364,
+      "decodedDatasetBytes": 9953,
       "payloadFiles": 2,
-      "file": "belief-ancient-religions-south-america-7aa09c9b0550257c.zip"
+      "file": "belief-ancient-religions-south-america-408510b7964e3e7a.zip"
     },
     {
       "id": "belief-indigenous-religions-africa",
@@ -623,13 +633,13 @@
     },
     {
       "id": "belief-indigenous-religions-north-america",
-      "version": "7378d1ba86f77064b3418d9ad8347d5dbc8af5cc4d5b5aae45a459c23481f9cb",
-      "sha256": "12a72d7a4e7eceef4769e2a77332bcceb7518f8f2df0398c0b6cd526770a03eb",
-      "bytes": 1442,
-      "expandedBytes": 1910,
-      "decodedDatasetBytes": 1495,
+      "version": "3aa69b08117af364cd25e9743fb5d91eb1d365c8edc597a5ac2800ff708036ab",
+      "sha256": "026dfee34a156d3bbde8f051fcac3c1fc0ee0f727ccb35fa268f0c14cc0aa253",
+      "bytes": 2721,
+      "expandedBytes": 11489,
+      "decodedDatasetBytes": 11072,
       "payloadFiles": 2,
-      "file": "belief-indigenous-religions-north-america-7378d1ba86f77064.zip"
+      "file": "belief-indigenous-religions-north-america-3aa69b08117af364.zip"
     },
     {
       "id": "belief-indigenous-religions-oceania",
@@ -693,23 +703,23 @@
     },
     {
       "id": "belief-regional-religions-southeast-asia",
-      "version": "6a8d73d0118f73b5c28a2772dfe9c3208229cae512c22288959ee475fac354b3",
-      "sha256": "8343cac24bee244b87b2dd1b858518d9d9b0a5a325f0b0c3c505c82df2861764",
-      "bytes": 1844,
-      "expandedBytes": 3296,
-      "decodedDatasetBytes": 2881,
+      "version": "1da5bc135b27804090b7f501dea814742d9578344fbe9004e3689c042e47baf0",
+      "sha256": "92878ea52b443143c55d1f25e0858737962647d8729a8d94bc12a58bceec2ec1",
+      "bytes": 3439,
+      "expandedBytes": 15145,
+      "decodedDatasetBytes": 14729,
       "payloadFiles": 2,
-      "file": "belief-regional-religions-southeast-asia-6a8d73d0118f73b5.zip"
+      "file": "belief-regional-religions-southeast-asia-1da5bc135b278040.zip"
     },
     {
       "id": "belief-graph",
-      "version": "b5a461b4767d1b7c6d4616f2f204d21f03ff79e7754bbd69a226f9eedce57072",
-      "sha256": "d1297ef544ab57e954b1fc44c52fd62a3b4b9ec6a8f877c666d53d54d66f50e1",
-      "bytes": 102182,
-      "expandedBytes": 1930964,
-      "decodedDatasetBytes": 1930458,
+      "version": "710e4675ebb4d76154c0887ec1b9032ff0987750fa32483a7b63871cffc0a1a1",
+      "sha256": "e62d84e8a8845ad852f4b707fe3b5a48768cdf61697d9b01ac55c2f49b21f6a9",
+      "bytes": 106503,
+      "expandedBytes": 1981942,
+      "decodedDatasetBytes": 1981436,
       "payloadFiles": 3,
-      "file": "belief-graph-b5a461b4767d1b7c.zip"
+      "file": "belief-graph-710e4675ebb4d761.zip"
     },
     {
       "id": "art-phase2",
@@ -730,9 +740,19 @@
       "decodedDatasetBytes": 3848,
       "payloadFiles": 4,
       "file": "art-phase3-63af8e25838a4a6d.zip"
+    },
+    {
+      "id": "art-phase3-museum",
+      "version": "dc031b8dd7ae35e00941301163b71b1c935a2bf567c0478ceaa1c667e89faee3",
+      "sha256": "eca79f0cf0920a883a13c1b41dc00fae1192ae652f1637b46e0fbce83c048ade",
+      "bytes": 2101805,
+      "expandedBytes": 2109005,
+      "decodedDatasetBytes": 2107623,
+      "payloadFiles": 9,
+      "file": "art-phase3-museum-dc031b8dd7ae35e0.zip"
     }
   ],
-  "compressedBytes": 28529643,
-  "expandedBytes": 35907818,
-  "decodedDatasetBytes": 182038822
+  "compressedBytes": 31914389,
+  "expandedBytes": 39429383,
+  "decodedDatasetBytes": 189296807
 }
