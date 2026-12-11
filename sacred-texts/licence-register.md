@@ -68,3 +68,7 @@ The pinned Universal Dependencies metadata explicitly states that the licences i
 The pinned Akkadian MCONG dataset explicitly includes text under CC BY-SA 4.0. The distributed records select published text fields from ORACC-derived Anzu, Barutu and SAA 9 document groups. Attribution and the underlying document identifiers remain attached to each edition. Synthetic and unselected records are excluded.
 
 The Langdon scan and OCR preserve a historical 1915 edition that is public domain in the United States. The modern Oxford identification is cited externally; Oxford’s translation and digitization are separate works. [Edition catalogue](editions.json)
+
+## DHARMA inscriptions
+
+The Khmer and Nusantara editions use the **CC BY-SA 4.0 licence declared in the selected TEI documents**, independently of the repository-level CC BY statement. The two original XML archives preserve per-file authorship and licence and include an omissions register. Search data is reflowed from the edition elements with explicit editorial gap, supplied and uncertainty markers. Cite the pinned file and the editors listed for each inscription. [Edition catalogue](editions.json)

@@ -87,9 +87,22 @@ def execute(packs):
             must(anzu["text"].startswith("Ninurta"),"Epic witness text or locator changed")
             must(library.context(db,"Puʻukoholā",source="belief:indigenous-religions/oceania"),
                  "Native Hawaiian public site context is not searchable")
+            khmer = library.citation(db,"dharma-khmer-inscriptions/DHARMA_INSCIK00011")
+            must(khmer["metadata"]["passageMetadata"]["fileLicence"].endswith("by-sa/4.0/") and
+                 "Kunthea Chhom" in khmer["metadata"]["passageMetadata"]["editors"],
+                 "Inscription-level licence or attribution missing")
+            must(library.context(db,"Gudea",source="belief:archaeological-evidence"),
+                 "Museum artefact metadata not indexed")
             graph=knowledge.validate()
             must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)
+            geodata = knowledge.site_map(db)
+            must(geodata["type"] == "FeatureCollection" and len(geodata["features"]) == 10,
+                 "Public map coverage changed")
+            must(all(item["properties"]["precision"] == "approximate-public-area"
+                     and not item["id"].startswith("p3:community-") for item in geodata["features"]),
+                 "Map exposes a non-public or unclassified location")
+
             flood = knowledge.compare_motifs(db,"p3:eridu-flood","p3:genesis-flood")
             must([match["motif"]["id"] for match in flood["sharedMotifs"]] == ["p3:flood-motif"]
                  and flood["sources"]["source:web-classic"]["url"].startswith("https://"),

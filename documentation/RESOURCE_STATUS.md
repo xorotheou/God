@@ -2,7 +2,7 @@
 
 ## Phase III regional release
 
-The current library bundles 107 editions and 211,844 religious-text records. The knowledge graph has 4,826 nodes and 4,224 relationships. The 73 offline packs total 28,529,643 compressed bytes. See [Phase III scope](PHASE_III.md) and the [completion report](../resource-completion.json).
+The current library bundles 109 editions and 213,480 religious-text records. The knowledge graph has 4,922 nodes and 4,270 relationships. The 75 offline packs total 31,914,389 compressed bytes. See [Phase III scope](PHASE_III.md) and the [completion report](../resource-completion.json).
 
 ## Phase II resource release
 

@@ -56,6 +56,18 @@ def inputs():
         yield name, path, read_lines(path), sources
 
 
+def visual_dimensions(path):
+    if path.suffix == ".png":
+        with path.open("rb") as handle:
+            header = handle.read(24)
+        if header[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\x0dIHDR" or len(header) != 24:
+            raise ValueError(f"Invalid PNG header: {path}")
+        return tuple(int.from_bytes(header[offset:offset+4], "big") for offset in (16,20))
+    import xml.etree.ElementTree as ET
+    element = ET.parse(path).getroot()
+    return int(element.get("width")), int(element.get("height"))
+
+
 def validate():
     sources = json.loads(SOURCE.read_bytes())
     editions = {s["id"]: s for s in json.loads((ROOT / "sacred-texts/editions.json").read_bytes())}
@@ -82,14 +94,12 @@ def validate():
     assets = {asset["id"] for asset in catalogue_assets["assets"]}
     for supplemental in sorted((ROOT / "visual-assets").glob("phase*/manifest.json")):
         from hashlib import file_digest
-        import xml.etree.ElementTree as ET
         added = json.loads(supplemental.read_bytes())
         for asset in added:
             if asset["id"] in assets or not all(asset.get(k) for k in ("alt","licence","provenance")):
                 raise ValueError(f"Invalid supplemental art: {asset['id']}")
             path = ROOT/asset["path"]
-            element = ET.parse(path).getroot()
-            if int(element.get("width")) != asset["width"] or int(element.get("height")) != asset["height"]:
+            if visual_dimensions(path) != (asset["width"], asset["height"]):
                 raise ValueError(f"Wrong dimensions: {asset['id']}")
             with path.open("rb") as handle:
                 if file_digest(handle,"sha256").hexdigest() != asset["sha256"]:
@@ -142,6 +152,13 @@ def validate():
                     if (type(dates.get("startYear")) is not int or type(dates.get("endYear")) is not int
                         or dates["startYear"] > dates["endYear"] or not dates.get("precision")):
                         raise ValueError(f"Invalid historical date range: {key}")
+                if "coordinates" in entry:
+                    location = entry["coordinates"]
+                    lon, lat = location.get("longitude"), location.get("latitude")
+                    if (type(lon) not in (int, float) or type(lat) not in (int, float)
+                        or not -180 <= lon <= 180 or not -90 <= lat <= 90
+                        or location.get("precision") != "approximate-public-area"):
+                        raise ValueError(f"Invalid public map coordinates: {key}")
                 if policy["visibility"] == "metadata-only" and any(k in entry for k in ("coordinates", "narrative")):
                     raise ValueError(f"Sensitive material in metadata-only entry: {key}")
             references(entry.get("citations"), key)
@@ -272,6 +289,28 @@ def timeline(db, *, dataset=None, region=None, from_year=None, to_year=None,
     return [json.loads(row[0]) for row in rows]
 
 
+def site_map(db, *, region=None):
+    """Export the indexed public, approximate site locations as GeoJSON."""
+    rows = db.execute("""
+        SELECT payload FROM belief_nodes
+        WHERE json_extract(payload, '$.access.visibility') = 'public'
+          AND json_extract(payload, '$.coordinates.precision') = 'approximate-public-area'
+          AND (:region IS NULL OR json_extract(payload, '$.region') = :region COLLATE NOCASE)
+        ORDER BY id
+    """, {"region": region})
+    features = []
+    for (payload,) in rows:
+        record = json.loads(payload)
+        coordinates = record["coordinates"]
+        features.append({
+            "type": "Feature", "id": record["id"],
+            "geometry": {"type": "Point", "coordinates": [coordinates["longitude"], coordinates["latitude"]]},
+            "properties": {"title": record["title"], "region": record["region"],
+                           "precision": coordinates["precision"], "citations": record["citations"]},
+        })
+    return {"type": "FeatureCollection", "features": features}
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", default="god-knowledge.sqlite")
@@ -294,6 +333,8 @@ def main():
     chronological.add_argument("--visibility", choices=("public", "metadata-only"))
     chronological.add_argument("--limit", type=int, default=100)
     chronological.add_argument("--installed-pack", action="store_true", help="Query an installed pack database")
+    geographic = commands.add_parser("site-map", help="Export coarse public site locations")
+    geographic.add_argument("--region")
     args=parser.parse_args()
     if args.action=="validate":
         result=validate()
@@ -304,6 +345,8 @@ def main():
                 index(db)
                 result={"nodes":db.execute("SELECT COUNT(*) FROM belief_nodes").fetchone()[0],
                         "edges":db.execute("SELECT COUNT(*) FROM belief_edges").fetchone()[0]}
+            elif args.action == "site-map":
+                result = site_map(db, region=args.region)
             elif args.action == "compare-motifs":
                 try:
                     result = compare_motifs(db, args.first, args.second)

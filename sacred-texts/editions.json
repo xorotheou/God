@@ -4074,5 +4074,78 @@
     },
     "passages": 53,
     "expectedPassages": 53
+  },
+  {
+    "id": "dharma-khmer-inscriptions",
+    "category": "Southeast Asian epigraphic literature",
+    "title": "Selected Khmer inscriptions",
+    "translator": "ERC DHARMA project; inscription editors credited in every passage and original TEI header",
+    "edition": "Pinned DHARMA tfc-khmer-epigraphy revision 2e535341ab2bd1f3760d0b926b078842567924f4",
+    "language": "mul",
+    "sourceUrl": "https://github.com/erc-dharma/tfc-khmer-epigraphy/blob/2e535341ab2bd1f3760d0b926b078842567924f4/README.md",
+    "rights": "CC BY-SA 4.0 under the declaration inside every selected TEI file; the repository-level CC BY statement is separate. Credit the DHARMA project and the named editors. Indexed excerpts are reflowed from the edition elements only.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "scope": "Pinned Corpus des inscriptions khmères XML edition files. Transliterated Old Khmer and Sanskrit occur alongside other catalogue language labels. 1328 of 1366 candidate files meet the inclusion checks. The full XML files preserve the apparatus, uncertainty, source spelling, and historical details. This selection is not the full project corpus.",
+    "status": "bundled",
+    "retrievedDate": "2026-12-11",
+    "parser": "selection",
+    "sourceFile": "sacred-texts/corpus/dharma-khmer-inscriptions.json.gz",
+    "sourceFormat": "json",
+    "sourceSha256": "da524c0421145b6ff984e4ba6b5806bc641dd7c4520243d7e87e2033ffa4cdff",
+    "datasetFile": "sacred-texts/corpus/dharma-khmer-inscriptions.jsonl.gz",
+    "passages": 1328,
+    "expectedPassages": 1328,
+    "primarySources": [
+      "https://github.com/erc-dharma/tfc-khmer-epigraphy/blob/2e535341ab2bd1f3760d0b926b078842567924f4/README.md",
+      "https://github.com/erc-dharma/tfc-khmer-epigraphy/blob/2e535341ab2bd1f3760d0b926b078842567924f4/LICENCE.txt"
+    ],
+    "upstreamCandidateFiles": 1366,
+    "excludedFiles": 38,
+    "supplementalArchive": {
+      "parts": [
+        "sacred-texts/corpus/dharma-khmer-inscriptions.zip.part01",
+        "sacred-texts/corpus/dharma-khmer-inscriptions.zip.part02"
+      ],
+      "sha256": "8cef394b31c4bc5c43543a3a8aee1984ea9ebec41c29fa59af742e4c25282171",
+      "entries": 1331,
+      "downloadUrl": "https://github.com/erc-dharma/tfc-khmer-epigraphy/tree/2e535341ab2bd1f3760d0b926b078842567924f4",
+      "scope": "Unmodified selected TEI XML files plus the upstream project README and repository licence. Individual TEI declarations govern each document."
+    }
+  },
+  {
+    "id": "dharma-nusantara-inscriptions",
+    "category": "Southeast Asian epigraphic literature",
+    "title": "Selected Nusantara inscriptions",
+    "translator": "ERC DHARMA project; inscription editors credited in every passage and original TEI header",
+    "edition": "Pinned DHARMA tfc-nusantara-epigraphy revision 75d09078537bd5c57066e8057b82b6145d0013ec",
+    "language": "mul",
+    "sourceUrl": "https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/75d09078537bd5c57066e8057b82b6145d0013ec/README.md",
+    "rights": "CC BY-SA 4.0 under the declaration inside every selected TEI file; the repository-level CC BY statement is separate. Credit the DHARMA project and the named editors. Indexed excerpts are reflowed from the edition elements only.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "scope": "Pinned DHARMA IDENK XML edition files, covering Old Javanese, Old Malay, Sanskrit and other assigned language labels. 308 of 310 candidate files meet the inclusion checks. The full XML files preserve the apparatus, uncertainty, source spelling, and historical details. This selection is not the full project corpus.",
+    "status": "bundled",
+    "retrievedDate": "2026-12-11",
+    "parser": "selection",
+    "sourceFile": "sacred-texts/corpus/dharma-nusantara-inscriptions.json.gz",
+    "sourceFormat": "json",
+    "sourceSha256": "22e280c5c009725eefcd7d0839e6d9d2219249b5da9e1642c51fcbfc48242e48",
+    "datasetFile": "sacred-texts/corpus/dharma-nusantara-inscriptions.jsonl.gz",
+    "passages": 308,
+    "expectedPassages": 308,
+    "primarySources": [
+      "https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/75d09078537bd5c57066e8057b82b6145d0013ec/README.md",
+      "https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/75d09078537bd5c57066e8057b82b6145d0013ec/LICENCE.txt"
+    ],
+    "upstreamCandidateFiles": 310,
+    "excludedFiles": 2,
+    "supplementalArchive": {
+      "parts": [
+        "sacred-texts/corpus/dharma-nusantara-inscriptions.zip"
+      ],
+      "sha256": "8496deab303e0b3376cd6e8e29134fc1ae98ed07846a35fdc719f0cabae6bd4f",
+      "entries": 311,
+      "downloadUrl": "https://github.com/erc-dharma/tfc-nusantara-epigraphy/tree/75d09078537bd5c57066e8057b82b6145d0013ec",
+      "scope": "Unmodified selected TEI XML files plus the upstream project README and repository licence. Individual TEI declarations govern each document."
+    }
   }
 ]

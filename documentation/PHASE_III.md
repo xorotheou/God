@@ -48,3 +48,11 @@ Fifteen dated research records connect existing records to approximate evidence 
 ## Comparative motif queries
 
 Three paired examples now have documented motif links and a reproducible query. Flood survival connects the Eridu and Genesis witnesses with a separately cited Deucalion and Pyrrha comparison. Passage between the living and the dead links the Sumerian descent and the Kojiki Yomi episode. The body and cosmos comparison links the Rigvedic Puruṣa hymn and the Norse verse about Ymir. The query returns the witness-specific evidence and source citations. These links support literary comparison without asserting common origin.
+
+## Epigraphy, material evidence, and public geography
+
+This release indexes 1,328 Khmer and 308 Nusantara inscriptions from pinned ERC DHARMA revisions. The exact document-level licence is CC BY-SA 4.0. Original TEI files preserve individual editor credit, spelling, date, and editorial apparatus. Search records cover only the edition elements and mark gaps and supplied or uncertain lettering. Each archive identifies excluded files and why they were excluded. These include malformed XML, different or absent document-level terms, and files without indexed text, a title or a named editor.
+
+The Cleveland Museum of Art collection adds 35 artefact records and eight CC0 collection photographs. Original catalogue attribution and uncertainty are retained. The collection photographs are resized museum works. Six Indigenous public governance records use community self-descriptions with metadata-only access. They do not supply ceremonial descriptions or represent authorization to republish restricted knowledge.
+
+Ten single-point public archaeological property locations drawn from the UNESCO World Heritage List are rounded to 0.1 degrees. Use `python resource-library/knowledge.py --db god-knowledge.sqlite site-map` to export GeoJSON. This is a coarse public-area map with citation pointers. Metadata-only records and precise or unclassified positions are excluded.

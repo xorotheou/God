@@ -33,8 +33,8 @@
     },
     {
       "path": "ancient-religions/cyprus/entries.jsonl",
-      "bytes": 1860,
-      "sha256": "9055faeb03264ec3c10c899441050bdc71cec64433c6810c809fde2ac7864586"
+      "bytes": 2133,
+      "sha256": "b70c8ab953589fd8de5342b63bd65bdac12767f7e895a508a65bd12e1c17c40d"
     },
     {
       "path": "ancient-religions/egypt/entries.jsonl",
@@ -48,8 +48,8 @@
     },
     {
       "path": "ancient-religions/mesoamerica/entries.jsonl",
-      "bytes": 4785,
-      "sha256": "21c8ed1b324c828d80ed5aa528346703e1a076097d8d20a1ff4bb3597cb9de66"
+      "bytes": 5059,
+      "sha256": "f5c8c3c944e04e61a1176c52c64a28996a1bdd0e0840181f82daeb5df2644cc2"
     },
     {
       "path": "ancient-religions/mesopotamia/entries.jsonl",
@@ -58,18 +58,18 @@
     },
     {
       "path": "ancient-religions/near-east/entries.jsonl",
-      "bytes": 11800,
-      "sha256": "f6ecb3150c682cb8d584a6c2a0a58b13365f6ebf7c51b4b0847a78e8bf8bc94d"
+      "bytes": 12346,
+      "sha256": "c8bc14103a6f91368cd9967cf5628abd9f1d5ed2f1f600b9a6dd0806b490234e"
     },
     {
       "path": "ancient-religions/south-america/entries.jsonl",
-      "bytes": 5784,
-      "sha256": "c6bc6fce542216579db9424dbaeaff44dbf298c41c22e787d7d3fd15f74bee85"
+      "bytes": 6332,
+      "sha256": "a457ccae6cdde4e154a0af551626cfb3e2cb7e03e41670a4160da792f65529d8"
     },
     {
       "path": "archaeological-evidence/entries.jsonl",
-      "bytes": 910,
-      "sha256": "fb612af0f3a7b3e40fdca07243c6e8f9b881842dc2c6f2844de3ccca408bf796"
+      "bytes": 44409,
+      "sha256": "bf2881576a0c861cb97d640c16e6798491c6c418a09a5979fc3d46b0ba31f2ee"
     },
     {
       "path": "comparative-cosmology/entries.jsonl",
@@ -103,8 +103,8 @@
     },
     {
       "path": "data-schemas/phase-iii-entry.schema.json",
-      "bytes": 2133,
-      "sha256": "b42cff72a18a4c93d10300ffd063917ff6b1a49715e4de71e98c073a647c51c1"
+      "bytes": 2470,
+      "sha256": "9a49eb68fa33a98ecce1872010023cbad612eb144803e718a38cf41ad550f829"
     },
     {
       "path": "documentation/AI_STUDIO_HANDOFF.md",
@@ -113,13 +113,13 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 29867,
-      "sha256": "58354a1426571e5bc683937ee08a830ba866e63aa182709fbc484e14370d8745"
+      "bytes": 30712,
+      "sha256": "3eb9ca2219450564c7eda913c2507ca298b0de78bb929cd2ad95c0a01ef99e46"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
       "bytes": 3056,
-      "sha256": "dd8e80883ed613225d3eb98b339a5a0828c86a8ad036ecf770f37d51f7a2bfc0"
+      "sha256": "20364dd99e110d5659868e0a3d8952e6bdaa333f9a7fd29faa87bcaf6f2beaa1"
     },
     {
       "path": "documentation/PHASE_II.md",
@@ -128,13 +128,13 @@
     },
     {
       "path": "documentation/PHASE_III.md",
-      "bytes": 7700,
-      "sha256": "21ff01193da347f501d66a1438cefeb217a6633b5e73313aecc8ba68e061dad7"
+      "bytes": 9073,
+      "sha256": "68e2e1933379670d096f5c56f984003f3a998556c9c589b8582a522a060d4678"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 8109,
-      "sha256": "a5e3b11f3f05de72c034c42c539a885d93ccacd2236d69b8dbfd82867d5848ab"
+      "sha256": "7be37c16025e506f3207c4bbef059ef1cda69694e7e5816e9eb9009bba441725"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -298,8 +298,8 @@
     },
     {
       "path": "indigenous-religions/north-america/entries.jsonl",
-      "bytes": 994,
-      "sha256": "05a34dbddc5ad371b50d6d1bfd897c872e9077f92fa0815abe64067bd9cd2dca"
+      "bytes": 7770,
+      "sha256": "fa3385f2dc537bef76221ae09f9f6e0a7d1243452ba0ec86e09c5bd4de9e4def"
     },
     {
       "path": "indigenous-religions/oceania/entries.jsonl",
@@ -318,8 +318,8 @@
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1627540,
-      "sha256": "f70058ac9165f6f873dc5778478fb80644a88be56857d149ec62c3446efdb392"
+      "bytes": 1651753,
+      "sha256": "9dbf981666cd99fc20e1282a54326713bf01eebccdaa7fc70151d09cbab31973"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -338,8 +338,8 @@
     },
     {
       "path": "prehistoric-religion/entries.jsonl",
-      "bytes": 3767,
-      "sha256": "8186ed19b38e06fad2512f7fc641c03dce06c5da09e39c20709007aa32e3e2c7"
+      "bytes": 4315,
+      "sha256": "4f146fa44e7bb4cf28656bc66067dc81b8be9524093562a399944829dca92bb1"
     },
     {
       "path": "prompts/00_MASTER_PROMPT.md",
@@ -458,8 +458,8 @@
     },
     {
       "path": "regional-religions/southeast-asia/entries.jsonl",
-      "bytes": 1866,
-      "sha256": "4d1c0d04a447c8f5d5ff3c9fc452e6f8a6a63d6c5c6ac4db9d5bc69e1c45119e"
+      "bytes": 11410,
+      "sha256": "146d93be77dd20639dcbeb655cf854481cc4a0e4d6aece948a09bb3e91f4854c"
     },
     {
       "path": "religion-profiles/catalogue.json",
@@ -528,8 +528,8 @@
     },
     {
       "path": "resource-library/knowledge.py",
-      "bytes": 18790,
-      "sha256": "025787a9f059231a175d95ea47a62d42f44295f3245ea4609d1f3265b8ebc5fc"
+      "bytes": 20984,
+      "sha256": "669b729057609cdf0559934ed48fa13afc278794501998514694076180e269f6"
     },
     {
       "path": "resource-library/library.py",
@@ -583,8 +583,8 @@
     },
     {
       "path": "resource-library/verify_phase2.py",
-      "bytes": 10843,
-      "sha256": "fa63e5cd0bc7b5955a308adf0613e931620aa0130ac21f4bb949fa60602916df"
+      "bytes": 11764,
+      "sha256": "b88cf0a25c1ff73ab974e88d4b13e374312e1084e51825dc7e091f4bfef3d78b"
     },
     {
       "path": "resource-library/verify_pipeline.py",
@@ -960,6 +960,41 @@
       "path": "sacred-texts/corpus/dhammapada-muller.txt.gz",
       "bytes": 30876,
       "sha256": "e47a9be25e5fd9a81e0edd8a2787b621c91d28dfa2c05ced33ebf60f13298e91"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-khmer-inscriptions.json.gz",
+      "bytes": 962194,
+      "sha256": "e4f53080a1887407817e6e4ecc23133941c483fd638299b69a12aec19c01ce20"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-khmer-inscriptions.jsonl.gz",
+      "bytes": 977254,
+      "sha256": "7fd51edfa200257ebb92b00390f536ac8715906ea462af80109715184818741d"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-khmer-inscriptions.zip.part01",
+      "bytes": 4194304,
+      "sha256": "4581e7e6d3b303355880ab040e84245b324eb3044f79ae5f6f9a222e0a0fc0e9"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-khmer-inscriptions.zip.part02",
+      "bytes": 1762168,
+      "sha256": "ac78d5293580cffc25c46e38d00fc984fd1d5bf7a17068c861a516c0934d6794"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-nusantara-inscriptions.json.gz",
+      "bytes": 283307,
+      "sha256": "3eba53a73a1d3c1c0c5a30b15d5ff8c8939e2ad20b6508818bab8969cab5b2e1"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-nusantara-inscriptions.jsonl.gz",
+      "bytes": 287157,
+      "sha256": "571cedaed89b93d252e93254f87d87c835aa10c84a33c056efb972571c8b6a54"
+    },
+    {
+      "path": "sacred-texts/corpus/dharma-nusantara-inscriptions.zip",
+      "bytes": 1755018,
+      "sha256": "8496deab303e0b3376cd6e8e29134fc1ae98ed07846a35fdc719f0cabae6bd4f"
     },
     {
       "path": "sacred-texts/corpus/diamond-gemmell.jsonl.gz",
@@ -1828,8 +1863,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 229463,
-      "sha256": "30fb672df65d084b5e8ad022a0b76bb46dc8f49ee03439a40fbb337796884793"
+      "bytes": 234389,
+      "sha256": "c22b2ed14cb06268f44da12cd4c7e2c616c6ecac03f2349b868a7cd8c44f31dc"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -1838,8 +1873,8 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 10243,
-      "sha256": "7f3b41235eb8cea18731e0bb2f4ec5764525b9be215f472d96a3950f8d402e29"
+      "bytes": 10749,
+      "sha256": "76ce7f8ea7f1c68968d6b1e8da6342b4088180b942c5aa4ca0283ab82e3d6827"
     },
     {
       "path": "sacred-texts/sources.json",
@@ -1858,13 +1893,13 @@
     },
     {
       "path": "source-library/entries.jsonl",
-      "bytes": 77515,
-      "sha256": "b09806d8cf8d6d7d4bcaf894eae0f590e78ae93bfe9fed55afbdcbe7b3a17c18"
+      "bytes": 79369,
+      "sha256": "e6d4b242d97cd0e8d973c057e29b28eb70b405a58813955227c298eb619df395"
     },
     {
       "path": "source-library/sources.json",
-      "bytes": 302178,
-      "sha256": "72ad40fd0be45c805084572f81b12a797f400ffc7d5b2183ec181e7548468b28"
+      "bytes": 328943,
+      "sha256": "72471145a4c028cf1590e46559baeb02bae3d474632c96559240d097f460da5f"
     },
     {
       "path": "source-library/texts/berens.txt.gz",
@@ -1875,6 +1910,11 @@
       "path": "source-library/texts/bergen.txt.gz",
       "bytes": 113163,
       "sha256": "76f01f952ac8ebb3e23e697ca47c130b31cf2a1ee1b22c37780a909e11ef00fa"
+    },
+    {
+      "path": "source-library/texts/cma-cc0-phase3-catalogue.json.gz",
+      "bytes": 3736,
+      "sha256": "8a0ef099e6d474e6e5e17ae36abbcef8e3cf0bc2b4012bd4968ca85f10f60b5f"
     },
     {
       "path": "source-library/texts/collin-de-plancy-1863.txt.gz",
@@ -3035,6 +3075,51 @@
       "path": "visual-assets/phase2/world-tree.svg",
       "bytes": 1361,
       "sha256": "52d1ffdffaece73ebec9f507a0e5fad7f3ae1be6c77d4a3f0890987bda112e67"
+    },
+    {
+      "path": "visual-assets/phase3-museum/109562.png",
+      "bytes": 141041,
+      "sha256": "4b1d6dceb86a0bf631191277469a02ef9005f5de56cd9b62864ec27a34c43f9e"
+    },
+    {
+      "path": "visual-assets/phase3-museum/112314.png",
+      "bytes": 284033,
+      "sha256": "c07d7c76388b3fc34fc87309f5ed6282603a6255d03093a036fed513e8dc1036"
+    },
+    {
+      "path": "visual-assets/phase3-museum/122979.png",
+      "bytes": 367041,
+      "sha256": "729d1f0bc447703d8978e33e05ccec51affd3b91898f2183edd1d85aeb6e1a20"
+    },
+    {
+      "path": "visual-assets/phase3-museum/135656.png",
+      "bytes": 263391,
+      "sha256": "eab67fa0cf0e6406a2acae9b46c859326399950357f4033eb3005bc6977147c7"
+    },
+    {
+      "path": "visual-assets/phase3-museum/136667.png",
+      "bytes": 334110,
+      "sha256": "c5e2e24e3b5b1bb16b96761869516994a1c0802ded6b5625008f792cfafe129f"
+    },
+    {
+      "path": "visual-assets/phase3-museum/138765.png",
+      "bytes": 159702,
+      "sha256": "5bbf1462e16d19d45d9a549cdd56d550d2772551ec9127d69ecb795c180da27c"
+    },
+    {
+      "path": "visual-assets/phase3-museum/144148.png",
+      "bytes": 327397,
+      "sha256": "1144cfda20f1ce01e1112da236022cbb0c34b60ec527c7d5ec5563ed828bb4a0"
+    },
+    {
+      "path": "visual-assets/phase3-museum/155583.png",
+      "bytes": 225340,
+      "sha256": "2c832b7ff19d58057eb80adbda4d7959b7094e6aedeead00a46472ac69d14f78"
+    },
+    {
+      "path": "visual-assets/phase3-museum/manifest.json",
+      "bytes": 5568,
+      "sha256": "43cd59bf7a1461ed948ce52ca254469e45ce4cab5672135773c2b538de97cb36"
     },
     {
       "path": "visual-assets/phase3/manifest.json",

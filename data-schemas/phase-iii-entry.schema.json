@@ -32,6 +32,14 @@
         "siteSensitivity": {"type": "string", "minLength": 1}
       }
     },
+    "coordinates": {
+      "type": "object", "required": ["longitude", "latitude", "precision"],
+      "properties": {
+        "longitude": {"type": "number", "minimum": -180, "maximum": 180},
+        "latitude": {"type": "number", "minimum": -90, "maximum": 90},
+        "precision": {"const": "approximate-public-area"}
+      }
+    },
     "timeRange": {
       "type": "object", "required": ["startYear", "endYear", "precision"],
       "properties": {"startYear": {"type": "integer"}, "endYear": {"type": "integer"}, "precision": {"type": "string", "minLength": 1}}
