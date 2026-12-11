@@ -1,3 +1,3 @@
-This release packages the GOD offline resource library as 46 independent ZIP files. Use the Android pack index for version IDs, compressed and decoded sizes, and SHA-256 integrity verification. The Python preparation pipeline and its edition catalogue remain in the repository.
+# GOD offline resource packs
 
-The packs contain edition-scoped historical texts, sourced belief records and original art. Consult the edition and source metadata for attribution requirements, jurisdictional scope and OCR limitations. The release excludes private user imports. Native Android integration and device checks remain pending.
+This release provides 72 independently downloadable Phase I–III resource packs. Verify each ZIP against index.json. See the main branch documentation for edition rights, scope and the Python preparation pipeline.
