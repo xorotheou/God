@@ -62,3 +62,9 @@ The four 1906 Breasted volumes use public-domain historical printed editions in 
 ## Phase III Egyptian, Akkadian and Hittite treebanks
 
 The pinned Universal Dependencies metadata explicitly states that the licences include the text. Egyptian-PC, Akkadian-PISANDUB and Hittite-HitTB use CC BY-SA 4.0. Akkadian-RIAO uses CC BY-SA 3.0. Each bundled source ZIP contains the project's unchanged CoNLL-U, source README and licence. The JSONL projections preserve the published wording, original sentence IDs and annotations in the metadata, and cite the pinned source file. Each corpus retains its own licence. [Edition catalogue](editions.json)
+
+## Third Phase III literary selections
+
+The pinned Akkadian MCONG dataset explicitly includes text under CC BY-SA 4.0. The distributed records select published text fields from ORACC-derived Anzu, Barutu and SAA 9 document groups. Attribution and the underlying document identifiers remain attached to each edition. Synthetic and unselected records are excluded.
+
+The Langdon scan and OCR preserve a historical 1915 edition that is public domain in the United States. The modern Oxford identification is cited externally; Oxford’s translation and digitization are separate works. [Edition catalogue](editions.json)

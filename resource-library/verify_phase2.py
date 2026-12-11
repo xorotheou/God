@@ -83,6 +83,10 @@ def execute(packs):
             must(hittite["metadata"]["passageMetadata"]["source"].startswith("KBo 6.2"),
                  "Hittite tablet locator lost")
             must(library.context(db,"GIBIL",source="akkadian-pisandub-ud"),"Akkadian witness search failed")
+            anzu = library.citation(db,"akkadian-mcong-anzu/oracc.org_cams_anzu_Q002770/test/1")
+            must(anzu["text"].startswith("Ninurta"),"Epic witness text or locator changed")
+            must(library.context(db,"Puʻukoholā",source="belief:indigenous-religions/oceania"),
+                 "Native Hawaiian public site context is not searchable")
             graph=knowledge.validate()
             must(graph["datasets"]["supernatural-entities"]>=300,"Supernatural encyclopedia record target")
             knowledge.index(db)

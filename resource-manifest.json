@@ -43,28 +43,28 @@
     },
     {
       "path": "ancient-religions/europe/entries.jsonl",
-      "bytes": 2769,
-      "sha256": "e67f92964c36fa9b9783e7327a076d1c0dd6e23af61ca6e3a9bd39bfadb8c56d"
+      "bytes": 4655,
+      "sha256": "d3739499a89dbc9865ba19ed953e05e7218aca6ddff8a4b77c434ef32d78ea52"
     },
     {
       "path": "ancient-religions/mesoamerica/entries.jsonl",
-      "bytes": 3785,
-      "sha256": "2fcfe7dc860ac0f163ce7f999d7faac40d14c43da086bc9e83c82c36ed88f368"
+      "bytes": 4785,
+      "sha256": "21c8ed1b324c828d80ed5aa528346703e1a076097d8d20a1ff4bb3597cb9de66"
     },
     {
       "path": "ancient-religions/mesopotamia/entries.jsonl",
-      "bytes": 9621,
-      "sha256": "5a0694cf564fb85c107e445c8e398aee3999386728c7f85dec89da2ae3187c35"
+      "bytes": 13989,
+      "sha256": "c5a188eadb253b47c09f44f5feae7f2dd6fb2b25666444fc63aba19f7edbb8fb"
     },
     {
       "path": "ancient-religions/near-east/entries.jsonl",
-      "bytes": 6644,
-      "sha256": "c7087543ba94fae038f89ec6a967d3637d3ad1c2bfc359ac4ab8ef0ff40d9d18"
+      "bytes": 10536,
+      "sha256": "fb5c7cdb4b2829b832970a8a9e73d05338e7e23b56ed95cc49aed0b478ebf349"
     },
     {
       "path": "ancient-religions/south-america/entries.jsonl",
-      "bytes": 4754,
-      "sha256": "e2caa3eee491f60f1682a57788c865276080f9c03995278447d862c8a6ec4bbe"
+      "bytes": 5784,
+      "sha256": "c6bc6fce542216579db9424dbaeaff44dbf298c41c22e787d7d3fd15f74bee85"
     },
     {
       "path": "archaeological-evidence/entries.jsonl",
@@ -113,13 +113,13 @@
     },
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
-      "bytes": 29862,
-      "sha256": "82b9e883ed09bed2685a5aa2a8912b461e9c71cb7db22c19c67e4e9137fd27ae"
+      "bytes": 29863,
+      "sha256": "366758d373d39d4d495e41e6c4ea06e9e3fca1649317c624672ed0e19d35ca88"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
       "bytes": 3056,
-      "sha256": "e6deabac49d8ee1bc3dd4f53ee0d0ad5abf035fa3ef89eb6b1108e3552158470"
+      "sha256": "3e6b0eb94a9e7f41ee4bc75998039d9a3fd2039fe7b8e067fdefc5d48e4f0fa1"
     },
     {
       "path": "documentation/PHASE_II.md",
@@ -128,13 +128,13 @@
     },
     {
       "path": "documentation/PHASE_III.md",
-      "bytes": 5198,
-      "sha256": "d3f715dd858bb9153f1bffe7ee43b4ffcccd54c8ad75a8523dc9ee4921c072b8"
+      "bytes": 6479,
+      "sha256": "349bad8f3f86844838559fe9b674a2088593039a69e2201c4798d28e19cf5521"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 8109,
-      "sha256": "8a156bb6d01cc89335a506ee1f846c44b6f9684c471c24935d1209af2259845f"
+      "sha256": "e230d692f7c36c4cc2ab6e3a2307256390bf8eed4116ff0be79ce206c504dee1"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -283,13 +283,13 @@
     },
     {
       "path": "historical-religious-movements/entries.jsonl",
-      "bytes": 1993,
-      "sha256": "a4eb48ca630c7a1d33745dbbe12af1353434eced6cccb56c1111918276773310"
+      "bytes": 6278,
+      "sha256": "a0627a8b5f66e0a1d418c4bfd2761800af2518fc3b1ffb4003a47a3daa88d07f"
     },
     {
       "path": "indigenous-religions/africa/entries.jsonl",
-      "bytes": 3172,
-      "sha256": "eb10b8704f0395adbd2bc6bf69e2e3d9c1dd8e5a6ea3fd645ec4f33d4c2d9d99"
+      "bytes": 5383,
+      "sha256": "3465002ef28acc0a9e06f3d1a9e53602f9a402fa87b1a6323d0a75510ef9cfbd"
     },
     {
       "path": "indigenous-religions/caribbean/entries.jsonl",
@@ -303,8 +303,8 @@
     },
     {
       "path": "indigenous-religions/oceania/entries.jsonl",
-      "bytes": 3081,
-      "sha256": "5226514724fd273db23fa044c27787e9841daa3f854e22153a166c8f359ccaa7"
+      "bytes": 4189,
+      "sha256": "61e5d4801f8db00dc4ea7bbb4cb96ec704f04401f5b1c9285ca7f9c48d422147"
     },
     {
       "path": "indigenous-religions/south-america/entries.jsonl",
@@ -318,8 +318,8 @@
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1613389,
-      "sha256": "405422943475c62997478b60643203399b74315180d8209f2385cee0c66ae17c"
+      "bytes": 1618506,
+      "sha256": "fe5226a7ec026e6b3a7f27d5f770a64d2809e555ce3a9a533d2b983cd522e2d2"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -443,8 +443,8 @@
     },
     {
       "path": "regional-religions/east-asia/entries.jsonl",
-      "bytes": 1958,
-      "sha256": "b2efd4a4169c2a8978121afecb592f1a0421cb4b274c82a44fe1b95e8dad7f23"
+      "bytes": 2953,
+      "sha256": "2966f13bfc4f4d8d753e5b9ef94025a94b544fa36657b6923fd66aa821f99df0"
     },
     {
       "path": "regional-religions/siberia/entries.jsonl",
@@ -453,8 +453,8 @@
     },
     {
       "path": "regional-religions/south-asia/entries.jsonl",
-      "bytes": 974,
-      "sha256": "b6cbb5571d20b826be1386eb9ec5e357423c39ebdb8e5860f8788b5c5ea27466"
+      "bytes": 1995,
+      "sha256": "c7e6c18f24d85d5e4a7e347da640a751356d5a56bb38497528b8b24f42e54d44"
     },
     {
       "path": "regional-religions/southeast-asia/entries.jsonl",
@@ -583,8 +583,8 @@
     },
     {
       "path": "resource-library/verify_phase2.py",
-      "bytes": 8997,
-      "sha256": "fc16e76ed61bb9b83bc1717e7a4251d50a4607b54d1ea930e22d6f2147c39f0d"
+      "bytes": 9358,
+      "sha256": "0fd21073f907451abca3015d2e6eb86e5af51788d682b4db55e8d3fe39ed891b"
     },
     {
       "path": "resource-library/verify_pipeline.py",
@@ -620,6 +620,36 @@
       "path": "sacred-texts/README.md",
       "bytes": 2649,
       "sha256": "3fa15088fd467452ca844042de3bec45d5a651f41a511a7e3554428ca8a55362"
+    },
+    {
+      "path": "sacred-texts/corpus/akkadian-mcong-anzu.json.gz",
+      "bytes": 9299,
+      "sha256": "e2710994dca27c3407ebb23719a17cba758c2273141fada727671a02b58daeb9"
+    },
+    {
+      "path": "sacred-texts/corpus/akkadian-mcong-anzu.jsonl.gz",
+      "bytes": 12098,
+      "sha256": "4d4370fa9256701dfd759c1a7eee2941c6fbfb0c929571b78de416f082a1fb9b"
+    },
+    {
+      "path": "sacred-texts/corpus/akkadian-mcong-barutu.json.gz",
+      "bytes": 3556,
+      "sha256": "bd421967854cb2783bded4db3cde1affaece471c4d32043faf8fac577f3ac6e7"
+    },
+    {
+      "path": "sacred-texts/corpus/akkadian-mcong-barutu.jsonl.gz",
+      "bytes": 4468,
+      "sha256": "6100dedf7cc31f8a9adc7bb6522e5f44aba04b878a62ad88db8e9c8b0101c213"
+    },
+    {
+      "path": "sacred-texts/corpus/akkadian-mcong-saa09.json.gz",
+      "bytes": 6019,
+      "sha256": "72b84683090a7acbec14cd2b9653e65c11408d751f2f734c871cd451e4bf84f0"
+    },
+    {
+      "path": "sacred-texts/corpus/akkadian-mcong-saa09.jsonl.gz",
+      "bytes": 6293,
+      "sha256": "90e189cee3329e1e740b2eacab768f1d7548780c4ea1314c03f28c81647d6b87"
     },
     {
       "path": "sacred-texts/corpus/akkadian-pisandub-ud.jsonl.gz",
@@ -1542,6 +1572,26 @@
       "sha256": "0879289c0534c1e0f2d192eb113d6953289da1f117223352dd2c67362bf9de70"
     },
     {
+      "path": "sacred-texts/corpus/sumerian-langdon-1915.jsonl.gz",
+      "bytes": 86746,
+      "sha256": "1ca1dad44a54cee5f692e77a3e90359b5dbc1dadd0d0b13f1a50e3baae268fef"
+    },
+    {
+      "path": "sacred-texts/corpus/sumerian-langdon-1915.txt.gz",
+      "bytes": 84255,
+      "sha256": "ee75ab92efe6593c061cf7c37e34f8f8fbe4283e5e92fc54efe5b698ccd350ad"
+    },
+    {
+      "path": "sacred-texts/corpus/sumerian-langdon-1915.zip.part01",
+      "bytes": 4194304,
+      "sha256": "41fdf3afabbc2c1d768ca343d2783263092ecf9e5c470f0c10b0f63dc6a1629b"
+    },
+    {
+      "path": "sacred-texts/corpus/sumerian-langdon-1915.zip.part02",
+      "bytes": 2007284,
+      "sha256": "2da5d041542ef3f0d20aa2db16de1e279cf94fa5b151467011d818e44e3540c7"
+    },
+    {
       "path": "sacred-texts/corpus/taittiriya-aranyaka-sa.json.gz",
       "bytes": 112899,
       "sha256": "f06d61b2ffdaabf5c0fd895a7055e8809e9acc1bf5897ac4ee37b26fb2cab6ee"
@@ -1778,8 +1828,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 220628,
-      "sha256": "5139881c8c040cf4ed80a7344dc95f8d04f4bb6154f6451e1119824223ab730d"
+      "bytes": 229463,
+      "sha256": "30fb672df65d084b5e8ad022a0b76bb46dc8f49ee03439a40fbb337796884793"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -1788,8 +1838,8 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 9625,
-      "sha256": "f8eceb2ead6be6b01d4a944e04471d2c0223463d46b6215918aa89229d3ceb6e"
+      "bytes": 10243,
+      "sha256": "7f3b41235eb8cea18731e0bb2f4ec5764525b9be215f472d96a3950f8d402e29"
     },
     {
       "path": "sacred-texts/sources.json",
@@ -1808,13 +1858,13 @@
     },
     {
       "path": "source-library/entries.jsonl",
-      "bytes": 73785,
-      "sha256": "6c4cf1a9718427ed97227c2a3d98381df876cb8fd259935b8911956916cdf5d9"
+      "bytes": 77515,
+      "sha256": "b09806d8cf8d6d7d4bcaf894eae0f590e78ae93bfe9fed55afbdcbe7b3a17c18"
     },
     {
       "path": "source-library/sources.json",
-      "bytes": 289562,
-      "sha256": "9c80c8124c4a9aa50555e23a4c03245b1bd4f08c3e58f83112b13f4920976e2d"
+      "bytes": 302178,
+      "sha256": "72ad40fd0be45c805084572f81b12a797f400ffc7d5b2183ec181e7548468b28"
     },
     {
       "path": "source-library/texts/berens.txt.gz",
