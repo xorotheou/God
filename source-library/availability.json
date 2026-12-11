@@ -82,5 +82,11 @@
     "status": "reference",
     "url": "https://vsnr.org/editions/snorri-sturluson-edda-hattatal/",
     "reason": "The linked Faulkes edition is the publisher’s copyright-marked Old Norse critical text and commentary. The bundled 1907 Old Norse scan covers Háttatal. A full English translation with confirmed redistribution rights remains open."
+  },
+  {
+    "resource": "Complete English Guru Granth Sahib and edition-specific transliterations",
+    "status": "reference",
+    "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1",
+    "reason": "The external reader provides full-Ang navigation. Redistribution rights for the relevant English and transliteration files were not verified. Macauliffe’s historical selections and the complete original Gurmukhi are bundled, and the repository supports private import for authorized copies."
   }
 ]

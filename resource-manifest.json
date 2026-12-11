@@ -59,22 +59,22 @@
     {
       "path": "documentation/ANDROID_PACK_INDEX.json",
       "bytes": 18712,
-      "sha256": "1c2be43e44645df1021b8ee88388e3cd0c091639a0a53cd6be30fb83e324918d"
+      "sha256": "ead0da42c6f83fde6c7c50745f67f5d3f4df28e36c4ec68e09a7ee6b927c472a"
     },
     {
       "path": "documentation/ANDROID_RESOURCES.md",
-      "bytes": 1922,
-      "sha256": "f4c793a3ecf33a8bc521b1d82260f794c29eac18004727bbef82279bf3e617f1"
+      "bytes": 3056,
+      "sha256": "e4d0a888fefd770f2abb9c07800f5b8ff517ba31387d4216e67c09d04dafd616"
     },
     {
       "path": "documentation/PHASE_II.md",
-      "bytes": 5361,
-      "sha256": "cceb4fbc7d5df90a12dcb12149163c5e8d41ebf2a5616322a3f7f7b6c7a0e112"
+      "bytes": 5446,
+      "sha256": "010a9fc363567bde3f90b08a6a4421dfb0e1535cd13546a883865646d94ac24d"
     },
     {
       "path": "documentation/RESOURCE_STATUS.md",
       "bytes": 7782,
-      "sha256": "275e9c70b8ba206540f33b62cf882114bce6e7a952c6ce97c565840d7f60a453"
+      "sha256": "c0cdd8222d72f9713a2add826eff988de1d99ff78d655453162c3b2d4e2082e5"
     },
     {
       "path": "esoteric-traditions/entries.jsonl",
@@ -223,8 +223,8 @@
     },
     {
       "path": "knowledge-graph/edges.jsonl",
-      "bytes": 1591112,
-      "sha256": "310a4fb93499b2819a7efd2c3c0a6f3e28b1079fd43ca9d4d0b46c3e831d7fd8"
+      "bytes": 1591994,
+      "sha256": "666f3989fbbf64abf8da90b0ba8e9353244ae8e3e877f4781b90822624861f39"
     },
     {
       "path": "knowledge-graph/schema.sql",
@@ -322,6 +322,11 @@
       "sha256": "9b626380889b531bf15f22f8dac81c53e5ab61b4739bad3f99ff4ada0ac9255d"
     },
     {
+      "path": "prompts/GOD_AI_Studio_Master_Prompt.pdf",
+      "bytes": 28250,
+      "sha256": "dcd41c43a619893ac6c3c79150d943a613c2943cd4e0911b150f37d03184fbcc"
+    },
+    {
       "path": "psychology-of-religion/entries.jsonl",
       "bytes": 4758,
       "sha256": "591c63da3bef5576494aeae1d112433fad4a7295b134a34bf1c0525795ca1e0b"
@@ -373,8 +378,8 @@
     },
     {
       "path": "resource-library/android_packs.py",
-      "bytes": 7046,
-      "sha256": "a32a0ae3b14ece7c84a6e9349b0a7abd2b571e9f782141ad4701864e05d9ceb4"
+      "bytes": 7443,
+      "sha256": "0b5c59bae80f8cf38d90b80986e1c6eb121f5461b81558792753bf19f2c60270"
     },
     {
       "path": "resource-library/fiction_tools.py",
@@ -385,6 +390,11 @@
       "path": "resource-library/illustrate.py",
       "bytes": 25060,
       "sha256": "ceab2015a46e0f15ccba2c34c7ec0fbf3733b7439ab06bc0af7dd1775f303382"
+    },
+    {
+      "path": "resource-library/install_pack.py",
+      "bytes": 7077,
+      "sha256": "2a63cc08db39d4290f5607f359550b92b235a9b247d924ea6a9a3970eb32fcec"
     },
     {
       "path": "resource-library/knowledge.py",
@@ -435,6 +445,11 @@
       "path": "resource-library/validate.py",
       "bytes": 19627,
       "sha256": "86206832c5e1b04901a8e057a56be859071bc5f961a8a0f8117e1841c24f0b5f"
+    },
+    {
+      "path": "resource-library/verify_install_pack.py",
+      "bytes": 3133,
+      "sha256": "34bb30f3ee25a65a6222f1e8a50015a448813a7d540dac12ac2d821dd0e4559d"
     },
     {
       "path": "resource-library/verify_phase2.py",
@@ -1337,6 +1352,36 @@
       "sha256": "f89e837525401c65f9c19dc32eeb7d8097d9a2612951d12d564e3558a571aef6"
     },
     {
+      "path": "sacred-texts/corpus/thomas-oxyrhynchus-1.jsonl.gz",
+      "bytes": 15010,
+      "sha256": "1e4fc0489767042c8988bb71c4729d085213b5b954c0431a45f104ecd9491ded"
+    },
+    {
+      "path": "sacred-texts/corpus/thomas-oxyrhynchus-1.txt.gz",
+      "bytes": 14513,
+      "sha256": "d16459cee2e5fcae47a30eee4b21620e85f9a36d92deed4fa01dbd80bd6c2406"
+    },
+    {
+      "path": "sacred-texts/corpus/thomas-oxyrhynchus-1.zip.part01",
+      "bytes": 1376084,
+      "sha256": "f93417841905651bfd296a23841b1a13030fbe3050eaf01cc78dd74079a0f4db"
+    },
+    {
+      "path": "sacred-texts/corpus/thomas-oxyrhynchus-654-655.jsonl.gz",
+      "bytes": 34549,
+      "sha256": "dc2fc10a7371d30152004bd44dc593792c58bfa6b1200ae7dba9ebefcbe6e06a"
+    },
+    {
+      "path": "sacred-texts/corpus/thomas-oxyrhynchus-654-655.txt.gz",
+      "bytes": 33667,
+      "sha256": "df01d3b09215aee9d4c9ac930417b199881f8502b527f28da45e567d704f9ec4"
+    },
+    {
+      "path": "sacred-texts/corpus/thomas-oxyrhynchus-654-655.zip.part01",
+      "bytes": 2199624,
+      "sha256": "d956da16e06d07797ce8319e2198935bb8d810a6204d651cc3ebc721afcf14bc"
+    },
+    {
       "path": "sacred-texts/corpus/tischendorf-grc.jsonl.gz",
       "bytes": 512360,
       "sha256": "48215fa70dfe8910e7a1bca3f77763a65a7ca35df349fa891ae166420db28eac"
@@ -1448,8 +1493,8 @@
     },
     {
       "path": "sacred-texts/editions.json",
-      "bytes": 195507,
-      "sha256": "b4c8635fb2c9e26ad7a0b5e295467f78052a46fb19874d7c39285aa5ea519588"
+      "bytes": 199204,
+      "sha256": "9ec2d019f0b27b024774021af630db54859afbca40fca0c24dd00541225dc076"
     },
     {
       "path": "sacred-texts/import_corpus.py",
@@ -1458,8 +1503,8 @@
     },
     {
       "path": "sacred-texts/licence-register.md",
-      "bytes": 7408,
-      "sha256": "9e7804de4feaf8c36823c6a488bde11be0377f389d46893827f53a6899911607"
+      "bytes": 7872,
+      "sha256": "c974e37de2ebae1c5fd27b536d5f252fb388b123bcf937289cc62a8dd293caa7"
     },
     {
       "path": "sacred-texts/sources.json",
@@ -1473,18 +1518,18 @@
     },
     {
       "path": "source-library/availability.json",
-      "bytes": 4243,
-      "sha256": "f7771f58d94f473483ef7cbc0341a2d9b3eded43b7fe4787fb711e7866ce6b20"
+      "bytes": 4764,
+      "sha256": "4d07da19280314efed707701f41eb034f17549d82bbb19614998f0af16277d23"
     },
     {
       "path": "source-library/entries.jsonl",
-      "bytes": 62388,
-      "sha256": "18325f871d9792128ec08381736d4b7ad3c62ccb84a3929016e82968baf7e74e"
+      "bytes": 64145,
+      "sha256": "1b5264bee0a5caeb350bb845771ed90893ea65d178692d318e7b2a081df62c17"
     },
     {
       "path": "source-library/sources.json",
-      "bytes": 253066,
-      "sha256": "7db024031f5b520f2b4911eeb07245358c564f2df477dc81bc3d17c86adf186d"
+      "bytes": 254370,
+      "sha256": "fe5d11a75988ef425f9d76bea588f3f090cdb1c6dfb6cf7e2fa5e4d3f9e22757"
     },
     {
       "path": "source-library/texts/berens.txt.gz",

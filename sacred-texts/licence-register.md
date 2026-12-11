@@ -44,3 +44,7 @@ Historical OCR from Lightfoot and Harmer, King, and Allen is bundled with exact 
 The exact [Coptic Gospel of Thomas TEI revision](https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml) declares CC BY 4.0 at the document level. Attribution is to Coptic Scriptorium and Paul Dilley, Lydia Bremer-McCollum, Caroline T. Schroeder and Amir Zeldes. The search edition reflows the phrase groups. The original TEI is bundled intact.
 
 The Geldner Avesta scan preserves the historical original-script edition and its apparatus. The historical Macauliffe, Jacobi, Barney, Field and Whinfield volumes are bundled as Internet Archive OCR of printed editions in the United States public domain. The edition catalogue records exact scope, scan source and SHA-256. For these OCR witnesses, verify quotation and script readings against the scan. [Edition catalogue](editions.json)
+
+## Oxyrhynchus Gospel of Thomas parallels
+
+Grenfell and Hunt’s 1897 and 1904 printed editions are historical works in the United States public domain. The unmodified scans retain the Greek and English readings, editorial marks, and critical discussion. The accompanying OCR is indexed by source line range. These fragmentary Greek witnesses have their own reading history and are separate from the Coptic Scriptorium edition. [Edition catalogue](editions.json)

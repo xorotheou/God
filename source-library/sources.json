@@ -5028,5 +5028,29 @@
     "retrieved": "2026-12-10",
     "classification": "Bundled textual witness",
     "editionId": "gospel-thomas-coptic-scriptorium"
+  },
+  "source:thomas-oxyrhynchus-1": {
+    "title": "Logia Iēsou: Sayings of Our Lord from an Early Greek Papyrus",
+    "author": "Bernard P. Grenfell and Arthur S. Hunt",
+    "edition": "Egypt Exploration Fund, 1897",
+    "url": "https://archive.org/details/sayingsofourlord00egypiala",
+    "rights": "Historical printed edition in the United States public domain. Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "thomas-oxyrhynchus-1"
+  },
+  "source:thomas-oxyrhynchus-654-655": {
+    "title": "New Sayings of Jesus and Fragment of a Lost Gospel from Oxyrhynchus",
+    "author": "Bernard P. Grenfell and Arthur S. Hunt",
+    "edition": "Egypt Exploration Fund, 1904",
+    "url": "https://archive.org/details/newsayingsofjesu00greniala",
+    "rights": "Historical printed edition in the United States public domain. Internet Archive scan and raw OCR credited.",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "territory": "See source terms",
+    "retrieved": "2026-12-10",
+    "classification": "Bundled textual witness",
+    "editionId": "thomas-oxyrhynchus-654-655"
   }
 }

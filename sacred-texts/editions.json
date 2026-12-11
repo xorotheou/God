@@ -3573,5 +3573,67 @@
     ],
     "passages": 116,
     "expectedPassages": 116
+  },
+  {
+    "id": "thomas-oxyrhynchus-1",
+    "category": "Early Christian writings",
+    "title": "Logia Iēsou: Sayings of Our Lord from an Early Greek Papyrus",
+    "translator": "Bernard P. Grenfell and Arthur S. Hunt",
+    "edition": "Egypt Exploration Fund, 1897",
+    "language": "mul",
+    "sourceUrl": "https://archive.org/details/sayingsofourlord00egypiala",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "Historical printed edition in the United States public domain. Internet Archive scan and raw OCR credited.",
+    "scope": "Historical edition of P.Oxy. 1 with transcription, translation and notes. Parts correspond to sayings in the Gospel of Thomas; this papyrus is fragmentary. The scan preserves the printed Greek and English. Searchable OCR retains historical editorial material and errors; consult the scan for manuscript readings and gaps.",
+    "status": "bundled",
+    "parser": "archive-ocr",
+    "sourceFile": "sacred-texts/corpus/thomas-oxyrhynchus-1.txt.gz",
+    "sourceFormat": "txt",
+    "sourceSha256": "b5f16ac5998b186e5be324ecbbeadbc179badf9f6e63b4d3b6cd15ce6406a442",
+    "datasetFile": "sacred-texts/corpus/thomas-oxyrhynchus-1.jsonl.gz",
+    "retrievedDate": "2026-12-10",
+    "supplementalArchive": {
+      "parts": [
+        "sacred-texts/corpus/thomas-oxyrhynchus-1.zip.part01"
+      ],
+      "sha256": "f93417841905651bfd296a23841b1a13030fbe3050eaf01cc78dd74079a0f4db",
+      "entries": 1,
+      "downloadUrl": "https://archive.org/download/sayingsofourlord00egypiala/sayingsofourlord00egypiala.pdf",
+      "sourcePdfSha256": "51ff6fca5656de2fb0943610b89cfbeab400c8e1385c074e500da0321ea238b9",
+      "scope": "Unmodified complete scan from the stated Archive item, wrapped losslessly in ZIP."
+    },
+    "passages": 7,
+    "expectedPassages": 7
+  },
+  {
+    "id": "thomas-oxyrhynchus-654-655",
+    "category": "Early Christian writings",
+    "title": "New Sayings of Jesus and Fragment of a Lost Gospel from Oxyrhynchus",
+    "translator": "Bernard P. Grenfell and Arthur S. Hunt",
+    "edition": "Egypt Exploration Fund, 1904",
+    "language": "mul",
+    "sourceUrl": "https://archive.org/details/newsayingsofjesu00greniala",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights": "Historical printed edition in the United States public domain. Internet Archive scan and raw OCR credited.",
+    "scope": "Historical short edition of P.Oxy. 654 and 655, with the text of the 1897 Logia. These Greek fragments preserve material parallel to parts of the Coptic Gospel of Thomas. The scan preserves the printed Greek and English. Searchable OCR retains historical editorial material and errors; consult the scan for manuscript readings and gaps.",
+    "status": "bundled",
+    "parser": "archive-ocr",
+    "sourceFile": "sacred-texts/corpus/thomas-oxyrhynchus-654-655.txt.gz",
+    "sourceFormat": "txt",
+    "sourceSha256": "a625103b0ccea460086e9b883d1407b0c589cda7631a6d3073ccb57b8582bddd",
+    "datasetFile": "sacred-texts/corpus/thomas-oxyrhynchus-654-655.jsonl.gz",
+    "retrievedDate": "2026-12-10",
+    "supplementalArchive": {
+      "parts": [
+        "sacred-texts/corpus/thomas-oxyrhynchus-654-655.zip.part01"
+      ],
+      "sha256": "d956da16e06d07797ce8319e2198935bb8d810a6204d651cc3ebc721afcf14bc",
+      "entries": 1,
+      "downloadUrl": "https://archive.org/download/newsayingsofjesu00greniala/newsayingsofjesu00greniala.pdf",
+      "sourcePdfSha256": "536ee144259cc69fc4c64a114ac76d0565bda9bb0234a48b6304e894c903a124",
+      "scope": "Unmodified complete scan from the stated Archive item, wrapped losslessly in ZIP."
+    },
+    "passages": 15,
+    "expectedPassages": 15
   }
 ]

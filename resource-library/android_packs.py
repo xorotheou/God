@@ -78,6 +78,11 @@ def verify(path, expected=None):
         if sum(m.file_size for m in members)>MAX_EXPANDED:
             raise ValueError("Android expansion budget exceeded")
         metadata=json.loads(archive.read("pack.json"))
+        if metadata.get("format") != 1 or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", metadata.get("id", "")):
+            raise ValueError("Invalid resource pack format or ID")
+        version = digest_bytes(json.dumps(metadata["files"],sort_keys=True).encode())
+        if version != metadata.get("version"):
+            raise ValueError("Resource pack version does not match the payload manifest")
         if set(metadata["files"])!=set(names)-{"pack.json"}:
             raise ValueError("Android pack manifest differs from archive")
         decoded_bytes=0

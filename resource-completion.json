@@ -740,6 +740,20 @@
       "passages": 116,
       "upstreamNumberingGaps": {},
       "blankSourceSegments": 0
+    },
+    {
+      "id": "thomas-oxyrhynchus-1",
+      "status": "bundled",
+      "passages": 7,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
+    },
+    {
+      "id": "thomas-oxyrhynchus-654-655",
+      "status": "bundled",
+      "passages": 15,
+      "upstreamNumberingGaps": {},
+      "blankSourceSegments": 0
     }
   ],
   "comparative": {
@@ -804,85 +818,35 @@
       "sacred-languages": 5,
       "esoteric-traditions": 12,
       "religious-law": 4,
-      "source-library": 95
+      "source-library": 97
     },
-    "entries": 4179,
-    "nodes": 4601,
-    "edges": 4141,
-    "sources": 422
+    "entries": 4181,
+    "nodes": 4605,
+    "edges": 4143,
+    "sources": 424
   },
-  "fileCount": 531,
+  "fileCount": 540,
   "linkChecks": {
     "latestEditionLicenceAndAvailabilityReferences": [
       {
-        "url": "https://archive.org/details/confessionsofalg00ghaziala",
+        "url": "https://archive.org/details/newsayingsofjesu00greniala",
         "status": 200,
-        "resolved": "https://archive.org/details/confessionsofalg00ghaziala"
+        "resolved": "https://archive.org/details/newsayingsofjesu00greniala"
       },
       {
-        "url": "https://archive.org/details/dli.ministry.10011",
+        "url": "https://archive.org/details/sayingsofourlord00egypiala",
         "status": 200,
-        "resolved": "https://archive.org/details/dli.ministry.10011"
+        "resolved": "https://archive.org/details/sayingsofourlord00egypiala"
       },
       {
-        "url": "https://archive.org/details/gainastras02jaco",
+        "url": "https://archive.org/download/newsayingsofjesu00greniala/newsayingsofjesu00greniala.pdf",
         "status": 200,
-        "resolved": "https://archive.org/details/gainastras02jaco"
+        "resolved": "https://dn790007.ca.archive.org/0/items/newsayingsofjesu00greniala/newsayingsofjesu00greniala.pdf"
       },
       {
-        "url": "https://archive.org/details/gainasutras01jacouoft",
+        "url": "https://archive.org/download/sayingsofourlord00egypiala/sayingsofourlord00egypiala.pdf",
         "status": 200,
-        "resolved": "https://archive.org/details/gainasutras01jacouoft"
-      },
-      {
-        "url": "https://archive.org/details/masnaviimanavisp00jala_0",
-        "status": 200,
-        "resolved": "https://archive.org/details/masnaviimanavisp00jala_0"
-      },
-      {
-        "url": "https://archive.org/details/someansweredques00abdurich",
-        "status": 200,
-        "resolved": "https://archive.org/details/someansweredques00abdurich"
-      },
-      {
-        "url": "https://archive.org/details/thesikhreligio203macauoft",
-        "status": 200,
-        "resolved": "https://archive.org/details/thesikhreligio203macauoft"
-      },
-      {
-        "url": "https://archive.org/details/thesikhreligio400macauoft",
-        "status": 200,
-        "resolved": "https://archive.org/details/thesikhreligio400macauoft"
-      },
-      {
-        "url": "https://archive.org/details/thesikhreligion01macauoft",
-        "status": 200,
-        "resolved": "https://archive.org/details/thesikhreligion01macauoft"
-      },
-      {
-        "url": "https://archive.org/details/thesikhreligioni02macauoft",
-        "status": 200,
-        "resolved": "https://archive.org/details/thesikhreligioni02macauoft"
-      },
-      {
-        "url": "https://archive.org/details/thesikhreligioni05macauoft",
-        "status": 200,
-        "resolved": "https://archive.org/details/thesikhreligioni05macauoft"
-      },
-      {
-        "url": "https://archive.org/details/thesikhreligioni06macauoft",
-        "status": 200,
-        "resolved": "https://archive.org/details/thesikhreligioni06macauoft"
-      },
-      {
-        "url": "https://archive.org/download/dli.ministry.10011/E01821_Avesta_the_Sacred_Books_of_the_Parsis.pdf",
-        "status": 200,
-        "resolved": "https://ia800802.us.archive.org/12/items/dli.ministry.10011/E01821_Avesta_the_Sacred_Books_of_the_Parsis.pdf"
-      },
-      {
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "status": 200,
-        "resolved": "https://creativecommons.org/licenses/by/4.0/"
+        "resolved": "https://ia801004.us.archive.org/19/items/sayingsofourlord00egypiala/sayingsofourlord00egypiala.pdf"
       },
       {
         "url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -890,68 +854,83 @@
         "resolved": "https://creativecommons.org/publicdomain/mark/1.0/"
       },
       {
-        "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/README.md#sources-and-licenses",
+        "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1",
         "status": 200,
-        "resolved": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/README.md#sources-and-licenses"
-      },
-      {
-        "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml",
-        "status": 200,
-        "resolved": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml"
-      },
-      {
-        "url": "https://vsnr.org/editions/snorri-sturluson-edda-hattatal/",
-        "status": 200,
-        "resolved": "https://vsnr.org/editions/snorri-sturluson-edda-hattatal/"
+        "resolved": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1"
       }
     ],
-    "previousSweepAt": "119b8c0af301b547f7ce862def2f5a6a356f5eb5",
+    "previousSweepAt": "36dd64af845b26253238ed7f14ca9aeb42a5bcaa",
     "previousSweep": {
       "latestEditionLicenceAndAvailabilityReferences": [
         {
-          "url": "https://archive.org/details/IA41522102_0001",
+          "url": "https://archive.org/details/confessionsofalg00ghaziala",
           "status": 200,
-          "resolved": "https://archive.org/details/IA41522102_0001"
+          "resolved": "https://archive.org/details/confessionsofalg00ghaziala"
         },
         {
-          "url": "https://archive.org/details/apostolicfathers00lighuoft",
+          "url": "https://archive.org/details/dli.ministry.10011",
           "status": 200,
-          "resolved": "https://archive.org/details/apostolicfathers00lighuoft"
+          "resolved": "https://archive.org/details/dli.ministry.10011"
         },
         {
-          "url": "https://archive.org/details/dictionnaireinfe00coll_1",
+          "url": "https://archive.org/details/gainastras02jaco",
           "status": 200,
-          "resolved": "https://archive.org/details/dictionnaireinfe00coll_1"
+          "resolved": "https://archive.org/details/gainastras02jaco"
         },
         {
-          "url": "https://archive.org/details/lezendavestatrad03darm",
+          "url": "https://archive.org/details/gainasutras01jacouoft",
           "status": 200,
-          "resolved": "https://archive.org/details/lezendavestatrad03darm"
+          "resolved": "https://archive.org/details/gainasutras01jacouoft"
         },
         {
-          "url": "https://archive.org/details/the-seven-tablets-of-creation.-vol.-1",
+          "url": "https://archive.org/details/masnaviimanavisp00jala_0",
           "status": 200,
-          "resolved": "https://archive.org/details/the-seven-tablets-of-creation.-vol.-1"
+          "resolved": "https://archive.org/details/masnaviimanavisp00jala_0"
         },
         {
-          "url": "https://archive.org/details/zendavesta01darm",
+          "url": "https://archive.org/details/someansweredques00abdurich",
           "status": 200,
-          "resolved": "https://archive.org/details/zendavesta01darm"
+          "resolved": "https://archive.org/details/someansweredques00abdurich"
         },
         {
-          "url": "https://archive.org/details/zendavesta02darm",
+          "url": "https://archive.org/details/thesikhreligio203macauoft",
           "status": 200,
-          "resolved": "https://archive.org/details/zendavesta02darm"
+          "resolved": "https://archive.org/details/thesikhreligio203macauoft"
         },
         {
-          "url": "https://archive.org/details/zendavesta03darm",
+          "url": "https://archive.org/details/thesikhreligio400macauoft",
           "status": 200,
-          "resolved": "https://archive.org/details/zendavesta03darm"
+          "resolved": "https://archive.org/details/thesikhreligio400macauoft"
         },
         {
-          "url": "https://ccdl.claremont.edu/digital/collection/nha",
+          "url": "https://archive.org/details/thesikhreligion01macauoft",
           "status": 200,
-          "resolved": "https://ccdl.claremont.edu/digital/collection/nha"
+          "resolved": "https://archive.org/details/thesikhreligion01macauoft"
+        },
+        {
+          "url": "https://archive.org/details/thesikhreligioni02macauoft",
+          "status": 200,
+          "resolved": "https://archive.org/details/thesikhreligioni02macauoft"
+        },
+        {
+          "url": "https://archive.org/details/thesikhreligioni05macauoft",
+          "status": 200,
+          "resolved": "https://archive.org/details/thesikhreligioni05macauoft"
+        },
+        {
+          "url": "https://archive.org/details/thesikhreligioni06macauoft",
+          "status": 200,
+          "resolved": "https://archive.org/details/thesikhreligioni06macauoft"
+        },
+        {
+          "url": "https://archive.org/download/dli.ministry.10011/E01821_Avesta_the_Sacred_Books_of_the_Parsis.pdf",
+          "status": 200,
+          "resolved": "https://ia800802.us.archive.org/12/items/dli.ministry.10011/E01821_Avesta_the_Sacred_Books_of_the_Parsis.pdf"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "status": 200,
+          "resolved": "https://creativecommons.org/licenses/by/4.0/"
         },
         {
           "url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -959,108 +938,68 @@
           "resolved": "https://creativecommons.org/publicdomain/mark/1.0/"
         },
         {
-          "url": "https://jainelibrary.org/",
+          "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/README.md#sources-and-licenses",
           "status": 200,
-          "resolved": "https://jainelibrary.org/"
+          "resolved": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/README.md#sources-and-licenses"
         },
         {
-          "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/",
+          "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml",
           "status": 200,
-          "resolved": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/"
+          "resolved": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/thomas-gospel/thomas.gospel_TEI/thomas_gospel.xml"
         },
         {
-          "url": "https://sunnah.com/",
+          "url": "https://vsnr.org/editions/snorri-sturluson-edda-hattatal/",
           "status": 200,
-          "resolved": "https://sunnah.com/"
-        },
-        {
-          "url": "https://www.bahai.org/library/authoritative-texts/",
-          "status": 200,
-          "resolved": "https://www.bahai.org/library/authoritative-texts"
-        },
-        {
-          "url": "https://www.britannica.com/topic/Popol-Vuh",
-          "status": 200,
-          "resolved": "https://www.britannica.com/topic/Popol-Vuh"
-        },
-        {
-          "url": "https://www.britannica.com/topic/Pyramid-Texts",
-          "status": 200,
-          "resolved": "https://www.britannica.com/topic/Pyramid-Texts"
-        },
-        {
-          "url": "https://www.deadseascrolls.org.il/",
-          "status": 200,
-          "resolved": "https://www.deadseascrolls.org.il/"
-        },
-        {
-          "url": "https://www.earlychristianwritings.com/gospeljudas.html",
-          "status": 200,
-          "resolved": "https://www.earlychristianwritings.com/gospeljudas.html"
-        },
-        {
-          "url": "https://www.earlychristianwritings.com/gospelmary.html",
-          "status": 200,
-          "resolved": "https://www.earlychristianwritings.com/gospelmary.html"
-        },
-        {
-          "url": "https://www.newadvent.org/fathers/",
-          "status": 200,
-          "resolved": "https://www.newadvent.org/fathers/"
-        },
-        {
-          "url": "https://www.wipo.int/tk/en/folklore/",
-          "status": 200,
-          "resolved": "https://www.wipo.int/en/web/traditional-knowledge/traditional-cultural-expressions/index"
-        },
-        {
-          "url": "https://www.worldhistory.org/article/227/the-atrahasis-epic-the-great-flood--the-meaning-of/",
-          "status": 200,
-          "resolved": "https://www.worldhistory.org/article/227/the-atrahasis-epic-the-great-flood--the-meaning-of/"
+          "resolved": "https://vsnr.org/editions/snorri-sturluson-edda-hattatal/"
         }
       ],
-      "previousSweepAt": "a2435aa7f700783af824f7c11de970662643ca19",
+      "previousSweepAt": "119b8c0af301b547f7ce862def2f5a6a356f5eb5",
       "previousSweep": {
-        "latestEditionAndLicenceReferences": [
+        "latestEditionLicenceAndAvailabilityReferences": [
           {
-            "url": "https://archive.org/details/atharvavedasamhi01whituoft",
+            "url": "https://archive.org/details/IA41522102_0001",
             "status": 200,
-            "resolved": "https://archive.org/details/atharvavedasamhi01whituoft"
+            "resolved": "https://archive.org/details/IA41522102_0001"
           },
           {
-            "url": "https://archive.org/details/atharvavedasamhi02whituoft",
+            "url": "https://archive.org/details/apostolicfathers00lighuoft",
             "status": 200,
-            "resolved": "https://archive.org/details/atharvavedasamhi02whituoft"
+            "resolved": "https://archive.org/details/apostolicfathers00lighuoft"
           },
           {
-            "url": "https://archive.org/details/b29340548",
+            "url": "https://archive.org/details/dictionnaireinfe00coll_1",
             "status": 200,
-            "resolved": "https://archive.org/details/b29340548"
+            "resolved": "https://archive.org/details/dictionnaireinfe00coll_1"
           },
           {
-            "url": "https://archive.org/details/the-chaldean-oracles-vol.-1-echoes-from-the-gnosis-volume-viii",
+            "url": "https://archive.org/details/lezendavestatrad03darm",
             "status": 200,
-            "resolved": "https://archive.org/details/the-chaldean-oracles-vol.-1-echoes-from-the-gnosis-volume-viii"
+            "resolved": "https://archive.org/details/lezendavestatrad03darm"
           },
           {
-            "url": "https://archive.org/details/the-chaldean-oracles-vol.-2-echoes-from-the-gnosis-volume-ix",
+            "url": "https://archive.org/details/the-seven-tablets-of-creation.-vol.-1",
             "status": 200,
-            "resolved": "https://archive.org/details/the-chaldean-oracles-vol.-2-echoes-from-the-gnosis-volume-ix"
+            "resolved": "https://archive.org/details/the-seven-tablets-of-creation.-vol.-1"
           },
           {
-            "url": "https://archive.org/details/thirteenprincipa00hume",
+            "url": "https://archive.org/details/zendavesta01darm",
             "status": 200,
-            "resolved": "https://archive.org/details/thirteenprincipa00hume"
+            "resolved": "https://archive.org/details/zendavesta01darm"
           },
           {
-            "url": "https://archive.org/details/thricegreatesthe02hermuoft",
+            "url": "https://archive.org/details/zendavesta02darm",
             "status": 200,
-            "resolved": "https://archive.org/details/thricegreatesthe02hermuoft"
+            "resolved": "https://archive.org/details/zendavesta02darm"
           },
           {
-            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "url": "https://archive.org/details/zendavesta03darm",
             "status": 200,
-            "resolved": "https://creativecommons.org/licenses/by-sa/4.0/"
+            "resolved": "https://archive.org/details/zendavesta03darm"
+          },
+          {
+            "url": "https://ccdl.claremont.edu/digital/collection/nha",
+            "status": 200,
+            "resolved": "https://ccdl.claremont.edu/digital/collection/nha"
           },
           {
             "url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -1068,1448 +1007,1559 @@
             "resolved": "https://creativecommons.org/publicdomain/mark/1.0/"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=339066",
+            "url": "https://jainelibrary.org/",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=339066"
+            "resolved": "https://jainelibrary.org/"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=363001",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=363001"
+            "resolved": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=37761",
+            "url": "https://sunnah.com/",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=37761"
+            "resolved": "https://sunnah.com/"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=39391",
+            "url": "https://www.bahai.org/library/authoritative-texts/",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=39391"
+            "resolved": "https://www.bahai.org/library/authoritative-texts"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=403120",
+            "url": "https://www.britannica.com/topic/Popol-Vuh",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=403120"
+            "resolved": "https://www.britannica.com/topic/Popol-Vuh"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=403126",
+            "url": "https://www.britannica.com/topic/Pyramid-Texts",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=403126"
+            "resolved": "https://www.britannica.com/topic/Pyramid-Texts"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=403128",
+            "url": "https://www.deadseascrolls.org.il/",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=403128"
+            "resolved": "https://www.deadseascrolls.org.il/"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=403129",
+            "url": "https://www.earlychristianwritings.com/gospeljudas.html",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=403129"
+            "resolved": "https://www.earlychristianwritings.com/gospeljudas.html"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=403132",
+            "url": "https://www.earlychristianwritings.com/gospelmary.html",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=403132"
+            "resolved": "https://www.earlychristianwritings.com/gospelmary.html"
           },
           {
-            "url": "https://sa.wikisource.org/w/index.php?oldid=403133",
+            "url": "https://www.newadvent.org/fathers/",
             "status": 200,
-            "resolved": "https://sa.wikisource.org/w/index.php?oldid=403133"
+            "resolved": "https://www.newadvent.org/fathers/"
+          },
+          {
+            "url": "https://www.wipo.int/tk/en/folklore/",
+            "status": 200,
+            "resolved": "https://www.wipo.int/en/web/traditional-knowledge/traditional-cultural-expressions/index"
+          },
+          {
+            "url": "https://www.worldhistory.org/article/227/the-atrahasis-epic-the-great-flood--the-meaning-of/",
+            "status": 200,
+            "resolved": "https://www.worldhistory.org/article/227/the-atrahasis-epic-the-great-flood--the-meaning-of/"
           }
         ],
-        "previousFullSweepAt": "e6f1740689c0d5f71059560804914ea622c2ccad",
-        "previousFullSweep": {
-          "checked": 1756,
-          "reachable": 1413,
-          "unreachable": [
+        "previousSweepAt": "a2435aa7f700783af824f7c11de970662643ca19",
+        "previousSweep": {
+          "latestEditionAndLicenceReferences": [
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397310",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/atharvavedasamhi01whituoft",
+              "status": 200,
+              "resolved": "https://archive.org/details/atharvavedasamhi01whituoft"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397312",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/atharvavedasamhi02whituoft",
+              "status": 200,
+              "resolved": "https://archive.org/details/atharvavedasamhi02whituoft"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397313",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/b29340548",
+              "status": 200,
+              "resolved": "https://archive.org/details/b29340548"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397314",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/the-chaldean-oracles-vol.-1-echoes-from-the-gnosis-volume-viii",
+              "status": 200,
+              "resolved": "https://archive.org/details/the-chaldean-oracles-vol.-1-echoes-from-the-gnosis-volume-viii"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397315",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/the-chaldean-oracles-vol.-2-echoes-from-the-gnosis-volume-ix",
+              "status": 200,
+              "resolved": "https://archive.org/details/the-chaldean-oracles-vol.-2-echoes-from-the-gnosis-volume-ix"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397316",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/thirteenprincipa00hume",
+              "status": 200,
+              "resolved": "https://archive.org/details/thirteenprincipa00hume"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397318",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://archive.org/details/thricegreatesthe02hermuoft",
+              "status": 200,
+              "resolved": "https://archive.org/details/thricegreatesthe02hermuoft"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397319",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "status": 200,
+              "resolved": "https://creativecommons.org/licenses/by-sa/4.0/"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397320",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "status": 200,
+              "resolved": "https://creativecommons.org/publicdomain/mark/1.0/"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397321",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=339066",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=339066"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397322",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=363001",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=363001"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397323",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=37761",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=37761"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397324",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=39391",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=39391"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397326",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=403120",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=403120"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397328",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=403126",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=403126"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397329",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=403128",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=403128"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397330",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=403129",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=403129"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397331",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=403132",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=403132"
             },
             {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397332",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397333",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397334",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397336",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397337",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397338",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397339",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397340",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397341",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397342",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397343",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397344",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397346",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397347",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397348",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397349",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397351",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397352",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397353",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397354",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397355",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397356",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397358",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397359",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397360",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397361",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397362",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397363",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397365",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397366",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397367",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397368",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397370",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397371",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397372",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397373",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397374",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397375",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397376",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397377",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397379",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397380",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397381",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397383",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397384",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397385",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397386",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397387",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397389",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397390",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397391",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397392",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397393",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397395",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397396",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397397",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397398",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397399",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397400",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397401",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397402",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397404",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397405",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397406",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397408",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397409",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397411",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397412",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397413",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397414",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397415",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397416",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397417",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397419",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397420",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397421",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397422",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397423",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397424",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397425",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397427",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397428",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397429",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397430",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397431",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397432",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397433",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397434",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397435",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397437",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397438",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397439",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397440",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397441",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397442",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397444",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397445",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397446",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397447",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397448",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397449",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397450",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397451",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397453",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397454",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397455",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397456",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397457",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397458",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397460",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397462",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397465",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397469",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397471",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397472",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397473",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397474",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397475",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397476",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397479",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397480",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397481",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397482",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397483",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397484",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397487",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397488",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397489",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397490",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397492",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397493",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397494",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397495",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397500",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397501",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397503",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397506",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397507",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397508",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397509",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397512",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397515",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397516",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397517",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397518",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397519",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397521",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397522",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397523",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397526",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397527",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397528",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397529",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397530",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397531",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397532",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397537",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397540",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397542",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397543",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397544",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397545",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397547",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397550",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397552",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397553",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397554",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397555",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397557",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397559",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397560",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397563",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397564",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397565",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397569",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397571",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397572",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397573",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397576",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397578",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397579",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397580",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397581",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397583",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397584",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397586",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397587",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397588",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397589",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397590",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397591",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397592",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397595",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397597",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397600",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397602",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397603",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397604",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397605",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397607",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397608",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397609",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397610",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397611",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397612",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397613",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397614",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397617",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397618",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397622",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397624",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397626",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397627",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397629",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397631",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397636",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397638",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397639",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397640",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397641",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397643",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397647",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397649",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397650",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397651",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397652",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397653",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397656",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397657",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397658",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397660",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397661",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397662",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397663",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397664",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397666",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397667",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397669",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397672",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397673",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397674",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397675",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397676",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397677",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397680",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397681",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397682",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397683",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397685",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397686",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397689",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397690",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397692",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397694",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397696",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397697",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397698",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397699",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397700",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397701",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397704",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397706",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397707",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397709",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397710",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397711",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397712",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397713",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397715",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397717",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397718",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397720",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397721",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397724",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397725",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397726",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397728",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397729",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397730",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397732",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397733",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397734",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397735",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397737",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397739",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397740",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397743",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397745",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397746",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397748",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397750",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397751",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397753",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397754",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397756",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397757",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397759",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397761",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397762",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397763",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397764",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397765",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397766",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397770",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397772",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397773",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397774",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397775",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397776",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397778",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397779",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397781",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397782",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397783",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397786",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397787",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397788",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397790",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397793",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14397794",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14400997",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14430057",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14504593",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14526331",
-              "error": "HTTP Error 429: Too Many Requests"
-            },
-            {
-              "url": "https://en.wikisource.org/w/index.php?oldid=14631067",
-              "error": "HTTP Error 429: Too Many Requests"
+              "url": "https://sa.wikisource.org/w/index.php?oldid=403133",
+              "status": 200,
+              "resolved": "https://sa.wikisource.org/w/index.php?oldid=403133"
             }
           ],
-          "scope": "HTTPS accessibility only. Independent claim-level verification remains open."
+          "previousFullSweepAt": "e6f1740689c0d5f71059560804914ea622c2ccad",
+          "previousFullSweep": {
+            "checked": 1756,
+            "reachable": 1413,
+            "unreachable": [
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397310",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397312",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397313",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397314",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397315",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397316",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397318",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397319",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397320",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397321",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397322",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397323",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397324",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397326",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397328",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397329",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397330",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397331",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397332",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397333",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397334",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397336",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397337",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397338",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397339",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397340",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397341",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397342",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397343",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397344",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397346",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397347",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397348",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397349",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397351",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397352",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397353",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397354",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397355",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397356",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397358",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397359",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397360",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397361",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397362",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397363",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397365",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397366",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397367",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397368",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397370",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397371",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397372",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397373",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397374",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397375",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397376",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397377",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397379",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397380",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397381",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397383",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397384",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397385",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397386",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397387",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397389",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397390",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397391",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397392",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397393",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397395",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397396",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397397",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397398",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397399",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397400",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397401",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397402",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397404",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397405",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397406",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397408",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397409",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397411",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397412",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397413",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397414",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397415",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397416",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397417",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397419",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397420",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397421",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397422",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397423",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397424",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397425",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397427",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397428",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397429",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397430",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397431",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397432",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397433",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397434",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397435",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397437",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397438",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397439",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397440",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397441",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397442",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397444",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397445",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397446",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397447",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397448",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397449",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397450",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397451",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397453",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397454",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397455",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397456",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397457",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397458",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397460",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397462",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397465",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397469",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397471",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397472",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397473",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397474",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397475",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397476",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397479",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397480",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397481",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397482",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397483",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397484",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397487",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397488",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397489",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397490",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397492",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397493",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397494",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397495",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397500",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397501",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397503",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397506",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397507",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397508",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397509",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397512",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397515",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397516",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397517",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397518",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397519",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397521",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397522",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397523",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397526",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397527",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397528",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397529",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397530",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397531",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397532",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397537",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397540",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397542",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397543",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397544",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397545",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397547",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397550",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397552",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397553",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397554",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397555",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397557",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397559",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397560",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397563",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397564",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397565",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397569",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397571",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397572",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397573",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397576",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397578",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397579",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397580",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397581",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397583",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397584",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397586",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397587",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397588",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397589",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397590",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397591",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397592",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397595",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397597",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397600",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397602",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397603",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397604",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397605",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397607",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397608",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397609",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397610",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397611",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397612",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397613",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397614",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397617",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397618",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397622",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397624",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397626",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397627",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397629",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397631",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397636",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397638",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397639",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397640",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397641",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397643",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397647",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397649",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397650",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397651",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397652",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397653",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397656",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397657",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397658",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397660",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397661",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397662",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397663",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397664",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397666",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397667",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397669",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397672",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397673",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397674",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397675",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397676",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397677",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397680",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397681",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397682",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397683",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397685",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397686",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397689",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397690",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397692",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397694",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397696",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397697",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397698",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397699",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397700",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397701",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397704",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397706",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397707",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397709",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397710",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397711",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397712",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397713",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397715",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397717",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397718",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397720",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397721",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397724",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397725",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397726",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397728",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397729",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397730",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397732",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397733",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397734",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397735",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397737",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397739",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397740",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397743",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397745",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397746",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397748",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397750",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397751",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397753",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397754",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397756",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397757",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397759",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397761",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397762",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397763",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397764",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397765",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397766",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397770",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397772",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397773",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397774",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397775",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397776",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397778",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397779",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397781",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397782",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397783",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397786",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397787",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397788",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397790",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397793",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14397794",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14400997",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14430057",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14504593",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14526331",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "url": "https://en.wikisource.org/w/index.php?oldid=14631067",
+                "error": "HTTP Error 429: Too Many Requests"
+              }
+            ],
+            "scope": "HTTPS accessibility only. Independent claim-level verification remains open."
+          },
+          "scope": "Latest run covers newly added edition and licence references. Full contemporary link and independent factual claim verification remain open."
         },
-        "scope": "Latest run covers newly added edition and licence references. Full contemporary link and independent factual claim verification remain open."
+        "scope": "Latest run covers added edition, licence and current availability references. Full contemporary link and independent factual claim verification remain open."
       },
-      "scope": "Latest run covers added edition, licence and current availability references. Full contemporary link and independent factual claim verification remain open."
+      "scope": "Latest run covers added edition, licence and Háttatal availability references. Full contemporary link and independent factual claim verification remain open."
     },
-    "scope": "Latest run covers added edition, licence and Háttatal availability references. Full contemporary link and independent factual claim verification remain open."
+    "scope": "Latest run covers added edition, licence and availability references. Full contemporary link and independent factual claim verification remain open."
   },
   "phaseII": {
     "validation": {
       "ingestion": "pass",
       "unchangedImport": "pass",
-      "indexedRecords": 209042,
-      "sqliteWithFtsAndGraphBytes": 394993664,
+      "indexedRecords": 209066,
+      "sqliteWithFtsAndGraphBytes": 395296768,
       "keywordRetrieval": "pass",
       "passageAndAng": "pass",
       "ragContextLabeling": "pass",
@@ -2535,18 +2585,18 @@
           "sacred-languages": 5,
           "esoteric-traditions": 12,
           "religious-law": 4,
-          "source-library": 95
+          "source-library": 97
         },
-        "entries": 4179,
-        "nodes": 4601,
-        "edges": 4141,
-        "sources": 422
+        "entries": 4181,
+        "nodes": 4605,
+        "edges": 4143,
+        "sources": 424
       }
     },
     "phaseIRegression": {
       "offlineIngest": "pass",
       "unchangedIncrement": "pass",
-      "records": 209042,
+      "records": 209066,
       "keywordSearch": "pass",
       "citationRetrieval": "pass",
       "comparativeQuery": "pass",
@@ -2561,14 +2611,22 @@
     },
     "android": {
       "format": 1,
-      "compressedBytes": 26213658,
-      "expandedBytes": 33335396,
-      "decodedDatasetBytes": 169361949,
+      "compressedBytes": 26265008,
+      "expandedBytes": 33392743,
+      "decodedDatasetBytes": 169514330,
       "packCount": 46,
       "index": "documentation/ANDROID_PACK_INDEX.json",
-      "commit": "3aa383c403ecde56a012b8f79455f97e3e462d6a",
-      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/3aa383c403ecde56a012b8f79455f97e3e462d6a/index.json",
-      "verifiedPublicDownloads": 46
+      "commit": "f22c3fefa8754d18dc6655a3dee07aaf43f68c5e",
+      "indexUrl": "https://raw.githubusercontent.com/xorotheou/God/f22c3fefa8754d18dc6655a3dee07aaf43f68c5e/index.json",
+      "verifiedPublicDownloads": 46,
+      "referenceInstaller": {
+        "publicInstalls": 3,
+        "offlineCopticAndFts": "pass",
+        "offlineSymbolAndGraph": "pass",
+        "sameVersionReuse": "pass",
+        "truncatedTransferRollback": "pass",
+        "installedBytes": 11378181
+      }
     },
     "additionalSvgAssets": 18,
     "remainingScope": "documentation/PHASE_II.md",
